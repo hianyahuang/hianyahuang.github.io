@@ -90,10 +90,14 @@ SKIP = re.compile(r'^(table of contents|front cover|back cover|editorial|guest e
 
 
 def crossref(filt):
-    out, cur = [], '*'
+    """按游标取完全部结果。Crossref 的某一页可能不满，所以以总数为准，不以页长判断结束。"""
+    out, cur, got, total, idle = [], '*', 0, None, 0
     while True:
         q = urllib.parse.urlencode({'filter': filt, 'rows': 500, 'cursor': cur, 'select': 'title,author,DOI,published'})
         m = json.loads(fetch('https://api.crossref.org/works?' + q))['message']
+        total = m.get('total-results', 0) if total is None else total
+        got += len(m['items'])
+        idle = 0 if m['items'] else idle + 1
         for i in m['items']:
             t = clean((i.get('title') or [''])[0])
             if len(t) < 12 or SKIP.match(t) or not i.get('author'):
@@ -101,10 +105,13 @@ def crossref(filt):
             y = ((i.get('published') or {}).get('date-parts') or [[0]])[0][0]
             out.append((y, dict(t=t, a=authors([f"{a.get('given', '')} {a.get('family', a.get('name', ''))}" for a in i['author']]),
                                 l='https://doi.org/' + i['DOI'], d=topics(t))))
-        cur = m.get('next-cursor')
-        if len(m['items']) < 500 or not cur:
-            return out
+        cur = m.get('next-cursor') or cur
+        if got >= total or idle >= 3:
+            break
         time.sleep(1)
+    if got < total * 0.98:
+        raise RuntimeError(f'只取到 {got}/{total} 条')     # 不完整就不覆盖旧数据
+    return out
 
 
 # ---------- arXiv ----------
@@ -244,6 +251,9 @@ def main():
     journals = [j for g in load('data/journals.json') for j in g['journals']]
     years = range(FIRST, NOW.year + 1)
     done = load('cache/sources.json') or {}     # 哪些届次/期刊已有正式列表
+    if done.get('_v') != 2:     # 第 1 版分页有误，作废其 Crossref 结果并重新全量拉取
+        done = {k: v for k, v in done.items() if v == 'paperlists'}
+        done['_v'] = 2
 
     if 'paperlists' in use:
         for v in CONFS:
