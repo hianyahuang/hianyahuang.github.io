@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-29",
  "topics": [
   [
    "humanoid",
@@ -70,84 +70,112 @@
   "arcras": [
    {
     "y": 2022,
-    "n": 2,
+    "n": 27,
+    "pdf": 3,
+    "code": 0,
+    "src": "crossref"
+   },
+   {
+    "y": 2023,
+    "n": 18,
+    "pdf": 1,
+    "code": 0,
+    "src": "crossref"
+   },
+   {
+    "y": 2024,
+    "n": 17,
+    "pdf": 3,
+    "code": 0,
+    "src": "crossref"
+   },
+   {
+    "y": 2025,
+    "n": 16,
     "pdf": 2,
     "code": 0,
-    "src": "arxiv"
+    "src": "crossref"
    },
    {
     "y": 2026,
-    "n": 5,
-    "pdf": 5,
+    "n": 27,
+    "pdf": 10,
     "code": 0,
-    "src": "arxiv"
+    "src": "crossref"
    }
   ],
   "auro": [
    {
     "y": 2022,
-    "n": 5,
-    "pdf": 5,
+    "n": 53,
+    "pdf": 8,
     "code": 1,
-    "src": "arxiv"
+    "src": "crossref"
    },
    {
     "y": 2023,
-    "n": 7,
-    "pdf": 7,
+    "n": 68,
+    "pdf": 21,
     "code": 1,
-    "src": "arxiv"
+    "src": "crossref"
    },
    {
     "y": 2024,
-    "n": 1,
-    "pdf": 1,
+    "n": 28,
+    "pdf": 9,
     "code": 0,
-    "src": "arxiv"
+    "src": "crossref"
    },
    {
     "y": 2025,
-    "n": 5,
-    "pdf": 5,
+    "n": 47,
+    "pdf": 18,
     "code": 1,
-    "src": "arxiv"
+    "src": "crossref"
    },
    {
     "y": 2026,
-    "n": 4,
-    "pdf": 4,
+    "n": 39,
+    "pdf": 17,
     "code": 0,
-    "src": "arxiv"
+    "src": "crossref"
    }
   ],
   "bb": [
    {
     "y": 2022,
-    "n": 6,
-    "pdf": 6,
+    "n": 143,
+    "pdf": 5,
     "code": 0,
-    "src": "arxiv"
+    "src": "crossref"
    },
    {
     "y": 2023,
-    "n": 1,
-    "pdf": 1,
+    "n": 110,
+    "pdf": 4,
     "code": 0,
-    "src": "arxiv"
+    "src": "crossref"
    },
    {
     "y": 2024,
-    "n": 2,
-    "pdf": 2,
+    "n": 139,
+    "pdf": 4,
     "code": 0,
-    "src": "arxiv"
+    "src": "crossref"
+   },
+   {
+    "y": 2025,
+    "n": 118,
+    "pdf": 3,
+    "code": 0,
+    "src": "crossref"
    },
    {
     "y": 2026,
-    "n": 4,
-    "pdf": 4,
+    "n": 186,
+    "pdf": 7,
     "code": 0,
-    "src": "arxiv"
+    "src": "crossref"
    }
   ],
   "corl": [
@@ -211,91 +239,91 @@
    },
    {
     "y": 2025,
-    "n": 391,
-    "pdf": 391,
-    "code": 38,
-    "src": "arxiv"
+    "n": 1604,
+    "pdf": 879,
+    "code": 68,
+    "src": "crossref"
    },
    {
     "y": 2026,
-    "n": 461,
-    "pdf": 461,
-    "code": 45,
-    "src": "arxiv"
+    "n": 1873,
+    "pdf": 1041,
+    "code": 87,
+    "src": "crossref"
    }
   ],
   "ijrr": [
    {
     "y": 2022,
-    "n": 9,
-    "pdf": 9,
+    "n": 35,
+    "pdf": 7,
     "code": 0,
-    "src": "arxiv"
+    "src": "crossref"
    },
    {
     "y": 2023,
-    "n": 20,
-    "pdf": 20,
+    "n": 93,
+    "pdf": 42,
     "code": 1,
-    "src": "arxiv"
+    "src": "crossref"
    },
    {
     "y": 2024,
-    "n": 24,
-    "pdf": 24,
-    "code": 4,
-    "src": "arxiv"
+    "n": 114,
+    "pdf": 56,
+    "code": 2,
+    "src": "crossref"
    },
    {
     "y": 2025,
-    "n": 41,
-    "pdf": 41,
-    "code": 4,
-    "src": "arxiv"
+    "n": 122,
+    "pdf": 60,
+    "code": 5,
+    "src": "crossref"
    },
    {
     "y": 2026,
-    "n": 27,
-    "pdf": 27,
-    "code": 3,
-    "src": "arxiv"
+    "n": 129,
+    "pdf": 66,
+    "code": 9,
+    "src": "crossref"
    }
   ],
   "ijsr": [
    {
     "y": 2022,
-    "n": 5,
-    "pdf": 5,
+    "n": 109,
+    "pdf": 9,
     "code": 0,
-    "src": "arxiv"
+    "src": "crossref"
    },
    {
     "y": 2023,
-    "n": 3,
-    "pdf": 3,
+    "n": 123,
+    "pdf": 8,
     "code": 0,
-    "src": "arxiv"
+    "src": "crossref"
    },
    {
     "y": 2024,
-    "n": 5,
-    "pdf": 5,
-    "code": 1,
-    "src": "arxiv"
+    "n": 101,
+    "pdf": 4,
+    "code": 0,
+    "src": "crossref"
    },
    {
     "y": 2025,
-    "n": 1,
-    "pdf": 1,
-    "code": 0,
-    "src": "arxiv"
+    "n": 130,
+    "pdf": 13,
+    "code": 1,
+    "src": "crossref"
    },
    {
     "y": 2026,
-    "n": 4,
-    "pdf": 4,
+    "n": 121,
+    "pdf": 8,
     "code": 0,
-    "src": "arxiv"
+    "src": "crossref"
    }
   ],
   "iros": [
@@ -322,248 +350,269 @@
    },
    {
     "y": 2025,
-    "n": 310,
-    "pdf": 310,
-    "code": 38,
-    "src": "arxiv"
+    "n": 1981,
+    "pdf": 825,
+    "code": 90,
+    "src": "crossref"
    },
    {
     "y": 2026,
-    "n": 392,
-    "pdf": 392,
-    "code": 44,
-    "src": "arxiv"
+    "n": 1576,
+    "pdf": 845,
+    "code": 74,
+    "src": "crossref"
    }
   ],
   "jfr": [
    {
     "y": 2022,
-    "n": 4,
+    "n": 81,
     "pdf": 4,
     "code": 0,
-    "src": "arxiv"
+    "src": "crossref"
    },
    {
     "y": 2023,
-    "n": 10,
-    "pdf": 10,
-    "code": 0,
-    "src": "arxiv"
+    "n": 117,
+    "pdf": 11,
+    "code": 1,
+    "src": "crossref"
    },
    {
     "y": 2024,
-    "n": 9,
-    "pdf": 9,
+    "n": 203,
+    "pdf": 13,
     "code": 0,
-    "src": "arxiv"
+    "src": "crossref"
    },
    {
     "y": 2025,
-    "n": 7,
-    "pdf": 7,
-    "code": 1,
-    "src": "arxiv"
+    "n": 256,
+    "pdf": 12,
+    "code": 4,
+    "src": "crossref"
    },
    {
     "y": 2026,
-    "n": 4,
-    "pdf": 4,
+    "n": 249,
+    "pdf": 11,
     "code": 1,
-    "src": "arxiv"
+    "src": "crossref"
    }
   ],
   "natmi": [
    {
     "y": 2022,
-    "n": 2,
-    "pdf": 2,
+    "n": 154,
+    "pdf": 3,
     "code": 0,
-    "src": "arxiv"
+    "src": "crossref"
    },
    {
     "y": 2023,
-    "n": 1,
-    "pdf": 1,
+    "n": 163,
+    "pdf": 3,
     "code": 0,
-    "src": "arxiv"
+    "src": "crossref"
    },
    {
     "y": 2024,
-    "n": 4,
-    "pdf": 4,
+    "n": 170,
+    "pdf": 6,
     "code": 0,
-    "src": "arxiv"
+    "src": "crossref"
    },
    {
     "y": 2025,
-    "n": 4,
+    "n": 198,
     "pdf": 4,
-    "code": 1,
-    "src": "arxiv"
+    "code": 0,
+    "src": "crossref"
    },
    {
     "y": 2026,
-    "n": 2,
-    "pdf": 2,
+    "n": 182,
+    "pdf": 7,
     "code": 1,
-    "src": "arxiv"
+    "src": "crossref"
    }
   ],
   "npjrobot": [
    {
+    "y": 2023,
+    "n": 6,
+    "pdf": 0,
+    "code": 0,
+    "src": "crossref"
+   },
+   {
     "y": 2024,
-    "n": 2,
+    "n": 9,
     "pdf": 2,
     "code": 0,
-    "src": "arxiv"
+    "src": "crossref"
    },
    {
     "y": 2025,
-    "n": 1,
-    "pdf": 1,
+    "n": 43,
+    "pdf": 8,
     "code": 0,
-    "src": "arxiv"
+    "src": "crossref"
    },
    {
     "y": 2026,
-    "n": 2,
-    "pdf": 2,
-    "code": 0,
-    "src": "arxiv"
+    "n": 57,
+    "pdf": 9,
+    "code": 1,
+    "src": "crossref"
    }
   ],
   "ral": [
    {
     "y": 2022,
-    "n": 266,
-    "pdf": 266,
-    "code": 31,
-    "src": "arxiv"
+    "n": 1585,
+    "pdf": 459,
+    "code": 53,
+    "src": "crossref"
    },
    {
     "y": 2023,
-    "n": 224,
-    "pdf": 224,
-    "code": 30,
-    "src": "arxiv"
+    "n": 1058,
+    "pdf": 319,
+    "code": 36,
+    "src": "crossref"
    },
    {
     "y": 2024,
-    "n": 290,
-    "pdf": 290,
-    "code": 45,
-    "src": "arxiv"
+    "n": 1509,
+    "pdf": 473,
+    "code": 65,
+    "src": "crossref"
    },
    {
     "y": 2025,
-    "n": 347,
-    "pdf": 347,
-    "code": 39,
-    "src": "arxiv"
+    "n": 1672,
+    "pdf": 577,
+    "code": 78,
+    "src": "crossref"
    },
    {
     "y": 2026,
-    "n": 355,
-    "pdf": 355,
-    "code": 59,
-    "src": "arxiv"
+    "n": 2322,
+    "pdf": 790,
+    "code": 86,
+    "src": "crossref"
    }
   ],
   "ram": [
    {
     "y": 2022,
-    "n": 4,
-    "pdf": 4,
-    "code": 0,
-    "src": "arxiv"
+    "n": 57,
+    "pdf": 5,
+    "code": 1,
+    "src": "crossref"
    },
    {
     "y": 2023,
-    "n": 9,
-    "pdf": 9,
-    "code": 2,
-    "src": "arxiv"
+    "n": 73,
+    "pdf": 0,
+    "code": 0,
+    "src": "crossref"
    },
    {
     "y": 2024,
-    "n": 11,
-    "pdf": 11,
-    "code": 0,
-    "src": "arxiv"
+    "n": 79,
+    "pdf": 8,
+    "code": 1,
+    "src": "crossref"
    },
    {
     "y": 2025,
-    "n": 10,
-    "pdf": 10,
-    "code": 0,
-    "src": "arxiv"
+    "n": 82,
+    "pdf": 3,
+    "code": 1,
+    "src": "crossref"
    },
    {
     "y": 2026,
-    "n": 7,
-    "pdf": 7,
-    "code": 0,
-    "src": "arxiv"
+    "n": 97,
+    "pdf": 12,
+    "code": 1,
+    "src": "crossref"
    }
   ],
   "ras": [
    {
     "y": 2022,
-    "n": 22,
-    "pdf": 22,
-    "code": 1,
-    "src": "arxiv"
+    "n": 154,
+    "pdf": 17,
+    "code": 0,
+    "src": "crossref"
    },
    {
     "y": 2023,
-    "n": 15,
-    "pdf": 15,
-    "code": 2,
-    "src": "arxiv"
+    "n": 189,
+    "pdf": 32,
+    "code": 4,
+    "src": "crossref"
    },
    {
     "y": 2024,
-    "n": 10,
-    "pdf": 10,
-    "code": 1,
-    "src": "arxiv"
+    "n": 185,
+    "pdf": 20,
+    "code": 3,
+    "src": "crossref"
    },
    {
     "y": 2025,
-    "n": 25,
-    "pdf": 25,
-    "code": 4,
-    "src": "arxiv"
+    "n": 264,
+    "pdf": 41,
+    "code": 3,
+    "src": "crossref"
    },
    {
     "y": 2026,
-    "n": 20,
-    "pdf": 20,
-    "code": 2,
-    "src": "arxiv"
+    "n": 600,
+    "pdf": 53,
+    "code": 5,
+    "src": "crossref"
    }
   ],
   "rcim": [
    {
     "y": 2022,
-    "n": 3,
-    "pdf": 3,
+    "n": 153,
+    "pdf": 2,
     "code": 0,
-    "src": "arxiv"
+    "src": "crossref"
+   },
+   {
+    "y": 2023,
+    "n": 147,
+    "pdf": 2,
+    "code": 0,
+    "src": "crossref"
    },
    {
     "y": 2024,
-    "n": 2,
+    "n": 162,
+    "pdf": 7,
+    "code": 0,
+    "src": "crossref"
+   },
+   {
+    "y": 2025,
+    "n": 189,
     "pdf": 2,
     "code": 0,
-    "src": "arxiv"
+    "src": "crossref"
    },
    {
     "y": 2026,
-    "n": 3,
+    "n": 352,
     "pdf": 3,
     "code": 0,
-    "src": "arxiv"
+    "src": "crossref"
    }
   ],
   "rss": [
@@ -606,98 +655,112 @@
   "scirobotics": [
    {
     "y": 2022,
-    "n": 5,
+    "n": 90,
     "pdf": 5,
     "code": 0,
-    "src": "arxiv"
+    "src": "crossref"
    },
    {
     "y": 2023,
-    "n": 11,
+    "n": 95,
     "pdf": 11,
     "code": 0,
-    "src": "arxiv"
+    "src": "crossref"
    },
    {
     "y": 2024,
-    "n": 8,
-    "pdf": 8,
+    "n": 134,
+    "pdf": 17,
     "code": 0,
-    "src": "arxiv"
+    "src": "crossref"
    },
    {
     "y": 2025,
-    "n": 9,
-    "pdf": 9,
+    "n": 130,
+    "pdf": 14,
     "code": 0,
-    "src": "arxiv"
+    "src": "crossref"
    },
    {
     "y": 2026,
-    "n": 11,
-    "pdf": 11,
-    "code": 0,
-    "src": "arxiv"
+    "n": 119,
+    "pdf": 20,
+    "code": 1,
+    "src": "crossref"
    }
   ],
   "soro": [
    {
     "y": 2022,
-    "n": 1,
-    "pdf": 1,
+    "n": 98,
+    "pdf": 2,
     "code": 0,
-    "src": "arxiv"
+    "src": "crossref"
    },
    {
     "y": 2023,
-    "n": 1,
-    "pdf": 1,
+    "n": 93,
+    "pdf": 4,
     "code": 0,
-    "src": "arxiv"
+    "src": "crossref"
    },
    {
     "y": 2024,
-    "n": 1,
-    "pdf": 1,
+    "n": 85,
+    "pdf": 4,
     "code": 0,
-    "src": "arxiv"
+    "src": "crossref"
+   },
+   {
+    "y": 2025,
+    "n": 86,
+    "pdf": 6,
+    "code": 0,
+    "src": "crossref"
+   },
+   {
+    "y": 2026,
+    "n": 76,
+    "pdf": 10,
+    "code": 1,
+    "src": "crossref"
    }
   ],
   "tase": [
    {
     "y": 2022,
-    "n": 7,
-    "pdf": 7,
-    "code": 1,
-    "src": "arxiv"
+    "n": 285,
+    "pdf": 6,
+    "code": 0,
+    "src": "crossref"
    },
    {
     "y": 2023,
-    "n": 8,
-    "pdf": 8,
+    "n": 203,
+    "pdf": 4,
     "code": 0,
-    "src": "arxiv"
+    "src": "crossref"
    },
    {
     "y": 2024,
-    "n": 11,
-    "pdf": 11,
-    "code": 2,
-    "src": "arxiv"
+    "n": 589,
+    "pdf": 22,
+    "code": 3,
+    "src": "crossref"
    },
    {
     "y": 2025,
-    "n": 33,
-    "pdf": 33,
-    "code": 2,
-    "src": "arxiv"
+    "n": 1880,
+    "pdf": 78,
+    "code": 5,
+    "src": "crossref"
    },
    {
     "y": 2026,
-    "n": 23,
-    "pdf": 23,
-    "code": 2,
-    "src": "arxiv"
+    "n": 1654,
+    "pdf": 75,
+    "code": 8,
+    "src": "crossref"
    }
   ],
   "tfr": [
@@ -706,243 +769,250 @@
     "n": 1,
     "pdf": 1,
     "code": 0,
-    "src": "arxiv"
+    "src": "crossref"
    },
    {
     "y": 2024,
-    "n": 8,
-    "pdf": 8,
+    "n": 24,
+    "pdf": 10,
     "code": 0,
-    "src": "arxiv"
+    "src": "crossref"
    },
    {
     "y": 2025,
-    "n": 13,
-    "pdf": 13,
+    "n": 45,
+    "pdf": 21,
     "code": 3,
-    "src": "arxiv"
+    "src": "crossref"
    },
    {
     "y": 2026,
-    "n": 16,
-    "pdf": 16,
+    "n": 61,
+    "pdf": 25,
     "code": 4,
-    "src": "arxiv"
+    "src": "crossref"
    }
   ],
   "thri": [
    {
+    "y": 2022,
+    "n": 38,
+    "pdf": 5,
+    "code": 1,
+    "src": "crossref"
+   },
+   {
     "y": 2023,
-    "n": 2,
-    "pdf": 2,
+    "n": 55,
+    "pdf": 6,
     "code": 0,
-    "src": "arxiv"
+    "src": "crossref"
    },
    {
     "y": 2024,
-    "n": 4,
-    "pdf": 4,
+    "n": 82,
+    "pdf": 13,
     "code": 0,
-    "src": "arxiv"
+    "src": "crossref"
    },
    {
     "y": 2025,
-    "n": 4,
-    "pdf": 4,
-    "code": 0,
-    "src": "arxiv"
+    "n": 90,
+    "pdf": 19,
+    "code": 1,
+    "src": "crossref"
    },
    {
     "y": 2026,
-    "n": 4,
-    "pdf": 4,
+    "n": 113,
+    "pdf": 15,
     "code": 1,
-    "src": "arxiv"
+    "src": "crossref"
    }
   ],
   "tiv": [
    {
     "y": 2022,
-    "n": 8,
-    "pdf": 8,
-    "code": 1,
-    "src": "arxiv"
+    "n": 78,
+    "pdf": 7,
+    "code": 0,
+    "src": "crossref"
    },
    {
     "y": 2023,
-    "n": 13,
-    "pdf": 13,
-    "code": 1,
-    "src": "arxiv"
+    "n": 372,
+    "pdf": 18,
+    "code": 3,
+    "src": "crossref"
    },
    {
     "y": 2024,
-    "n": 20,
-    "pdf": 20,
-    "code": 2,
-    "src": "arxiv"
+    "n": 717,
+    "pdf": 39,
+    "code": 6,
+    "src": "crossref"
    },
    {
     "y": 2025,
-    "n": 2,
-    "pdf": 2,
-    "code": 0,
-    "src": "arxiv"
+    "n": 390,
+    "pdf": 24,
+    "code": 5,
+    "src": "crossref"
    },
    {
     "y": 2026,
-    "n": 6,
-    "pdf": 6,
-    "code": 0,
-    "src": "arxiv"
+    "n": 192,
+    "pdf": 16,
+    "code": 2,
+    "src": "crossref"
    }
   ],
   "tmech": [
    {
     "y": 2022,
-    "n": 10,
-    "pdf": 10,
+    "n": 547,
+    "pdf": 16,
     "code": 0,
-    "src": "arxiv"
+    "src": "crossref"
    },
    {
     "y": 2023,
-    "n": 15,
-    "pdf": 15,
-    "code": 0,
-    "src": "arxiv"
+    "n": 320,
+    "pdf": 14,
+    "code": 1,
+    "src": "crossref"
    },
    {
     "y": 2024,
-    "n": 12,
-    "pdf": 12,
+    "n": 430,
+    "pdf": 16,
     "code": 1,
-    "src": "arxiv"
+    "src": "crossref"
    },
    {
     "y": 2025,
-    "n": 18,
-    "pdf": 18,
-    "code": 0,
-    "src": "arxiv"
+    "n": 696,
+    "pdf": 37,
+    "code": 4,
+    "src": "crossref"
    },
    {
     "y": 2026,
-    "n": 15,
-    "pdf": 15,
-    "code": 1,
-    "src": "arxiv"
+    "n": 993,
+    "pdf": 57,
+    "code": 3,
+    "src": "crossref"
    }
   ],
   "tmrb": [
    {
     "y": 2022,
-    "n": 3,
-    "pdf": 3,
+    "n": 101,
+    "pdf": 5,
     "code": 0,
-    "src": "arxiv"
+    "src": "crossref"
    },
    {
     "y": 2023,
-    "n": 3,
-    "pdf": 3,
+    "n": 93,
+    "pdf": 2,
     "code": 0,
-    "src": "arxiv"
+    "src": "crossref"
    },
    {
     "y": 2024,
-    "n": 10,
+    "n": 156,
     "pdf": 10,
-    "code": 0,
-    "src": "arxiv"
+    "code": 1,
+    "src": "crossref"
    },
    {
     "y": 2025,
-    "n": 6,
-    "pdf": 6,
+    "n": 159,
+    "pdf": 12,
     "code": 0,
-    "src": "arxiv"
+    "src": "crossref"
    },
    {
     "y": 2026,
-    "n": 8,
-    "pdf": 8,
+    "n": 247,
+    "pdf": 21,
     "code": 1,
-    "src": "arxiv"
+    "src": "crossref"
    }
   ],
   "toh": [
    {
     "y": 2022,
-    "n": 2,
+    "n": 76,
     "pdf": 2,
     "code": 0,
-    "src": "arxiv"
+    "src": "crossref"
    },
    {
     "y": 2023,
-    "n": 1,
-    "pdf": 1,
+    "n": 92,
+    "pdf": 4,
     "code": 0,
-    "src": "arxiv"
+    "src": "crossref"
    },
    {
     "y": 2024,
-    "n": 4,
-    "pdf": 4,
+    "n": 95,
+    "pdf": 6,
     "code": 0,
-    "src": "arxiv"
+    "src": "crossref"
    },
    {
     "y": 2025,
-    "n": 1,
-    "pdf": 1,
+    "n": 97,
+    "pdf": 5,
     "code": 0,
-    "src": "arxiv"
+    "src": "crossref"
    },
    {
     "y": 2026,
-    "n": 3,
-    "pdf": 3,
+    "n": 105,
+    "pdf": 6,
     "code": 0,
-    "src": "arxiv"
+    "src": "crossref"
    }
   ],
   "tro": [
    {
     "y": 2022,
-    "n": 46,
-    "pdf": 46,
-    "code": 3,
-    "src": "arxiv"
+    "n": 235,
+    "pdf": 55,
+    "code": 2,
+    "src": "crossref"
    },
    {
     "y": 2023,
-    "n": 59,
-    "pdf": 59,
-    "code": 3,
-    "src": "arxiv"
+    "n": 283,
+    "pdf": 119,
+    "code": 6,
+    "src": "crossref"
    },
    {
     "y": 2024,
-    "n": 74,
-    "pdf": 74,
-    "code": 11,
-    "src": "arxiv"
+    "n": 270,
+    "pdf": 116,
+    "code": 8,
+    "src": "crossref"
    },
    {
     "y": 2025,
-    "n": 80,
-    "pdf": 80,
-    "code": 4,
-    "src": "arxiv"
+    "n": 364,
+    "pdf": 167,
+    "code": 18,
+    "src": "crossref"
    },
    {
     "y": 2026,
-    "n": 58,
-    "pdf": 58,
-    "code": 3,
-    "src": "arxiv"
+    "n": 293,
+    "pdf": 147,
+    "code": 8,
+    "src": "crossref"
    }
   ]
  }

@@ -1,0 +1,19 @@
+[
+{"t":"A Control Framework for Ocean Wave Energy Conversion Systems: The Potential of Moments","a":"Nicolás Faedo, John V. Ringwood","l":"https://doi.org/10.1146/annurev-control-070523-115155","d":["control"]},
+{"t":"An Overview of Microrobotic Systems for Microforce Sensing","a":"Georges Adam, Mokrane Boudaoud, Valentin Reynaud, Joel Agnus, David J. Cappelleri, Cédric Clévy","l":"https://doi.org/10.1146/annurev-control-090623-115925","d":["tactile","mech"]},
+{"t":"Control Co-Design of Wind Turbines","a":"Lucy Y. Pao, Manuel Pusch, Daniel S. Zalkind","l":"https://doi.org/10.1146/annurev-control-061423-101708","d":["control"]},
+{"t":"Control of Solar Energy Systems","a":"Eduardo F. Camacho, Sara Ruiz-Moreno, José M. Aguilar-López, Antonio J. Gallego, Ramón A. García","l":"https://doi.org/10.1146/annurev-control-071023-103936","d":["control"]},
+{"t":"Endovascular Microrobotics for Neurointervention","a":"David R. Santiago-Dieppa, James Friend","l":"https://doi.org/10.1146/annurev-control-060523-010720","d":["mech"]},
+{"t":"Ethics of Social Robotics: Individual and Societal Concerns and Opportunities","a":"Carme Torras","l":"https://doi.org/10.1146/annurev-control-062023-082238","d":["hri"]},
+{"t":"Fast and Flexible Multiagent Decision-Making","a":"Naomi Ehrich Leonard, Anastasia Bizyaeva, Alessio Franci","l":"https://doi.org/10.1146/annurev-control-090523-100059"},
+{"t":"From Virtual Reality to the Emerging Discipline of Perception Engineering","a":"Steven M. LaValle, Evan G. Center, Timo Ojala, Matti Pouke, Nicoletta Prencipe, Basak Sakcak 等","l":"https://doi.org/10.1146/annurev-control-062323-102456","d":["percep"]},
+{"t":"Human–Robot Teaming Challenges for the Military and First Response","a":"Julie A. Adams, Jean Scholtz, Albert Sciarretta","l":"https://doi.org/10.1146/annurev-control-061223-124431"},
+{"t":"Inferring Human Intent and Predicting Human Action in Human–Robot Collaboration","a":"Guy Hoffman, Tapomayukh Bhattacharjee, Stefanos Nikolaidis","l":"https://doi.org/10.1146/annurev-control-071223-105834","d":["hri"]},
+{"t":"Instinctive Negotiation by Autonomous Agents in Dense, Unstructured Traffic: A Controls Perspective","a":"Mrdjan Jankovic","l":"https://doi.org/10.1146/annurev-control-060923-025701"},
+{"t":"Machine Learning in Robotic Ultrasound Imaging: Challenges and Perspectives","a":"Yuan Bi, Zhongliang Jiang, Felix Duelmer, Dianye Huang, Nassir Navab","l":"https://doi.org/10.1146/annurev-control-091523-100042","x":"2401.02376","d":["medical"]},
+{"t":"Physically Assistive Robots: A Systematic Review of Mobile and Manipulator Robots That Physically Assist People with Disabilities","a":"Amal Nanavati, Vinitha Ranganeni, Maya Cakmak","l":"https://doi.org/10.1146/annurev-control-062823-024352","d":["manip"]},
+{"t":"Robotics Software: Past, Present, and Future","a":"Jesse Haviland, Peter Corke","l":"https://doi.org/10.1146/annurev-control-061323-095841"},
+{"t":"Robot Model Identification and Learning: A Modern Perspective","a":"Taeyoon Lee, Jaewoon Kwon, Patrick M. Wensing, Frank C. Park","l":"https://doi.org/10.1146/annurev-control-061523-102310"},
+{"t":"Sampling-Based Motion Planning: A Comparative Review","a":"Andreas Orthey, Constantinos Chamzas, Lydia E. Kavraki","l":"https://doi.org/10.1146/annurev-control-061623-094742","x":"2309.13119","d":["nav"]},
+{"t":"The Safety Filter: A Unified View of Safety-Critical Control in Autonomous Systems","a":"Kai-Chieh Hsu, Haimin Hu, Jaime F. Fisac","l":"https://doi.org/10.1146/annurev-control-071723-102940","x":"2309.05837","d":["control"]}
+]

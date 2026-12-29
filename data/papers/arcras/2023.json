@@ -1,0 +1,20 @@
+[
+{"t":"Adaptive Control and Intersections with Reinforcement Learning","a":"Anuradha M. Annaswamy","l":"https://doi.org/10.1146/annurev-control-062922-090153","d":["learning","control"]},
+{"t":"An Overview of Soft Robotics","a":"Oncay Yasa, Yasunori Toshimitsu, Mike Y. Michelis, Lewis S. Jones, Miriam Filippi, Thomas Buchner 等","l":"https://doi.org/10.1146/annurev-control-062322-100607","d":["soft"]},
+{"t":"Construction Robotics: From Automation to Collaboration","a":"Stefana Parascho","l":"https://doi.org/10.1146/annurev-control-080122-090049","d":["field"]},
+{"t":"Control of Low-Inertia Power Systems","a":"Florian Dörfler, Dominic Groß","l":"https://doi.org/10.1146/annurev-control-052622-032657","d":["control"]},
+{"t":"Control of Multicarrier Energy Systems from Buildings to Networks","a":"Roy S. Smith, Varsha Behrunani, John Lygeros","l":"https://doi.org/10.1146/annurev-control-042820-125219","d":["control"]},
+{"t":"Crowd Dynamics: Modeling and Control of Multiagent Systems","a":"Xiaoqian Gong, Michael Herty, Benedetto Piccoli, Giuseppe Visconti","l":"https://doi.org/10.1146/annurev-control-060822-123629","d":["control"]},
+{"t":"Embodied Communication: How Robots and People Communicate Through Physical Interaction","a":"Aleksandra Kalinowska, Patrick M. Pilarski, Todd D. Murphey","l":"https://doi.org/10.1146/annurev-control-070122-102501"},
+{"t":"Exploiting Liquid Surface Tension in Microrobotics","a":"Antoine Barbot, Francisco Ortiz, Aude Bolopion, Michaël Gauthier, Pierre Lambert","l":"https://doi.org/10.1146/annurev-control-062422-102559","d":["mech"]},
+{"t":"Grasp Learning: Models, Methods, and Performance","a":"Robert Platt","l":"https://doi.org/10.1146/annurev-control-062122-025215","x":"2211.04895","d":["manip"]},
+{"t":"How the CYBATHLON Competition Has Advanced Assistive Technologies","a":"Lukas Jaeger, Roberto de Souza Baptista, Chiara Basla, Patricia Capsi-Morales, Yong Kuk Kim, Shuro Nakajima 等","l":"https://doi.org/10.1146/annurev-control-071822-095355"},
+{"t":"Into the Robotic Depths: Analysis and Insights from the DARPA Subterranean Challenge","a":"Timothy H. Chung, Viktor Orekhov, Angela Maio","l":"https://doi.org/10.1146/annurev-control-062722-100728","d":["field"]},
+{"t":"Noise in Biomolecular Systems: Modeling, Analysis, and Control Implications","a":"Corentin Briat, Mustafa Khammash","l":"https://doi.org/10.1146/annurev-control-042920-101825","d":["control"]},
+{"t":"On the Timescales of Embodied Intelligence for Autonomous Adaptive Systems","a":"Fumiya Iida, Fabio Giardina","l":"https://doi.org/10.1146/annurev-control-063022-094301"},
+{"t":"Sequential Monte Carlo: A Unified Review","a":"Adrian G. Wills, Thomas B. Schön","l":"https://doi.org/10.1146/annurev-control-042920-015119"},
+{"t":"Soft Actuators and Robots Enabled by Additive Manufacturing","a":"Dong Wang, Jinqiang Wang, Zequn Shen, Chengru Jiang, Jiang Zou, Le Dong 等","l":"https://doi.org/10.1146/annurev-control-061022-012035","d":["soft","mech"]},
+{"t":"Spacecraft-Mounted Robotics","a":"Panagiotis Tsiotras, Matthew King-Smith, Lorenzo Ticozzi","l":"https://doi.org/10.1146/annurev-control-062122-082114"},
+{"t":"The Many Facets of Information in Networked Estimation and Control","a":"Massimo Franceschetti, Mohammad Javad Khojasteh, Moe Z. Win","l":"https://doi.org/10.1146/annurev-control-042820-010811","d":["control"]},
+{"t":"Toward a Theoretical Foundation of Policy Optimization for Learning Control Policies","a":"Bin Hu, Kaiqing Zhang, Na Li, Mehran Mesbahi, Maryam Fazel, Tamer Başar","l":"https://doi.org/10.1146/annurev-control-042920-020021","d":["learning","control"]}
+]

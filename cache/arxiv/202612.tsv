@@ -1,9 +1,11 @@
 0008585f27d3	2612.23648		
+002f03071680	2612.44457	yichaofu/TCR-Diffusion	
 0041d7b79359	2612.24678		
 00447d5c057d	2612.09895	LogSSim/Ego2Multi	
 00496bf76bc9	2612.39768		
 004c2a16becb	2612.02746		
 005fd3400e95	2612.30832		
+006f202694ed	2612.42174		
 009896426c9f	2612.37657		https://wu-didi.github.io/PipeKV/
 00c7700b5d72	2612.01350		
 00e8f49c0436	2612.29249		
@@ -13,16 +15,21 @@
 012c72d2896a	2612.15873		https://anonymous.4open.science/r/vla-gia-artifact-E4CF/
 01417456e33a	2612.19314		https://huggingface.co/pkulium/RoboReward-R1
 0145131a6049	2612.10919		
+0149e4c34c6b	2612.44851		
 018305d38a55	2612.17922		https://ori-drs.github.io/SAGE-Map
 0186638eb87e	2612.23337		
 01987aabfaa7	2612.30140		
+01ae301a88bb	2612.44425		
 01b8a5b566fc	2612.04783		
 01bd23ba02f1	2612.10453		
 01df867636ad	2612.30665		
 02137f03a44e	2612.08693		https://adios42.github.io/Rivet_Project_Page/
 0226ff5ea368	2612.08833		
 0227f0570fb4	2612.08572		
+025ef0cd9897	2612.42141		https://prism-locomotion.github.io
 029c2cd81d6d	2612.13380		
+02a38dba1146	2612.44319		
+02c803ebed9b	2612.44096		
 02ca9183cc95	2612.17072		https://robot-opensauce.github.io/
 02d81328f26f	2612.41331		
 02e437982487	2612.06981		
@@ -43,6 +50,7 @@
 04816daa7292	2612.01719		
 0490df35c19e	2612.13645	sweta-98/RSAI_VLA_interp	
 04ab7aaf1e80	2612.12567		
+04ace48f0d12	2612.43862		
 04afe98a99ff	2612.05971		
 04b49972faf3	2612.06255		
 04e338d567b4	2612.21962		
@@ -55,6 +63,7 @@
 0580630071f7	2612.16691		
 058c3266d893	2612.17322		
 058fb7f46f0f	2612.23708		
+059601487510	2612.44077		
 059d13c293e6	2612.04460		
 05b262d92b4e	2612.20116	hku-mars/Cone-LIO	
 05f4cce8698d	2612.06518		
@@ -74,8 +83,10 @@
 07523573477a	2612.07732		
 075c1a1f5463	2612.06185		
 075c80496bc3	2612.06836		
+077776085cd9	2612.41662		
 077ddbb8f00c	2612.01901		
 078d07995292	2612.08524	Shahriarmsakib/emg-robust-toolkit	
+0796c5317862	2612.45315		
 07a72fad715b	2612.01237		
 07af60ed57b3	2612.37900		
 07af64e16fe7	2612.14654		
@@ -84,8 +95,10 @@
 0844fd54c205	2612.01101		
 08475b39e918	2612.09509		
 085b5afb13d7	2612.25825		
+086dfbf48a58	2612.42814		
 08822f4be089	2612.23913		https://zyshan0929.github.io/Cosmos-Latent-Policy/
 088903a9db9b	2612.37438	teee000/Roll-JEPA	https://teee000.github.io/Roll-JEPA/
+088c2726a5bb	2612.43010		
 08e704da690b	2612.18207	miro-dynamics/mirohand	https://mirod.ai/en/blog/mirohand-1-0
 0902fa9c7375	2612.15864		
 09082c175888	2612.18007		
@@ -98,6 +111,7 @@
 099fc7ebd4db	2612.38079		
 09c36ca0977a	2612.16912		https://aus.bot/research/CodeScaff/
 09c703a01541	2612.12560		
+09ff92e39ed7	2612.43021	HumyuShi/MidRobo	https://humyushi.github.io/MidRobo/
 0a27375b2565	2612.41073		
 0a3c86425370	2612.19481		
 0a59bd36be51	2612.12536		
@@ -113,6 +127,7 @@
 0b3e5b2fd567	2612.01612		
 0b4a7df750ff	2612.11710		https://tts-eval-visgen.github.io
 0b595579f002	2612.18632		
+0b65d5cd803c	2612.42510	Evoverse-Lab/Narua-0	
 0b89c2226c87	2612.40603		https://xpeng-robotics.github.io/gram/
 0ba5a6e0a524	2612.20830		https://zhechen003.github.io/Quad-Explorer/
 0bcc491ed7c8	2612.28726		https://rac-nav.github.io/
@@ -132,9 +147,12 @@
 0e25bb2b4602	2612.40345	lasr-lab/tactile-token-pruning	
 0e6748b859bb	2612.36778		https://spacetime-vision-robotics-laboratory.github.io/navigate-on-the-fly/
 0e7380bc5554	2612.38806		https://publications.digitalphysics.se/forwarder-calibration/
+0ea653b50a52	2612.44311		
 0ea77840e9ca	2612.27881		
 0ec58fefb3b3	2612.19425		
+0ecdebb6321a	2612.42222		
 0ed1159a913e	2612.28005		
+0ee327527702	2612.43061		https://RUA-RSI.github.io
 0ee93a657f0d	2612.36946		https://vsap-robot.github.io
 0f1b005858dd	2612.22454		
 0f2bff1abab1	2612.25122		https://scalelab-evolve.github.io/roborsibench.github.io
@@ -157,6 +175,7 @@
 10adf1952abc	2612.12066		
 10b607c32311	2612.26742		https://legend717.github.io/astra-guide-vla-website/
 10ba4ec4118c	2612.30001		
+10cbe56e0475	2612.44088		http://behavior-humanoid.stanford.edu/
 10ebe61cce1d	2612.37187		
 10f8c75cae96	2612.03212	FlowerNeverFade/Not-Where-You-Think	https://not-where-you-think.github.io/
 1115444f81fc	2612.03211		
@@ -164,6 +183,7 @@
 11372380630b	2612.14212		
 11502e5b3b9e	2612.12095		
 1165acd7f9af	2612.30814		
+11874ead89ca	2612.21894		
 119b0a809503	2612.20850		
 11ff353dc71c	2612.37738		
 125fd3902268	2612.11964		
@@ -181,8 +201,10 @@
 13d3385fb0b2	2612.36161		
 13e4ccf80410	2612.14899		
 13ff94e784d6	2612.38773		
+140c79cc0eeb	2612.41909		
 1412ea177a36	2612.40245		
 14189882a616	2612.39901	mcdermatt/LiZARD	
+142a0355c1a4	2612.42812		
 1447b7d7b031	2612.00997		
 1451c7c515f9	2612.32859		
 14989c542c76	2612.41454	iPPLab/WAM-vs-VLA	
@@ -211,6 +233,7 @@
 175faff91c69	2612.37891		
 179a15fbc572	2612.26390		
 179dc6811e21	2612.29429		
+17d26ef25790	2612.45266		
 181356d102f0	2612.40796		
 18164880948d	2612.22782	lechenh/KKT-Driving	
 1817dc7a5457	2612.01307		
@@ -230,6 +253,8 @@
 1a56e77fc0b5	2612.15397		
 1a687bb8f9e7	2612.36544		
 1a73ea54ae0b	2612.13884		
+1ab021b16ac8	2612.44508		
+1b4332d0c978	2612.44652		
 1b5269074a36	2612.21807		
 1b56beb464e0	2612.19296	ShayManor/EARN	
 1b88be0a0dfe	2612.34830		
@@ -240,6 +265,7 @@
 1bc63ef57e9e	2612.21759		
 1be4e628b2f8	2612.05638		
 1bf12af556fe	2612.14276		https://jingliangli.com/TACT/
+1c1c5731b973	2612.43446		
 1c276b83c597	2612.13404		https://pbench-team.github.io/PrototypeBench/
 1c2c1540e0c2	2612.06259		https://an-axolotl.github.io/Language-Co-Design/
 1c4c661f5c59	2612.32465		
@@ -265,7 +291,11 @@
 1e7369a57825	2612.22313		https://epft.github.io/
 1e7de7768c77	2612.34614		https://tsinghua-mars-lab.github.io/RewriteSLAM
 1e976e515ec7	2612.40549		
+1e9899ca880d	2612.42899		
 1edd4f88bb5d	2612.38041		
+1ef619d92146	2612.44337	dexmal/opendm	
+1efe8a21ef22	2612.43538		
+1f0b1eaf38c1	2612.45369		
 1f11d43d208f	2612.22905		https://gtk-lab-sw.github.io/SpotlightWAM/
 1f1e5cc8765d	2612.27959		
 1f2c45e4b73c	2612.21312		
@@ -275,6 +305,7 @@
 1f8f196e8f0e	2612.14641		
 1fa168333f5b	2612.24290		
 1fd4b670eb12	2612.04948		
+1ff208a71353	2612.42007		https://nju3dv-humanoidgroup.github.io/CLARiM
 1ff97375850b	2612.31736		
 2003b9dbd4c6	2612.33253		https://notevla-proj.github.io/
 201e813ba656	2612.35689		http://tiny.cc/ft_unbias_ros
@@ -296,6 +327,7 @@
 2172b914d4ce	2612.09718		https://zhaorw02.github.io/DexWAM
 218cc0d0760a	2612.04066		
 21bc4d3d5f2f	2612.04581		
+21fa08f75326	2612.44702		
 222761ef54e5	2612.27608		
 2235c0f3ddcf	2612.09241		
 2246e3b49b87	2612.14929		
@@ -309,8 +341,10 @@
 230f79fc8c6d	2612.26252		
 23128f4feab6	2612.05151	VDIGPKU/PSM	
 23447fb5a8a0	2612.04953		
+23866efd195b	2612.41688		
 239e45cca6f6	2612.13616		
 23a4fa971dd8	2612.40433		
+23c45bb71b7b	2612.41600		
 23d056522c8b	2612.27786		
 23e90f82fcaf	2612.27750		
 23fa63e89034	2612.29612		
@@ -323,7 +357,9 @@
 2461dfc0b1ee	2612.23828		
 24676fbadf80	2612.02952		
 2475071a4fef	2612.24621		
+248102f7e9e4	2612.45141		
 24827dc831c8	2612.01397		https://genrobo.github.io/SOLE/
+249dcb66e626	2612.42946	sunnyraj10411/CRANE	
 24a9d677d16a	2612.28344		
 24b7a292a921	2612.24826		https://plann3r.github.io/
 24cbdfcf1fbb	2612.07329		
@@ -336,9 +372,9 @@
 25fd186e9d42	2612.40092		
 2605c71fda40	2612.33465		
 260b07a3460b	2612.23821		
-2615314da664	2612.21894		
 265373970028	2612.15125		
 265afe68790a	2612.23281	BM2Lab/SlicerCR	
+266cf647464b	2612.42774		https://xiaodao-chen.github.io/poinsot/
 267033bb3d8e	2612.09961		
 26822f09cbad	2612.16278		
 269eb4430573	2612.08946		
@@ -378,6 +414,7 @@
 2a6fd114d10d	2612.28455		
 2a808e5b0a68	2612.05364		
 2a9b266b6169	2612.01738		
+2ab4f871c67c	2612.42854		
 2ad39c0b7fb4	2612.20633		
 2ad3e6a29336	2612.09420		
 2b3968428482	2612.31854		
@@ -385,6 +422,7 @@
 2b5d4494b9a2	2612.10457		
 2b7471938dad	2612.31889		
 2b785f9e50d9	2612.11085		https://ea510chan.github.io/PRISM
+2b7c691f4473	2612.44017		
 2b943344170b	2612.01696	Alice-in-oven/PoolBot	
 2ba053ff0b5e	2612.01475		https://matraix-ai.github.io/PersonaRobotBench-website/
 2bf7bbe8645a	2612.01495	Lab-of-AI-and-Robotics/PhysMap	
@@ -401,6 +439,7 @@
 2d3df56feca8	2612.24487		
 2d4660695e90	2612.12256		
 2d5085437bcc	2612.24612		
+2d67a8577d19	2612.42555		
 2d6b8257b4dd	2612.38555		
 2d7aa183865c	2612.40852	Wenzhuo-Liu/AMPF-Net	
 2db6a6bf1ffa	2612.33998		
@@ -419,6 +458,7 @@
 2edcfe6fcbcd	2612.09399		
 2ef037ae7892	2612.22655		https://anonymous.4open.science/r/tdw-mat-04E5
 2ef429860773	2612.17071		
+2ef9a0805ffa	2612.43532		
 2f0666da2de8	2612.41181	yikise/RUA-Forget	
 2f2a2924a84e	2612.11178		
 2f82cbeb3d60	2612.03626		
@@ -433,10 +473,13 @@
 31209685a9f5	2612.12671		
 31289e4cb6f0	2612.37085		
 31337f89b947	2612.23979		https://ggkiller-air.github.io/UViP-Page/
+3190080274e5	2612.43755	S1inetzz/RIVE	
 31a7a6c9834b	2612.24454		
 31ac61dad513	2612.28983		https://zoushilong1024.github.io/Pelican-Sim2.0/
 31bc175b7a06	2612.08606		
+31c4f5878e93	2612.42822	romerhomerobotics/FakeVLA	
 31cadf9e7e1b	2612.10992		
+31d77d60cfa0	2612.45317		
 323706272d28	2612.14359		
 3249adf0ae7a	2612.04141		
 32825dd9b9c1	2612.28134		
@@ -447,7 +490,9 @@
 338c488d1cf7	2612.09116		https://diopwang.github.io/EvoTac-VLA/
 3396cb0a40b6	2612.03242	Zeyuu0920/real-time-T2S-MPC	
 33aa2be46106	2612.05862		
+33dac8f0243a	2612.42813		
 33e6a7e362b1	2612.01147		
+342107041793	2612.42644		
 342d4d068b79	2612.35134		https://siplab.org/projects/vaic
 34501b72e616	2612.03963		
 3465855731b5	2612.32297		
@@ -481,8 +526,10 @@
 37b87d3eb12c	2612.27036		
 37cfadc46c54	2612.40144		https://michigan-traffic-lab.github.io/mgi_testing/
 37eb56ab3257	2612.30320		
+37ef42f925ee	2612.44303		
 3851fa6e854a	2612.33497		
 38560da51835	2612.14322		
+38591d920515	2612.44887		
 38801043bf21	2612.32233		
 3881daf56faf	2612.08628		
 389e9e53cd6b	2612.09139		
@@ -493,15 +540,18 @@
 3964044f5cf9	2612.23756		
 39b73c544fa7	2612.25707		
 39babf294d05	2612.15245		
+39e1d0475da5	2612.44790		
 3a087f061401	2612.04362		
 3a1347f52038	2612.14139		
 3a1f1012d08b	2612.12266		
 3a25abfa83e4	2612.20904		https://rtgr-robot.github.io/
+3a26a53d7391	2612.41852		
 3a2b61a3bd2e	2612.20742		
 3a9e2452204a	2612.26667	Cosys-Lab/SpokeSLAM	
 3ab56b873b8d	2612.16706		
 3ab60d1b6a5d	2612.34244		
 3abf3295c634	2612.41306		
+3ae5aed9611c	2612.45018		
 3af3e612aa59	2612.06735		
 3afab7797190	2612.31680		
 3b1a43815b58	2612.12431		
@@ -524,7 +574,7 @@
 3c95bda39688	2612.32261		
 3ca3a44fd43f	2612.17541		https://worv-ai.github.io/collaparte/
 3cbcac467924	2612.02072		https://happen-fan.github.io/cliffstop/
-3cbd9623b701	2612.26425		
+3cbd9623b701	2612.26425	robbyant-research/TwinTrial	
 3cc606018d94	2612.09137		https://empowerment-in-hybrid-dynamics.netlify.app
 3cc7ffc9fc29	2612.14425	Mad-PCLs/SEAL	
 3cc8c72d91fe	2612.22437		
@@ -536,13 +586,17 @@
 3d170c4d0682	2612.41448		https://lostxine.github.io/MWMs/
 3d232e247941	2612.25878		
 3d540bea79cb	2612.32280		
+3d6f8adfed8a	2612.42714	ashesh8500/local-planning-world-models	
 3d82bd49f070	2612.21728		
 3d993c6d6cc8	2612.24836		https://artificer-ai-lab.github.io/AMiND/
 3da5f07892da	2612.34071		https://cyw-3d.github.io/projects/CoSiT/
+3dc6585b7f75	2612.44071	ReaganWu/TouchOrPose	https://reaganwu.github.io/TouchOrPose
 3dccf0b6c87c	2612.16123		
 3dd4618a02ff	2612.09569		
 3e1c8e2b96ac	2612.04896		https://lukelin-web.github.io/pat-website/
 3e258c980653	2612.04816	chen-psi/EgoProof	
+3e2624ce24f4	2612.41645		
+3e2bbac48d13	2612.44390		
 3e3875b9c0f2	2612.07233		
 3e47e4b52aa5	2612.06980		
 3edc93eb0c05	2612.01522		
@@ -551,6 +605,7 @@
 3f792c906266	2612.10741	YueWangWE/WE-Dream	https://yuewangwe.github.io/WE-Dream/
 3f7c5fad9c59	2612.02921		
 3f8c84b9310f	2612.25745		https://fffstrong.github.io/Web-VLA/
+400f43ad61dc	2612.41799		
 401269c56990	2612.12293		
 4012d88e0844	2612.01146		
 402f9fe16dac	2612.28861		
@@ -559,6 +614,7 @@
 406eeb1bd262	2612.36147		
 407d8d2c8260	2612.26540		
 408fb6e0d19d	2612.27774		
+40ddb749bc34	2612.42047		
 40f4deaf889b	2612.30283		
 412261354225	2612.14840		https://rvp-group.github.io/duo-detailing-unknown-objects/
 41262810167c	2612.12116		
@@ -588,6 +644,7 @@
 44f0ee23533e	2612.04162		https://dex-scale-framework.github.io/
 4539a4222bb0	2612.21161		
 459189ef7865	2612.09686	RedwhiskeredBulbul/llmgame	
+45c976f0a0c5	2612.42508		https://jasonshiii.github.io/RoboTisan/
 46343746f6b6	2612.02234		https://sreeharirajan.github.io/projects/ENACT/
 466f55008148	2612.25782	IRMVLab/fetchbench-protocol	https://irmvlab.github.io/fetchbench-leaderboard/
 4674551fc28f	2612.07939		
@@ -596,6 +653,7 @@
 477028fb0856	2612.24082		
 47ceb8508063	2612.29072	czg1225/PEAR-Go	
 47e499c14158	2612.38470		https://robogeo2027.github.io/
+47f41b5bd929	2612.43752		https://suchenl.github.io/ManyWorlds/
 47f844367a51	2612.10228		
 48126f2d0937	2612.15177		
 4815ceef3d7b	2612.01027		
@@ -609,8 +667,10 @@
 48d87f6340fb	2612.16277		
 48e6a852e462	2612.15277		
 48e8101938ba	2612.09247		
+48f719392861	2612.44827		
 490979da8477	2612.40660		
 4910c8b5c802	2612.26116		
+491f7774ffac	2612.41753	N6isy/EEAfford	
 492375ae644e	2612.24835		https://anneal.dex-gem.com
 4945af21a7cb	2612.01640		https://deepplants.github.io/agromap3d/
 4953f7ddd02d	2612.29141		
@@ -626,14 +686,17 @@
 4a20d80ea07c	2612.38303		
 4a3f892e2e37	2612.33888		
 4a4380a74de3	2612.09600		
+4a5ec6dd8256	2612.44872		https://huggingface.co/spaces/shun1968/cobot-admittance-embodied
 4a6156441351	2612.09072		
 4ab2c850ff90	2612.36156		
+4abf3c64c48e	2612.41945		
 4acb5e019de8	2612.34096		
 4ad23425f3fc	2612.12633		
 4ae1f9674972	2612.31749		https://anonymous.4open.science/r/RITE-8753/
 4aeebe497d80	2612.34011		
 4b0d601ed446	2612.36406		
 4b32e82a1ffd	2612.04051		https://PACE-embodied-robotics.github.io
+4b430df22864	2612.42826		
 4b59315d8d20	2612.23404		
 4b618342a6ac	2612.12156		
 4b6628f03236	2612.39153	Antony-SS/learned-dynamics-and-symmetry	
@@ -651,14 +714,19 @@
 4d0eef70bfb1	2612.38437	Hongyoungjin/nudge	https://hongyoungjin.github.io/nudge_website/
 4d68270edcd4	2612.12970		https://kaijieyin.github.io/PokeVIO-page/
 4d8c33bbfccf	2612.06431		
+4da026af15c4	2612.45377		
+4e1cdafbd2b6	2612.44714		
 4e2420e581b5	2612.12579		
 4e32c143fe27	2612.34194		
 4e487c3b02a3	2612.22352		
+4e72c3ddadde	2612.44304		https://primotion-ai.github.io/Paidex/
 4e76186e3057	2612.39231		
 4e95ed5d4723	2612.30630		https://solis-robotics.github.io/
+4ea219d71243	2612.44446		https://humanoid-fdm.github.io
 4edb52b8d2c3	2612.14810		
 4ee91f641ee7	2612.08902	felirox/ExtentPVT	
 4eeeafc30035	2612.09481		
+4f27d194888e	2612.42300		https://krafton.ai/blog/dexharness/
 4f34f0066c47	2612.41437	RLinf/RLinf	https://rua-r1.github.io
 4f5f18ce1fb2	2612.23722		https://envdex.github.io
 4f60c86e3152	2612.21387	correlllab/swistrack	
@@ -677,7 +745,10 @@
 5137812d71a7	2612.19549		
 516d637acd3e	2612.04327		
 51772fa5f68b	2612.19386		
+5196952210c2	2612.43528	seochan99/RobotEtiquette	
+51b27ffb3412	2612.42928		
 51d0c81f40d2	2612.17758		
+522d058751a6	2612.45130		https://chujie-wang.github.io/S2Ctrl/
 5255895229b3	2612.13865		
 525fdcafc427	2612.14008		
 52787327126a	2612.38163		
@@ -764,11 +835,13 @@
 5c5fdfcc7407	2612.21715		
 5c7c8f5379d3	2612.31641		
 5c7ea82211da	2612.38306		https://wuro-ai.github.io/WorldRUA/
+5c8591880aa3	2612.44628		
 5caf6ab84b2b	2612.26967		
 5cb493b3b6b4	2612.35513		https://driving-lrm.github.io/
 5cd3f1c34067	2612.23233		
 5cd75f858cc0	2612.00978		
 5d3293fa195e	2612.36295		
+5da0102b2194	2612.43366		https://e5prit.github.io
 5da8d7bf8394	2612.35170		
 5db2fc5731f2	2612.12243		
 5dc4a967bab4	2612.25751		
@@ -805,6 +878,7 @@
 61ddf6bd83ed	2612.09601		
 620a88c4e609	2612.28667		
 6219f8b5abfb	2612.32184		
+621b2e813856	2612.41612		
 623b6c33c0bb	2612.36781		https://vast-eden.ai/?p=mira-action
 623b72a3f2ea	2612.34399		https://cidautai.github.io/MEIGA
 62456f58a49f	2612.25728		https://ru-arcl.github.io/ADAPT-M/
@@ -818,11 +892,14 @@
 630dd134706d	2612.34004		
 631af94e598b	2612.09675		
 632262aa63f4	2612.37531		https://hea1or.github.io/PER/
+632d2c7f642c	2612.42338		
 636775971893	2612.15210		
 636fc3a227b5	2612.40061		
 637116907d46	2612.25795		
 63a9274949b6	2612.06021		
 63d18812d97f	2612.21380	jehrenstonemann/DriveDistill	https://drivedistill.github.io/
+63f43c343314	2612.43759		
+6425a6814297	2612.42070		
 642ecb5dbe6e	2612.39577		
 6430a2d85f02	2612.29441		
 643c26e8ccd7	2612.06850		https://sglab.kaist.ac.kr/CoRGI
@@ -853,6 +930,7 @@
 68e4b96e07fc	2612.39884		
 690301d963c3	2612.10357		https://www.dstarai.com/cario/
 692a4d46def4	2612.30418		
+696a69c66eac	2612.44265		
 6995d22b49d8	2612.17737		https://alpacarobot2026.github.io
 69af04cc9b83	2612.34336	peacelwh/StateVLA	
 69b883470aca	2612.01467		https://bigmbigk.github.io/ponix
@@ -885,6 +963,7 @@
 6c35d88f294c	2612.18819		https://leggedrobotics.github.io/dexanchor/
 6c3f30370080	2612.24933		
 6c6a140aa8d4	2612.40282		
+6c79cc5ac60c	2612.44926		https://wrchen530.github.io/kinvas/
 6c864b7e7b89	2612.37020		
 6ca6767c86c7	2612.35640		
 6ca8513da925	2612.26521		
@@ -967,6 +1046,7 @@
 73e5363fbfd6	2612.33748		https://parallel-disassembly-planning.github.io
 7408959547c6	2612.17563		
 740e23859a79	2612.26488		
+741ecc8c1c27	2612.44639		
 74501a8ba54e	2612.05650		
 746ff0c341d8	2612.39476		https://yueyin27.github.io/glassmaker-page/
 74767a2d1be2	2612.32223		
@@ -984,6 +1064,7 @@
 75d31360e3b0	2612.01887		
 75e58ad4c3a7	2612.22314		https://anonymous.4open.science/r/Crist
 75e6e41e8ffb	2612.21757		
+7605972c0cce	2612.43326		
 7619ef832c05	2612.38184		
 76669118d575	2612.25726		
 76777d98a93a	2612.35514		https://simon-agentic-humanoid.github.io/
@@ -994,6 +1075,7 @@
 7745defbe52a	2612.16918		https://weiyu0726.github.io/midivla/
 7747acf2da90	2612.34776		
 77573bdecfe5	2612.30624		https://crossttt.github.io/
+776642b5ecb8	2612.42372		
 77675071cf1e	2612.02003		
 776f464325bb	2612.11304		
 77753d1063ba	2612.35238		
@@ -1027,6 +1109,7 @@
 7b0dd0b9529c	2612.38369		
 7b118deee731	2612.17795		https://umi2umi.github.io
 7b12f856dcc2	2612.08337		
+7b1dc9849e87	2612.42507		
 7b62740d9601	2612.07779		
 7b7b1608b591	2612.09684		
 7b920d5e3cd9	2612.37560		https://cisl.ucr.edu/CooperTrace
@@ -1041,12 +1124,16 @@
 7c5dd1e27321	2612.33834		
 7c96ea2e93e2	2612.23701		
 7d08af32f00f	2612.09193		
+7d2694723ff3	2612.44619	FudanCVL/Inverse-Forcing	https://huggingface.co/FudanCVL/Inverse-Forcing
+7d505b651818	2612.45358		https://mimicduo.github.io
 7d5bf14820d8	2612.35342		
+7d5c2da34705	2612.44202		
 7d71593fda99	2612.20225		
 7d830b8f71c0	2612.15199		https://dejaworld.github.io
 7dcc9fc18591	2612.10251		
 7dd387323a91	2612.19468		
 7ddf63fa1e01	2612.16581		
+7e014bbfd9ea	2612.42533		
 7e1e71fb6ecd	2612.04167		
 7e205c622a7c	2612.32974		
 7e55cd386e43	2612.35371		
@@ -1054,16 +1141,19 @@
 7e8f64c0521f	2612.13357		
 7e9b3c6df97f	2612.01416	chelseaalex/LATCH-VLA	
 7eea1b5a4605	2612.30207		
+7f09387685af	2612.41626		
 7fb459508670	2612.17877		
 7fb5a08a8b58	2612.10401		https://crkdljh.github.io/KPE-AC/
 7fb77db37c6d	2612.13083		
 7fbc8f248d43	2612.28804		https://empactlab.github.io/SpikeWAM
 7fdd5b7d4fe9	2612.24428		
 8005b00d1a96	2612.28387		https://chaiying1.github.io/projects/GAF-WAM/
+8029db2190c0	2612.44350		
 8041dbd0ccb4	2612.24430		
 8048d45a5adf	2612.23736		
 805f030a017f	2612.33569	YS-IMTech/EmbodiedStudio	https://ys-imtech.github.io/projects/EmbodiedStudio/
 80aa4f4c44bd	2612.22822		
+80f8f9bdbacc	2612.42096		https://le1a1le.github.io/bimanual-residual-rl/
 80fb31938b9a	2612.18668		https://thinkercosmos.ubtrobot.com/thinker-rsi/
 8103caf2b899	2612.07450		
 8112ed3591c2	2612.08793		
@@ -1083,6 +1173,7 @@
 82861a030f7a	2612.30529		
 828de337bc61	2612.38055	minhduc251101/DRG	
 8290b75cb831	2612.08887		https://demoshift.github.io/
+8298f5e29de2	2612.43483		
 82a9d286efcb	2612.06090		https://sage-physicalai.github.io/sagevla-a2
 82ab80220577	2612.37229		
 82de07f03569	2612.00957		https://robosimready.github.io
@@ -1095,6 +1186,7 @@
 84562b30b234	2612.13239		
 845a49387f21	2612.10789		
 845c0c29bf99	2612.01298		
+8489a27e9afa	2612.44305		
 849317c31ba9	2612.06973		
 84bed24b3d3d	2612.04318		https://robots-last-exam.com/
 84e46367f41f	2612.15683		https://nvidia-isaac.github.io/FORM-HOI/
@@ -1104,6 +1196,7 @@
 8545f3f4f7ba	2612.29351		
 856a84e8b33a	2612.14378		https://jingliangli.com/DaP/
 856ce28c6668	2612.22178		
+858287125955	2612.41686		
 858c5e2858a5	2612.15228		
 85a8dbbf171a	2612.31577		
 85b5e130da73	2612.08583		https://unveil-humanoid-operators.github.io/
@@ -1113,10 +1206,12 @@
 8622cbf22970	2612.24219		
 863011ac0458	2612.15352		
 8637cf695805	2612.37756		
+864e9ea5d540	2612.45039		
 867c9c1961a9	2612.08624		
 86a3586fad59	2612.12375		
-86b93fc967d8	2612.14417		
+86b93fc967d8	2612.14417		https://edit-policy.github.io/
 86dc6d245d6b	2612.29012	Pampaj7/TETHER	
+86dfae598c69	2612.42894		
 86e12f74a8ff	2612.17623		
 86f261711561	2612.05733		https://adaptive-vla-reasoning.github.io/
 87640a1cea43	2612.11631		
@@ -1131,7 +1226,7 @@
 88f5a46a614a	2612.08560		
 89042f9595d2	2612.16385		
 890c337e3b60	2612.03322	kc-ml2/NavOCR	https://neurips.cc/virtual/2026/poster/139357
-892410325cf0	2612.21978		
+892410325cf0	2612.21978		https://zhaw-ema.github.io/soloxr-page/
 892816d780fd	2612.04328		
 89303afdec0f	2612.36837		https://reachomk.github.io/wheremoves/
 8956acee2eb9	2612.09451		
@@ -1148,6 +1243,7 @@
 8a74b7dbcc4a	2612.14127		https://yhc-1.github.io/SoLO/
 8a88e3f23b02	2612.00695		
 8aac25fdedb6	2612.36624		
+8aaec69a1e61	2612.41679		
 8af2afdbf519	2612.29342	DAGroup-PKU/SwiftWAM	https://dagroup-pku.github.io/SwiftWAM/
 8b06be112333	2612.13359		
 8b0a4fae6fac	2612.40783		
@@ -1155,6 +1251,7 @@
 8b479f1c7d50	2612.36153		
 8b7aaf6303b4	2612.38316		
 8b81e4835d2b	2612.33360		https://kafeiyin00.github.io/OmniCone/
+8b88ed53362d	2612.44705		
 8b97bb9f452d	2612.16904		
 8c4f5dfe3862	2612.38246		
 8c8271fbe921	2612.10434		
@@ -1164,8 +1261,11 @@
 8ccf0ca3928a	2612.29099		
 8d10c3fd50b2	2612.16551		https://ray-cal.github.io/
 8d139ac88fff	2612.14553		
+8d2ea5cf6afd	2612.43681		
+8d31fa2bbb13	2612.41474		
 8d490c51d194	2612.05002	Harbara-Ai/ManipISA	
 8d4d378237be	2612.27617		
+8d635a936c4b	2612.44085		
 8d6be5305e6b	2612.17024		
 8d8056c80889	2612.21433		
 8d93e8fc5b88	2612.34207		
@@ -1175,6 +1275,7 @@
 8e39d71b0c34	2612.40137		
 8e4e2bbea0a0	2612.20980		
 8e5d47b0dcc3	2612.14725		
+8e95b0ab57d3	2612.37123		
 8eb3a4cff374	2612.03794		
 8ec97dcc3869	2612.10326		
 8ecc6aac15e1	2612.04911		
@@ -1182,6 +1283,7 @@
 8ef5ec79eb39	2612.08607		
 8efe272d745e	2612.30215		
 8f1e913abac6	2612.28301		
+8f421818016f	2612.44575		
 8f468aaf013c	2612.09613		https://lz6years.github.io/AeroPilot-Docs/
 8f4a2c7e25ac	2612.27577		
 8f893892af41	2612.05133		
@@ -1198,6 +1300,8 @@
 90c07724e31f	2612.07133		
 90c1e0034252	2612.24602		
 90c2e47710f6	2612.34118		
+90f516c045d6	2612.41999		
+9110697a6641	2612.41875		
 9136b895e38a	2612.01340		
 9186b43d52e3	2612.09942		
 91a75e475160	2612.03543		
@@ -1205,6 +1309,7 @@
 91d827a2e177	2612.24717		
 91e1faf9a771	2612.05026		https://scholarchoi-yjchoi.github.io/HuGEM/
 91f17d89c1bc	2612.20047		
+91fa4099895c	2612.42551		
 921f7dd14a31	2612.31180		
 9238a2a3166b	2612.19615		https://happyeureka.github.io/shape
 9275cd162a9f	2612.26312		
@@ -1239,21 +1344,25 @@
 95b929670b80	2612.09871		
 95d5549c1fed	2612.30328		https://rdu-agent.github.io
 95f43d85e054	2612.21203	sfarzan/drift-aware-cooperative-localization	
+960d596e4d8b	2612.43654	rvp-group/gold	
 9617a614957a	2612.40767		
 9663322cc269	2612.12968		
 96793cbe9b38	2612.26043		https://litis-spectra.univ-rouen.fr/
 967ca3cfa928	2612.25700		
+96ada1d0ba35	2612.44045		
 96af5fb326a2	2612.32128		
-96d7e668e1fa	2612.06941		
+96d7e668e1fa	2612.06941		https://tdsmike.github.io/TRACE/
 96fa20e8e76d	2612.03374		
 9742e43eb778	2612.29779		
 976397fb0962	2612.32028		
 9771e08e0af0	2612.22083	lzrbit/opal-vla-study	https://huggingface.co/datasets/lzrbit/opal-vla-study
+977552d69093	2612.41737		
 97796b94f000	2612.31969		
 97b9e89367e3	2612.10332		https://shunkaizhou.github.io/code-as-dagger/
 97ebcdc82a78	2612.07129		
 980087313b51	2612.30970		
 984c528deead	2612.11911		https://gulucaptain.github.io/RoboKata/
+986f38a23ed0	2612.44533		
 98c843c3db0c	2612.24638		
 98c969bfd782	2612.23745		
 98e59609633d	2612.31692		
@@ -1262,7 +1371,9 @@
 9971c48a4a8a	2612.05833		https://dnjsxor999.github.io/Agentic-Motion-Adaptation/
 99cf0aaf9dd7	2612.30436		https://heycine.github.io/
 9a09f21c943e	2612.14886		https://gabrielpeixoto-cvai.github.io/en/projects/presage/
+9a0d8b3f5b7d	2612.42786		
 9a1355e1b45e	2612.16143		https://hyeonbeomchoi.github.io/projects/vsas/
+9a2f4db926cb	2612.45239	boss-server-ops/OmniRUA	https://boss-server-ops.github.io/OmniRUA-Page/
 9a31ee337ad8	2612.08977		
 9a345170641e	2612.08233		https://shard-jailbreak.github.io/
 9a5181481dc8	2612.33332		
@@ -1274,7 +1385,9 @@
 9abf7aeec106	2612.26777		
 9ac5996f8179	2612.11841		
 9ae378201a83	2612.29867		https://63days.github.io/drift-wam
+9aec589a7c6c	2612.43051		
 9afd1d28a986	2612.37273		
+9afee4f39b67	2612.44403		
 9b4fb2187209	2612.00969		
 9b5ff3fce338	2612.05756		
 9b864c44b469	2612.16512		
@@ -1301,6 +1414,7 @@
 9d70adee2251	2612.16079		
 9d9e60ae5c44	2612.06623		
 9da582c173dc	2612.32482		
+9dc6828e57ae	2612.42851		
 9de10fec9c96	2612.08637		
 9df424bffc5d	2612.06306		
 9dfbe3ded0f8	2612.03699		
@@ -1311,12 +1425,14 @@
 9e84601aee86	2612.19774		
 9e98e9818f07	2612.07501		
 9ea69a23d73b	2612.22624		
+9eb01498b87e	2612.42018		
 9ed20fd58f85	2612.13415		
 9edd6553848a	2612.37206	Celveen/ECP-JEPA	https://ecp-jepa.github.io/
 9ef10aa0f9b3	2612.37516	xwzhang221/RUA-Arena	https://xwzhang221.github.io/RUA-Arena/
 9efc7da466fe	2612.06207		https://phai-lab.github.io/ViewNext/
 9f3d6fa7c0d0	2612.10615		
 9f5d4393eb58	2612.35226		
+9fa604e3da56	2612.45193	fast-rua/ORA	https://fastrua.ai/ora
 9fc449aa3032	2612.25144	curryabalone/PokeBot-Code	https://poke-it-bot.github.io/
 9fc74802ea92	2612.00968		
 9fd7c41479e0	2612.04361		https://chloeqxq.github.io/egoco/
@@ -1345,6 +1461,7 @@ a2860b6e7d5b	2612.18894
 a2a371d19c10	2612.06297		https://research.nvidia.com/labs/amri/projects/RoboLINE
 a2daf7c41264	2612.14616		
 a2ed0fe04aab	2612.10500		https://cosdeneb.github.io/discoflow/
+a31a88b23f40	2612.42731		
 a3243b6eb86b	2612.31068		
 a34a0811b570	2612.05648	hesd10/trajectory-diagnosis	
 a357e7d67b6e	2612.02012	FudanCVL/roboescape	https://FudanCVL.github.io/robotics/roboescape/
@@ -1353,6 +1470,7 @@ a3b085b976ee	2612.08581
 a3caa9e926b4	2612.06469		https://ai4ce.github.io/DejaVenu/
 a3d694873e4c	2612.40398		
 a3de543e6317	2612.22936		
+a3e536b24130	2612.42431		
 a3f3cdff93cc	2612.19910		
 a406c8c82488	2612.11668		
 a40e1f7850c9	2612.18550		
@@ -1360,6 +1478,7 @@ a417fdfe0c24	2612.03290
 a452b9613659	2612.26376		
 a4efe75cdf47	2612.40532	worldEngineDev/WEDex-Harness	https://worldengine.ai/wedex/
 a4f560fe1d04	2612.22791	DataArcTech/Bayesian-RUA	
+a4f88ca04f61	2612.43249		
 a4fb0b530dcf	2612.29641		
 a50d686d5f8c	2612.33920		
 a53684fde3ba	2612.18240	mikamikasuki/One-More-Look-and-It-ll-Explode	
@@ -1427,9 +1546,12 @@ ac10136f0588	2612.13193		https://robota-ai.github.io/robota-rsi/
 ac5af1aea8ee	2612.30428		https://macstepien.github.io/PAO/
 ac698fdbb4d2	2612.35391		
 ac795055d57b	2612.02973		
+ac957ac3a981	2612.43639		https://godnpeter.github.io/PointmapVLA-projectpage/
 acb442424522	2612.23794		
+acb7b1d5f46b	2612.45040		
 acb8e6364967	2612.17805		
 acc8a7d111bc	2612.11970		
+acf9269d976c	2612.41881		https://synthoid.cn/verifiable-experience-rsi
 ad14ce93ed9f	2612.14455		
 ad3bcbbba4dd	2612.10786		
 ad4d3e270d19	2612.03948		https://rcl-robotics.github.io/emr-project/
@@ -1482,6 +1604,7 @@ b1fc538407fc	2612.06487		https://aidx-lab.org/2026-humanoids-contact/
 b2012fc13928	2612.10984		
 b21916924451	2612.06035		https://events.avisengine.com/conferences/summit26
 b2193165a49d	2612.11313		
+b22d98d99f5c	2612.42238		
 b2314cafe219	2612.10255		https://still-tech.github.io/fit/
 b24bb217dde8	2612.19034		https://www.di.ens.fr/willow/research/plami/
 b27ea2d14e67	2612.39744		
@@ -1490,6 +1613,7 @@ b2d53a59091b	2612.13374
 b2df9ac64248	2612.36025		
 b3124a6348b4	2612.10080		https://physicalharm.pages.dev/
 b34971806a6a	2612.01700		
+b39bb47f71e8	2612.44153		
 b39d69662e74	2612.22349		https://superdexgen-project.pages.dev/
 b39fcda700a0	2612.24940		
 b3e5dd1b40e3	2612.04358		https://wang-yinxi.github.io/SomaWAM/
@@ -1504,6 +1628,7 @@ b48caac7dc94	2612.07000
 b494187f0184	2612.14287		
 b49fc263f8a1	2612.01893		
 b4ee4b7c147e	2612.37610		https://geyi-fan.github.io/Talk2Switch/
+b4ff4284e0c1	2612.44968		
 b50c0f38bcb3	2612.10306		
 b5408595b764	2612.18220		
 b55d2911887b	2612.24268		
@@ -1515,6 +1640,7 @@ b5d076e57f92	2612.33169
 b5ead9e57cbd	2612.19655	Xuerui-Wang-oss/BENI_PARKOUR	https://huggingface.co/spaces/XueruiWang/beni-parkour
 b5efe0057e55	2612.14391		
 b6103eaba7bb	2612.38386		
+b621f0ed88ca	2612.45080		
 b65173dffd3e	2612.30703		
 b65ee8f2a73b	2612.27229		https://orangesodahub.github.io/Cardea/
 b6729eea9368	2612.40879		
@@ -1531,6 +1657,7 @@ b89a2e1f44f6	2612.33090
 b8ad25d21633	2612.38641		
 b8bb07084e67	2612.40194		https://yanty123.github.io/voxwam/
 b90a0a214760	2612.12448		
+b90ed7ede18a	2612.42242		
 b94197d2ffaf	2612.18940		
 b95e040bf9c0	2612.20474		
 b98276203f0c	2612.09794		
@@ -1540,6 +1667,7 @@ b9db2aae3086	2612.31958
 b9fad7a4f8c3	2612.18043		https://repract.github.io/
 ba0563731048	2612.39551		
 ba3c3efcf2f9	2612.18778		
+ba506740a5cb	2612.42925		
 ba792bf31826	2612.36454		
 ba93d96b9927	2612.37938		
 baca0cce0d34	2612.04702		https://aletarsi.github.io/grasp_unknown_objects/
@@ -1552,6 +1680,7 @@ bbf7f98b4d87	2612.40615		https://primorlee.github.io/NetScribe/
 bc19157ca7ed	2612.11451		
 bc2c17a95b32	2612.40755		
 bc2fc90fd123	2612.32182		
+bc8224efb265	2612.43238		
 bc97a8a0a7a6	2612.26305		
 bc987701ae7f	2612.41243	ForgeAI-Robotics/YanLing	https://forgeai-robotics.github.io/YanLing/
 bc98f5f67148	2612.17745		
@@ -1560,6 +1689,8 @@ bcb9d90a80d9	2612.38757
 bcdad622c73b	2612.16599		
 bce47938eb5b	2612.13773		
 bcfe1dad8647	2612.02557		
+bd0d56d19703	2612.43337		
+bd36b26d02c3	2612.43513		
 bd6da4ac46e5	2612.24864		
 bd83940bf806	2612.06219		https://disasterworld.github.io/
 bd8610bffec3	2612.02433		https://relate2act.github.io/
@@ -1568,6 +1699,7 @@ bda7f89062e4	2612.24271
 bdea93bd3638	2612.30865		
 be0894a06a54	2612.04142		https://rcl-robotics.github.io/VIStream/
 be15b376637c	2612.38032		
+be3ba9964eab	2612.45295		
 be6d88b88a95	2612.27557	eyal-weiss/refit	
 bec2ade67436	2612.16584		
 bed89dc8365c	2612.02446		https://wasd-tasl.github.io/
@@ -1581,6 +1713,7 @@ bfe49715b95c	2612.14443	Wang-qishen/DSAL	https://huggingface.co/shmooWang/DSAL
 c0260fe5d681	2612.04053		https://mind-the-manifold.github.io
 c0317f3f7f7e	2612.40285		
 c03ac283fc01	2612.07090		
+c045dbd196d8	2612.42983		
 c04de58dfebb	2612.39254	Qingfeng-Liu/MV-JEPA	
 c072722fb904	2612.20749		
 c07e201db31c	2612.12329		
@@ -1591,6 +1724,7 @@ c0b33b55693b	2612.34851
 c0d1c5c9a2ac	2612.21992		
 c0d911033a5d	2612.14281		
 c1036d42cc8c	2612.26544		
+c12e2393014d	2612.43354		
 c1492e6b60b1	2612.03749		
 c160d94ba0d4	2612.14306	Hyunho111/WOLF	
 c162a1687267	2612.07122		https://hcplab-sysu.github.io/AP-SysID
@@ -1615,8 +1749,10 @@ c2ccd1d502e2	2612.36461	xiyuanyang45/FlashRobo	https://xiyuanyang45.github.io/Fl
 c33c2fdca89c	2612.22048	aysukaplan/SumDiff	
 c34555c65a61	2612.40964		
 c3772ae6f79e	2612.14004		https://sites.google.com/view/protoask
+c37c81b719e4	2612.42298		
 c388267f4b40	2612.30686		
 c38aca103f46	2612.21781		
+c38d5e8467ea	2612.43096		
 c3aee5e0c570	2612.09518		https://alexjunholee.github.io/local-orthogonal-atlases/
 c3dbfe3e3f1a	2612.00988		
 c3ea6d7b87fa	2612.17334		https://generative-action-synthesis.github.io
@@ -1636,6 +1772,8 @@ c50cdd5b6c0e	2612.15817
 c51c568ff948	2612.37979		
 c5378089ae2b	2612.23728		https://physics-dogma.github.io
 c552396ad92a	2612.20025	hikashi/DCTM-RRT	
+c5832ffa0d04	2612.44630		
+c59ea382bf23	2612.42403		
 c5a75a00e3b2	2612.10100		
 c633200cd039	2612.21448		
 c6393e93ea88	2612.03264		https://guochen-xv.github.io/walle-demo/
@@ -1644,14 +1782,18 @@ c648355d5838	2612.35284
 c6850bce268a	2612.26910		
 c68fc9adb14e	2612.16165		
 c695baa1287a	2612.19001		
+c6ab3d6012f7	2612.42625		
 c6f63f78613d	2612.03235		
 c71895f5bf9a	2612.15111	Algoryx/agxcave	
+c77b2ce8a89d	2612.45000		https://biham2027.github.io/
 c77f417e1776	2612.31402		
+c7d2dab26e66	2612.43891		
 c7dd19df7aaa	2612.19876		
 c7ef33d7efb4	2612.17858		
 c7f497838510	2612.26550		
 c843ae9acbce	2612.04108		https://gaobl1024.github.io/RMA/
 c85841c682d0	2612.34840		
+c8733818db2e	2612.42122		
 c880a9c337b3	2612.21677		
 c8a498ac2717	2612.10340		
 c8b0dbb963ac	2612.01597		
@@ -1661,11 +1803,14 @@ c8e5843b3a75	2612.20068
 c960da06e854	2612.01851		
 c9664fcb312b	2612.06597		
 c9fc8c1a3263	2612.16392		
+ca2170ec4004	2612.41839		
 ca44a4ef0a8a	2612.34292		
+ca47c206bb0f	2612.44993		https://yoontaecho.github.io/pact/
 ca4acd77e05a	2612.17848		
 ca69cffe7634	2612.33859		
 caaaa4dc3a0e	2612.17096		
 caab00cae289	2612.34886		
+caafaf8bbb61	2612.44465		
 cafda13dbdf7	2612.09755	lalayang123456-ctrl/cityloop	
 cb4b2b07bffa	2612.29367		https://zsh2000.github.io/dangerworld/
 cb9621b87f5d	2612.40330		
@@ -1694,6 +1839,7 @@ cd9e14f50ca5	2612.36339
 cd9ea54d6537	2612.12774		
 cda3b85a25ad	2612.22931		https://vr-impress.github.io/
 cdac2dc1b2b6	2612.22650		
+cdaec07ed851	2612.43260		https://hybdxxw.github.io/DexTacMimic/
 cdb6f3c99bc8	2612.14923		https://git.ieem-ka.de/simulator-environments/carlaverse/carlacoustics
 ce18aadb8997	2612.04360	Enderfga/AnyH	https://enderfga.cn/AnyH
 ce28cdba0bcb	2612.11656		https://joshmiao.github.io/UniWAVE/
@@ -1715,12 +1861,14 @@ cf368fd86260	2612.25717
 cf40fe65de50	2612.32191		
 cf6fb0e6d0b0	2612.02001		
 cf7c3c3479c5	2612.05069		
+cf9d86453628	2612.42830	AICON3/TerraCon	https://aicon3.github.io/TerraCon-Website/
 cfe239d72f93	2612.07087		
 d0011e8da6d7	2612.28177		https://sunzr25.github.io/GaeWAM/
 d00173b1b4da	2612.06923		
 d020934b05c2	2612.06974		
 d04c07c1a0de	2612.04842		
 d0742038c979	2612.09062		
+d07b6f06b6f3	2612.44221		
 d07e8a9db8aa	2612.14562		
 d07ed7d5ae64	2612.32213		
 d0a014dd4db1	2612.22023		
@@ -1739,6 +1887,7 @@ d21557a70ac6	2612.13137
 d24b31bc0edb	2612.30622		
 d252e053a48b	2612.34418		https://linzheyu1298.github.io/QH_Align_Project_Page/
 d25dee51b5b4	2612.13074		
+d260de4e964b	2612.43132		
 d26cf5683af5	2612.00846		
 d275f66f6082	2612.05331		
 d27da41b5232	2612.20216		
@@ -1759,8 +1908,10 @@ d3f7e4113561	2612.24759
 d40bc4dd3ae7	2612.21649		
 d4254138bd91	2612.12146		
 d427b50d7f7a	2612.04110		
+d43d3e70e18e	2612.41628		
 d4687ebcf7de	2612.16077		
 d477560591a3	2612.12009		
+d47a3f1cdd0f	2612.44292		https://humblegamer.github.io/aeroeva/
 d48ecabfb893	2612.24127		https://dexmal.github.io/realtime-vla-turbo/
 d4a7fa2e6a88	2612.23704		
 d4aec224e4a4	2612.16879		https://xianjiedai.github.io/what-to-follow-page
@@ -1775,14 +1926,18 @@ d57bc201d556	2612.16265
 d58595a55572	2612.04982		
 d589a3f9b456	2612.05553		
 d59371ba29fa	2612.11086		
+d5a0f021776d	2612.41525		https://longyouyuan.github.io/back-to-state/
 d5bd2f5e1d12	2612.16279		
 d5ec811c1d60	2612.14572		
 d6040e3f7cf6	2612.35352		https://robovif.github.io
 d6173151eed5	2612.16456		
 d62b21c4617e	2612.03306		https://leesangoh.github.io/rethinking-active-perception/
+d65154ca6e4d	2612.45075		
 d662ae9f4e16	2612.01788		
 d6ec0a917b8b	2612.28444		
 d6f6f1a84de1	2612.06032		https://events.avisengine.com/conferences/summit26
+d73a5c2ed89f	2612.44065		
+d7455e3d2f45	2612.44496		
 d74a11437268	2612.08247		
 d74d1c0116b0	2612.01021		
 d75b7c8fdbb2	2612.33712		
@@ -1806,9 +1961,11 @@ d88b907441c1	2612.28126		https://daehwakim.com/av-robot
 d8916ce90801	2612.09598		https://jyugo-15.github.io/Every-Step-Counts/
 d8cd693d6b8e	2612.18506		
 d904e7b5d1a1	2612.34907		https://luoac.github.io/ConfluxNav-web/
+d91f019963cf	2612.44148		
 d9442b787df4	2612.11709	PolyU-VCLab/WorldGround3D	https://polyu-vclab.github.io/WorldGround3D-page/
 d948085c1e4e	2612.15255		
 d94afb7c9682	2612.38929		
+d951d91f7ccf	2612.44241		https://eth-pbl.github.io/quadruped-guide-robot/
 d95c6b098a43	2612.06920	By-Crux/thinking-faster	https://by-crux.github.io/thinking-faster/
 d96242d69d92	2612.19531		https://current-robotics.com/currentdojo
 d98344a06c32	2612.13848		
@@ -1834,6 +1991,8 @@ dc0327d91adb	2612.10335
 dc0bbddcc858	2612.26849		https://embodiedvision.github.io/lore/
 dc139c029a28	2612.38679		
 dc172b3ce155	2612.26459		
+dc3f85f6f52a	2612.44596		https://blog.yanghai.xyz/RoboNCAP-Project/
+dc4664bbe7c0	2612.41685		
 dc5519d87f6e	2612.24579		https://phase-policy.github.io/
 dc6fcb42e88b	2612.30189		
 dc77a421aa64	2612.16508		https://alan-lanfeng.github.io/FlowRDM-website/
@@ -1841,6 +2000,7 @@ dc8355c305eb	2612.06079
 dc915387aac5	2612.36216		
 dc923bd6a929	2612.06760		
 dce207b21507	2612.36775		
+dcf2ad4bb09c	2612.42910		
 dcffbb0ff214	2612.28604		
 dd2937408708	2612.14342		
 dd3a3ba9a81a	2612.14267		
@@ -1869,11 +2029,14 @@ dfb6ea49d4bd	2612.13120
 dfd5d87d1d8d	2612.21354		
 dfea9a95e81b	2612.35259		https://research.nvidia.com/labs/agentic-robot-intelligence-lab/projects/robneme/
 e004fbf7de74	2612.10181		https://muscleman-robot.github.io
+e01235607f2e	2612.42447		
 e024a2395488	2612.04979		
+e03a1c7c574e	2612.43292		
 e075ae1b7404	2612.26890		
 e08170745375	2612.32777		
 e090fef18e8b	2612.01879		
 e099c25dc586	2612.08832		
+e0adc38e507d	2612.45387		https://look-ahead-together.github.io
 e0b4f3065077	2612.02856		
 e0cb8af7ffc6	2612.03827		
 e0f3e468e299	2612.26173		
@@ -1882,8 +2045,11 @@ e12a4b77bf3f	2612.11628		https://blinleaf.github.io/spavla
 e1360036250e	2612.36341		
 e13b1fae9a3a	2612.15412		
 e14b688798fc	2612.34621		
+e17ca76dcab9	2612.42869		
 e17db03a0b6c	2612.15687		
+e19945fd9ca5	2612.43279		https://value-sim2real.github.io
 e1a50dfe63d0	2612.05206		
+e1b3282c2970	2612.42818		https://evophys.com/models/phystory/
 e1e2ea77dfd6	2612.14355		https://twkang43.github.io/projects/bridge
 e2081289c3aa	2612.40524		
 e221354045e0	2612.06802		
@@ -1902,6 +2068,7 @@ e37ef53e9ae7	2612.22298
 e3c3b1bac988	2612.38776		
 e3c7d0e03bbd	2612.36646		
 e3d7996aa9c5	2612.32619		https://slotworld.github.io/
+e42ba9f32947	2612.42819		https://orcabotics.github.io/melt/
 e435a148f761	2612.40440		
 e4ac2a7c488d	2612.35051		
 e4cf3e64cbc9	2612.02077	Lexie-YU/LeanWAM	
@@ -1933,6 +2100,7 @@ e796b8f63178	2612.20467
 e7b813a82b83	2612.34494		https://sites.google.com/view/rtsp-net/
 e7f26e3bcbd9	2612.39819		https://rcl-robotics.github.io/ssparc-project/
 e811db0d75ea	2612.04822		
+e816d135f26e	2612.41623		
 e8386eb1d87f	2612.02179		
 e83878c664f4	2612.06821		
 e8574fdc2c51	2612.01187		
@@ -1940,16 +2108,16 @@ e85772b68d4c	2612.14392
 e892fa9885c3	2612.18377		
 e8aac74ae3a9	2612.01333		
 e8b6d99ba7d1	2612.12289		https://agentmimic.github.io/
+e8c23988d2db	2612.41960	liuforge/dont-wait-for-the-brain	
 e900d1d504fa	2612.31783		
 e9212e13c6e8	2612.30343		
 e94e14ea4d30	2612.38064		
 e96a1266d489	2612.18192	PKU-VaLuE-Lab/CoGrow	
 e9b647e4bd91	2612.39159		
 e9b6678d2eb2	2612.04919	HFTshoon/post-grasp-retrieval	
-e9bf186ada1b	2612.37123		
 e9d95af34923	2612.26796		
 ea139ccc2562	2612.06252		https://xinyuezhu.com/agentic-data-curation/
-ea2d32213728	2612.33436	SII-LiuLab/Demo2Eval	https://sii-liulab.github.io/Demo2Eval/
+ea2d32213728	2612.33436	OpenManiHub/Demo2Eval	https://OpenManiHub.github.io/Demo2Eval/
 ea3672ca4ea0	2612.39037		
 ea469e9742b6	2612.28180		
 ea47563a03f2	2612.08660		
@@ -1960,9 +2128,11 @@ eac4882ffbdd	2612.35065
 eaed49ff8397	2612.24042		https://eyhy.github.io/proximity-trigger/
 eb0da9b540fa	2612.12466		
 eb21580d3ec7	2612.32091		
+eb23ffbd5f25	2612.42905		
 eb26e1351ca2	2612.09630		https://pai-router.shlab.org.cn/
 eb552c44fd9d	2612.05173		
 eb9b0f07296c	2612.07001		https://smrg-aist.github.io/proj_mz_apc/
+ebbb822ef62f	2612.41830		
 ebbd46930d60	2612.12086		
 ebc13a937af3	2612.31633		
 ebf9aab4d407	2612.13857		https://raktimgg.github.io/egoexowm-website/
@@ -1976,16 +2146,19 @@ ec76324c3c68	2612.14487
 ecb4f21c350b	2612.01407		
 ed9eb8e320c8	2612.33252		https://gepetto.github.io/robot-motion/certified-sysid/
 edcce0876f0d	2612.01882		
+eddf7a9b8264	2612.44021	Amir-pyh/IntentRecall	
 ede54e282c56	2612.18219		
 edfba54ca23a	2612.03325		
 edff14ddfff7	2612.24235		
 ee1dad38c63e	2612.20363		
 ee275d9e391c	2612.33783		
 ee54031a64b1	2612.30083		
+ee6eda8bf992	2612.45318		
 ee99c57978ef	2612.15208		
 eea11ca6ebe9	2612.34276		
 eee2ffa0d2b8	2612.38122		
 ef09c945b5a9	2612.21026		
+ef2c3b07b5e3	2612.42549		
 ef4af77cd8a7	2612.13815		
 ef5617a83f75	2612.40820		
 ef6a2f114bd4	2612.05318		
@@ -2008,7 +2181,9 @@ f13d111ff7eb	2612.04156		https://sjauhri.github.io/simsure/
 f14c4f9de979	2612.05187		
 f187ef2533d2	2612.33271		
 f1a157856150	2612.05625		
+f23d2066cbb4	2612.44923		
 f244c74a6206	2612.09397		
+f24c126b4b29	2612.41990		
 f251a493258b	2612.31450	sunyinghao-uestc/PART	
 f2629f2bcff9	2612.03077	LilRodriguez/opd4phyAgent	
 f26f4d81e088	2612.38820		
@@ -2027,7 +2202,9 @@ f34995ac9175	2612.00592
 f34b91e5d19c	2612.34811	boss-server-ops/LiveRUA	https://huggingface.co/heart666888/LiveRUA-JoyAI-VL-8B-LoRA
 f373ea4be4ed	2612.19352		
 f3831d42c8bd	2612.06391		https://dola-ssl.github.io
+f39432706a86	2612.43811		
 f396da5ebf10	2612.39975		https://yuhan-wu.xyz/PhysFauna/
+f39c152a471f	2612.44558	yaowu-ai/actbridge-robodojo-submission	
 f39fc8393558	2612.08678		
 f3cc34542114	2612.04960		https://awilekong.github.io/FINEST-Paper/
 f3e17d263e4e	2612.39590		
@@ -2039,8 +2216,10 @@ f4a57435655e	2612.03578		https://complete-3d.github.io/
 f50002ae861a	2612.17748		
 f50a89faa986	2612.24003		
 f50df73d96d8	2612.00917		https://ryohachiuma.github.io/VESPER/
+f5273091ee4c	2612.42918		
 f53e2102e480	2612.11705		https://contactforge.github.io
 f5415016b04c	2612.38632		https://facebookresearch.github.io/memor/
+f5728dae5d6e	2612.43622		
 f5871c4e1300	2612.29900		
 f58ac9a87963	2612.27965	peacelwh/robosyn_team_submission	
 f5f715a42f02	2612.01924		https://jinxxo-j.github.io/TeamField/
@@ -2065,6 +2244,7 @@ f83176089561	2612.30082
 f8328a7881ea	2612.25287		https://ruabench.github.io/
 f84a7cc4f56e	2612.22962		https://supersafe-humanoid.github.io/
 f851f0fdc917	2612.34831		https://andreaprotopapa.github.io/rfdropo
+f8533cc3be2f	2612.44553		
 f856dad968af	2612.23741		
 f85e3ce57171	2612.19715		
 f87e4f24fd74	2612.13060		
@@ -2079,6 +2259,7 @@ f9fa66c46ea9	2612.06153	BofangJia/SIP	https://bofangjia.github.io/SIP/
 fa0b6496ec86	2612.07435		https://agenthoi.github.io/
 fa0b6d959c61	2612.11216		https://sura-framework.readthedocs.io/en/latest/overview.html
 fa278d61507b	2612.29957	Haidarshow/Canvas-VLN	
+fa2d51bbc141	2612.43849		https://regain-robotics.github.io/
 fa2dbb20ddd2	2612.06289		
 fa6bcd2d37d3	2612.16436		
 fa8638a286ac	2612.08422		https://chenchen235.github.io/TwinWM/
@@ -2093,6 +2274,7 @@ fb1c2d77955f	2612.10264
 fb1ca1efcd9d	2612.17733		
 fb1eab0acd3f	2612.09664		https://chongyang-99.github.io/SparseToBody/
 fb2624ca4b52	2612.29261		https://ajzhai.github.io/imitative-auto-play/
+fb2e910f88ff	2612.42457		https://foveanav.github.io/
 fb48156f8ca1	2612.18077		https://diff-pack.github.io/
 fb558b2ce16e	2612.14329		
 fb5c33651ac9	2612.33305		
@@ -2122,6 +2304,7 @@ fe17b3f3cef7	2612.34875
 fe25ab2d3faa	2612.06188		
 fe4d534555cc	2612.03681	eyal-weiss/MSR_public	
 fe6acd262e4a	2612.07032		https://iamjiyong.github.io/NaviDrive-Page/
+fe8baebe1b9e	2612.44398		https://www.genmo.ai/blog/mochi2
 fec12762833d	2612.37544		
 feca23cd0837	2612.16065		
 fed0048ff0ee	2612.09151		

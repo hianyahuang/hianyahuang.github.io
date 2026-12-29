@@ -1,0 +1,18 @@
+[
+{"t":"An Overview of Systems-Theoretic Guarantees in Data-Driven Model Predictive Control","a":"Julian Berberich, Frank Allgöwer","l":"https://doi.org/10.1146/annurev-control-030323-024328","d":["control"]},
+{"t":"Control Engineer Roles in the Next Power Market Transition","a":"Hala Ballouz, Joel Mathias, Sean Meyn, Robert Moye, Joseph Warrington","l":"https://doi.org/10.1146/annurev-control-030323-023057","d":["control"]},
+{"t":"Deep Reinforcement Learning for Robotics: A Survey of Real-World Successes","a":"Chen Tang, Ben Abbatematteo, Jiaheng Hu, Rohan Chandra, Roberto Martín-Martín, Peter Stone","l":"https://doi.org/10.1146/annurev-control-030323-022510","x":"2408.03539","d":["learning"]},
+{"t":"Environmental Intelligence and Ecorobotics: Toward Environmental Sustainability","a":"Barbara Mazzolai, Cecilia Laschi, Laura Margheri","l":"https://doi.org/10.1146/annurev-control-030123-014212"},
+{"t":"Generative AI Agents for Knowledge Work Augmentation in Finance","a":"Sumitra Ganesh, Leo Ardon, Daniel Borrajo, Deepeka Garg, Udari Madhushani Sehwag, Annapoorani Lakshmi Narayanan 等","l":"https://doi.org/10.1146/annurev-control-022823-033813"},
+{"t":"Machine Learning for Sparse Nonlinear Modeling and Control","a":"Steven L. Brunton, Nicholas Zolman, J. Nathan Kutz, Urban Fasel","l":"https://doi.org/10.1146/annurev-control-030123-015238","d":["control"]},
+{"t":"Modeling, Monitoring, and Controlling Road Traffic Using Vehicles to Sense and Act","a":"Maria Laura Delle Monache, Sean T. McQuade, Hossein Nick Zinat Matin, Derek A. Gloudemans, Yanbing Wang, George L. Gunter 等","l":"https://doi.org/10.1146/annurev-control-030123-015145"},
+{"t":"Robotics at the University of Pennsylvania from Birth to Maturity: A Review of 30 Years of Research","a":"Ruzena Bajcsy","l":"https://doi.org/10.1146/annurev-control-062723-111547"},
+{"t":"Robots and Dance: A Promising Young Alchemy","a":"Amy LaViers","l":"https://doi.org/10.1146/annurev-control-060923-100542"},
+{"t":"Scene Representations for Robotic Spatial Perception","a":"Ruben Mascaro, Margarita Chli","l":"https://doi.org/10.1146/annurev-control-040423-030709","d":["percep"]},
+{"t":"Stage Motion Control: Nonlinear Integrators Revisited","a":"Marcel F. Heertjes, Thomas P. Hoogeveen, Sebastiaan J.A.M. van den Eijnden","l":"https://doi.org/10.1146/annurev-control-030323-024047","d":["control"]},
+{"t":"Stretchable Shape Sensing and Computation for General Shape-Changing Robots","a":"Stephanie J. Woodman, Rebecca Kramer-Bottiglio","l":"https://doi.org/10.1146/annurev-control-030123-013355"},
+{"t":"Targeted Drug Delivery: From Chemistry to Robotics at Small Scales","a":"Minsoo Kim, James D. Nicholas, Josep Puigmartí-Luis, Bradley J. Nelson, Salvador Pané","l":"https://doi.org/10.1146/annurev-control-022823-034402"},
+{"t":"Unfolding the Literature: A Review of Robotic Cloth Manipulation","a":"Alberta Longhini, Yufei Wang, Irene Garcia-Camacho, David Blanco-Mulero, Marco Moletta, Michael Welle 等","l":"https://doi.org/10.1146/annurev-control-022723-033252","x":"2407.01361","d":["manip"]},
+{"t":"Urban Air Mobility Research Challenges and Opportunities","a":"Raja Sengupta, Vishwanath Bulusu, Chams Eddine Mballo, Emin Burak Onat, Shangqing (Albert) Cao","l":"https://doi.org/10.1146/annurev-control-022823-031353"},
+{"t":"Using Delay for Control","a":"Emilia Fridman, Anton Selivanov","l":"https://doi.org/10.1146/annurev-control-022723-033031","d":["control"]}
+]
