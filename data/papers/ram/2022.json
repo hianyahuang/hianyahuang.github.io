@@ -1,0 +1,6 @@
+[
+{"t":"A MATLAB Toolbox for Hybrid Rigid Soft Robots Based on the Geometric Variable Strain Approach","a":"Anup Teejo Mathew, Ikhlas Ben Hmida, Costanza Armanini, Frederic Boyer, Federico Renda","l":"https://doi.org/10.1109/MRA.2022.3202488","x":"2107.05494","d":["soft"],"u":1},
+{"t":"Astrobotics: Swarm Robotics for Astrophysical Studies","a":"Matin Macktoobian, Denis Gillet, Jean-Paul Kneib","l":"https://doi.org/10.1109/MRA.2020.3044911","x":"2210.02587","d":["multi"],"u":1},
+{"t":"Deep Predictive Model Learning with Parametric Bias: Handling Modeling Difficulties and Temporal Model Changes","a":"Kento Kawaharazuka, Kei Okada, Masayuki Inaba","l":"https://doi.org/10.1109/MRA.2022.3217744","x":"2404.15726","u":1},
+{"t":"Models of human behavior for human-robot interaction and automated driving: How accurate do the models of human behavior need to be?","a":"Gustav Markkula, Mehmet Dogar","l":"https://doi.org/10.1109/MRA.2022.3182892","x":"2202.06123","d":["drive","hri"],"u":1}
+]

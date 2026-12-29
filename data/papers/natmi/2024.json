@@ -1,0 +1,6 @@
+[
+{"t":"Capturing complex hand movements and object interactions using machine learning-powered stretchable smart textile gloves","a":"Arvin Tashakori, Zenan Jiang, Amir Servati, Saeid Soltanian, Harishkumar Narayana, Katherine Le 等","l":"https://doi.org/10.1038/s42256-023-00780-9","x":"2410.02221","d":["manip","percep"],"u":1},
+{"t":"Embedding high-resolution touch across robotic hands enables adaptive human-like grasping","a":"Zihang Zhao, Wanlin Li, Yuyang Li, Tengyu Liu, Boren Li, Meng Wang 等","l":"https://doi.org/10.1038/s42256-025-01053-3","x":"2412.14482","d":["manip","tactile","control"],"u":1},
+{"t":"Lifelike Agility and Play in Quadrupedal Robots using Reinforcement Learning and Generative Pre-trained Models","a":"Lei Han, Qingxu Zhu, Jiapeng Sheng, Chong Zhang, Tingguang Li, Yizheng Zhang 等","l":"https://doi.org/10.1038/s42256-024-00861-3","x":"2308.15143","d":["humanoid","learning","control"],"u":1},
+{"t":"Visual Odometry with Neuromorphic Resonator Networks","a":"Alpha Renner, Lazar Supic, Andreea Danielescu, Giacomo Indiveri, E. Paxon Frady, Friedrich T. Sommer 等","l":"https://doi.org/10.1038/s42256-024-00846-2","x":"2209.02000","d":["slam"],"u":1}
+]

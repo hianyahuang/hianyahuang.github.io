@@ -1,0 +1,7 @@
+[
+{"t":"ASAP: Adaptive Transmission Scheme for Online Processing of Event-based Algorithms","a":"Raul Tapia, José Ramiro Martínez-de Dios, Augusto Gómez Eguíluz, Anibal Ollero","l":"https://doi.org/10.1007/s10514-022-10051-y","x":"2209.08602","u":1},
+{"t":"Cooperative Multi-UAV Coverage Mission Planning Platform for Remote Sensing Applications","a":"Savvas D. Apostolidis, Pavlos Ch. Kapoutsis, Athanasios Ch. Kapoutsis, Elias B. Kosmatopoulos","l":"https://doi.org/10.1007/s10514-021-10028-3","x":"2201.07030","g":"savvas-ap/mCPP-optimized-DARP","d":["aerial","multi"],"u":1},
+{"t":"Learning Latent Representations to Co-Adapt to Humans","a":"Sagar Parekh, Dylan P. Losey","l":"https://doi.org/10.1007/s10514-023-10109-5","x":"2212.09586","d":["learning","control"],"u":1},
+{"t":"Long-Term Online Multi-Session Graph-Based SPLAM with Memory Management","a":"Mathieu Labbé, François Michaud","l":"https://doi.org/10.1007/s10514-017-9682-5","x":"2301.00050","d":["slam"],"u":1},
+{"t":"Reinforcement Learning for Shared Autonomy Drone Landings","a":"Kal Backman, Dana Kulić, Hoam Chung","l":"https://doi.org/10.1007/s10514-023-10143-3","x":"2202.02927","d":["learning","aerial","hri"],"u":1}
+]

@@ -1,0 +1,7 @@
+[
+{"t":"CASPER: Cognitive Architecture for Social Perception and Engagement in Robots","a":"Samuele Vinanzi, Angelo Cangelosi","l":"https://doi.org/10.1007/s12369-024-01116-2","x":"2209.01012","d":["percep"],"u":1},
+{"t":"Enhancing Robot Assistive Behaviour with Reinforcement Learning and Theory of Mind","a":"Antonio Andriella, Giovanni Falcone, Silvia Rossi","l":"https://doi.org/10.1007/s12369-025-01280-z","x":"2411.07003","d":["learning","hri"],"u":1},
+{"t":"LLM-Driven Robots Risk Enacting Discrimination, Violence, and Unlawful Actions","a":"Andrew Hundt, Rumaisa Azeem, Masoumeh Mansouri, Martim Brandão","l":"https://doi.org/10.1007/s12369-025-01301-x","x":"2406.08824","g":"rumaisa-azeem/llm-robots-discrimination-safety","d":["learning","hri"],"u":1},
+{"t":"Socially Assistive Robot in Sexual Health: Group and Individual Student-Robot Interaction Activities Promoting Disclosure, Learning and Positive Attitudes","a":"Anna-Maria Velentza, Efthymia Kefalouka, Nikolaos Fachantidis","l":"https://doi.org/10.1007/s12369-025-01284-9","x":"2407.13030","u":1},
+{"t":"Touch in Human Social Robot Interaction: Systematic Literature Review with PRISMA Method","a":"Christiana Tsirka, Anna-Maria Velentza, Nikolaos Fachantidis","l":"https://doi.org/10.1007/s12369-025-01319-1","x":"2407.11834","d":["hri","tactile"],"u":1}
+]

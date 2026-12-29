@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>机器人顶会与期刊</title>
+<meta name="description" content="机器人学顶会截稿时间、近五年投稿时间线、分领域期刊与论文库，附 PDF 与 GitHub 链接。">
+<meta name="claude:search" content="机器人学会议截稿日历与论文库。查看 ICRA、IROS、RSS、CoRL 等会议的倒计时和近五年投稿时间线，按领域浏览期刊，检索论文并打开 PDF、GitHub 与项目主页。白底黑字的简洁界面，类似会议 deadline 追踪网站。">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="bar">
+  <nav aria-label="主导航">
+    <a class="brand" href="#deadlines">Anyanet</a>
+    <div class="tabs">
+      <a href="#deadlines">截稿</a>
+      <a href="#timeline">时间线</a>
+      <a href="#journals">期刊</a>
+      <a href="#papers">论文</a>
+    </div>
+  </nav>
+</header>
+
+<main>
+  <section id="v-deadlines" class="view">
+    <div class="hero" id="hero"><p class="kicker">下一场顶会截稿</p><h1>正在载入</h1></div>
+    <div class="wrap">
+      <div class="head">
+        <h2>即将截稿</h2>
+        <div class="seg" id="seg-list" role="group" aria-label="会议范围"></div>
+      </div>
+      <div id="list" class="rows"></div>
+      <p class="fine" id="list-note">“预计”按上一届日期推算，官方公布后自动替换。<span id="ics"><a href="deadlines.ics">下载截稿日历（.ics）</a></span></p>
+    </div>
+  </section>
+
+  <section id="v-timeline" class="view" hidden>
+    <div class="wrap">
+      <div class="title"><h1>近五年投稿时间线</h1><p>近五年加上最新一届。圆点为截稿日，方块为会期，同一会议的横轴对齐，可以直接看出截稿日是否提前或推后。</p></div>
+      <div class="seg" id="seg-time" role="group" aria-label="会议范围"></div>
+      <div id="time"></div>
+    </div>
+  </section>
+
+  <section id="v-journals" class="view" hidden>
+    <div class="wrap">
+      <div class="title"><h1>期刊</h1><p>期刊全年接收投稿，没有统一截稿日。这里按领域分组，可进入官网投稿，或直接浏览近年论文。</p></div>
+      <div id="journals"></div>
+      <h2 class="sub">按研究方向看期刊论文</h2>
+      <div id="jtopics" class="chips"></div>
+    </div>
+  </section>
+
+  <section id="v-papers" class="view" hidden>
+    <div class="wrap">
+      <div class="title"><h1>论文</h1><p id="p-sum">已发表论文，附原文、PDF、代码与项目主页。</p></div>
+      <form id="filters" role="search">
+        <input id="q" type="search" placeholder="搜索标题或作者" aria-label="搜索标题或作者" autocomplete="off">
+        <div class="pick">
+          <label>来源<select id="f-venue"></select></label>
+          <label>年份<select id="f-year"></select></label>
+          <label>方向<select id="f-topic"></select></label>
+          <label>链接<select id="f-link"><option value="">不限</option><option value="code">有代码</option><option value="pdf">有 PDF</option></select></label>
+        </div>
+      </form>
+      <p class="fine" id="count" role="status"></p>
+      <div id="papers"></div>
+      <button id="more" class="btn" type="button" hidden>显示更多</button>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap">
+  <p id="stamp"></p>
+  <p>会议日期来自 <a href="https://github.com/ccfddl/ccf-deadlines">ccf-deadlines</a>、<a href="https://github.com/torydebra/AwesomeRoboticsConferencesAndSchoolsList">Awesome Robotics Conferences</a> 与会议官网；论文来自 <a href="https://github.com/papercopilot/paperlists">Paper Copilot</a>、<a href="https://www.crossref.org">Crossref</a> 与 <a href="https://arxiv.org">arXiv</a>。投稿前请以会议官网为准。</p>
+</div></footer>
+<script src="assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,4 @@
+[
+{"t":"Data-Driven Robust Optimization for Energy-Aware Safe Motion Planning of Electric Vehicles","a":"Simran Kumari, Ashish R. Hota, Siddhartha Mukhopadhyay","l":"https://doi.org/10.1109/TIV.2024.3449035","x":"2304.12887","d":["nav","percep","control"],"u":1},
+{"t":"Uni-Mapper: Unified Mapping Framework for Multi-modal LiDARs in Complex and Dynamic Environments","a":"Gilhwan Kang, Hogyun Kim, Byunghee Choi, Seokhwan Jeong, Young-Sik Shin, Younggun Cho","l":"https://doi.org/10.1109/TIV.2025.3583551","x":"2507.20538","j":"https://sparolab.github.io/research/uni_mapper","d":["slam","percep"],"u":1}
+]

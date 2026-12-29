@@ -1,0 +1,10 @@
+[
+{"t":"Counterfactual rewards promote collective transport using individually controlled swarm microrobots","a":"Veit-Lorenz Heuthe, Emanuele Panizon, Hongri Gu, Clemens Bechinger","l":"https://doi.org/10.1126/scirobotics.ado5888","x":"2407.20041","d":["multi","mech","control"],"u":1},
+{"t":"iCub3 Avatar System: Enabling Remote Fully-Immersive Embodiment of Humanoid Robots","a":"Stefano Dafarra, Ugo Pattacini, Giulio Romualdi, Lorenzo Rapetti, Riccardo Grieco, Kourosh Darvish 等","l":"https://doi.org/10.1126/scirobotics.adh3834","x":"2203.06972","j":"https://www.science.org/doi/10.1126/scirobotics.adh3834","d":["humanoid","tactile"],"u":1},
+{"t":"Learning Robust Autonomous Navigation and Locomotion for Wheeled-Legged Robots","a":"Joonho Lee, Marko Bjelonic, Alexander Reske, Lorenz Wellhausen, Takahiro Miki, Marco Hutter","l":"https://doi.org/10.1126/scirobotics.adi9641","x":"2405.01792","d":["humanoid","nav","control"],"u":1},
+{"t":"Locomotion as Manipulation with ReachBot","a":"Tony G. Chen, Stephanie Newdick, Julia Di, Carlo Bosio, Nitin Ongole, Mathieu Lapotre 等","l":"https://doi.org/10.1126/scirobotics.adi9762","x":"2407.00973","d":["humanoid","manip","nav"],"u":1},
+{"t":"Microsaccade-inspired Event Camera for Robotics","a":"Botao He, Ze Wang, Yuan Zhou, Jingxi Chen, Chahat Deep Singh, Haojia Li 等","l":"https://arxiv.org/abs/2405.17769","x":"2405.17769","d":["percep"],"u":1},
+{"t":"Monte Carlo Tree Search with Spectral Expansion for Planning with Dynamical Systems","a":"Benjamin Riviere, John Lathrop, Soon-Jo Chung","l":"https://doi.org/10.1126/scirobotics.ado1010","x":"2412.11270","d":["control"],"u":1},
+{"t":"Stretchable Arduinos embedded in soft robots","a":"Stephanie J. Woodman, Dylan S. Shah, Melanie Landesberg, Anjali Agrawala, Rebecca Kramer-Bottiglio","l":"https://doi.org/10.1126/scirobotics.adn6844","x":"2409.10333","d":["soft","learning"],"u":1},
+{"t":"Tactile Displays Driven by Projected Light","a":"Max Linnander, Dustin Goetz, Gregory Reardon, Vijay Kumar, Elliot Hawkes, Yon Visell","l":"https://doi.org/10.1126/scirobotics.adv1383","x":"2410.05494","d":["tactile"],"u":1}
+]

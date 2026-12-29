@@ -1,0 +1,8 @@
+[
+{"t":"Adaptive Neural Unscented Kalman Filter","a":"Amit Levy, Itzik Klein","l":"https://doi.org/10.1109/TIV.2026.3657014","x":"2503.05490","d":["field"],"u":1},
+{"t":"Learning-based Autonomous Oversteer Control and Collision Avoidance","a":"Seokjun Lee, Seung-Hyun Kong","l":"https://doi.org/10.1109/TIV.2026.3750011","x":"2505.15275","d":["nav","control","learning"],"u":1},
+{"t":"Path Tracking with Dynamic Control Point Blending for Autonomous Vehicles: An Experimental Study","a":"Alexandre Lombard, Florent Perronnet, Nicolas Gaud, Abdeljalil Abbas-Turki","l":"https://doi.org/10.1109/TIV.2026.3756756","x":"2602.01892","d":["percep","drive","control"],"u":1},
+{"t":"RAGE: A Tightly Coupled Radar-Aided Grip Estimator For Autonomous Race Cars","a":"Davide Malvezzi, Nicola Musiu, Eugenio Mascaro, Francesco Iacovacci, Marko Bertogna","l":"https://doi.org/10.1109/TIV.2026.3732711","x":"2604.02892","u":1},
+{"t":"Tackling Snow-Induced Challenges: Safe Autonomous Lane-Keeping with Robust Reinforcement Learning","a":"Amin Jalal Aghdasian, Farzaneh Abdollahi, Ali Kamali Iglie","l":"https://doi.org/10.1109/TIV.2026.3733200","x":"2512.12987","d":["learning","percep","drive"],"u":1},
+{"t":"To New Beginnings: A Survey of Unified Perception in Autonomous Vehicle Software","a":"Loic Stratil, Felix Fent, Esteban Rivera, Markus Lienkamp","l":"https://doi.org/10.1109/TIV.2026.3740499","x":"2508.20892","d":["percep","drive"],"u":1}
+]

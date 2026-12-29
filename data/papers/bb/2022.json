@@ -1,0 +1,8 @@
+[
+{"t":"A robotic leg inspired from an insect leg","a":"P. Thanh Tran-Ngoc, Leslie Ziqi Lim, Jia Hui Gan, Hong Wang, T. Thang Vo-Doan, Hirotaka Sato","l":"https://doi.org/10.1088/1748-3190/ac78b5","x":"2203.10918","d":["soft","humanoid"],"u":1},
+{"t":"Efficient quantitative assessment of robot swarms: coverage and targeting Lévy strategies","a":"Siobhan Duncan, Gissell Estrada-Rodriguez, Jakub Stocek, Mauro Dragone, Patricia A. Vargas, Heiko Gimperlein","l":"https://doi.org/10.1088/1748-3190/ac57f0","x":"2202.06931","d":["multi","soft"],"u":1},
+{"t":"Electric-field-coupled oscillators for collective electrochemical perception in underwater robotics","a":"Serge Kernbach","l":"https://doi.org/10.1088/1748-3190/ac93d8","x":"2203.15786","d":["percep","field"],"u":1},
+{"t":"Pacific Lamprey Inspired Climbing","a":"Brian Van Stratum, Kourosh Shoele, Jonathan E. Clark","l":"https://doi.org/10.1088/1748-3190/acd671","x":"2212.06746","d":["humanoid"],"u":1},
+{"t":"PACNav: A collective navigation approach for UAV swarms deprived of communication and external localization","a":"Afzal Ahmad, Daniel Bonilla Licea, Giuseppe Silano, Tomas Baca, Martin Saska","l":"https://doi.org/10.1088/1748-3190/ac98e6","x":"2302.05258","d":["slam","nav","aerial"],"u":1},
+{"t":"The Natural Robotics Contest: Crowdsourced Biomimetic Design","a":"Robert Siddall, Raphael Zufferey, Sophie Armanini, Ketao Zhang, Sina Sareh, Elisavetha Sergeev","l":"https://doi.org/10.1088/1748-3190/acc14b","x":"2210.11449","j":"https://www.naturalroboticscontest.com","d":["soft"],"u":1}
+]

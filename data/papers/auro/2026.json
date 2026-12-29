@@ -1,0 +1,6 @@
+[
+{"t":"Greedy Heuristics for Sampling-Based Motion Planning in High-Dimensional State Spaces","a":"Phone Thiha Kyaw, Anh Vu Le, Rajesh Elara Mohan, Jonathan Kelly","l":"https://doi.org/10.1007/s10514-026-10269-0","x":"2405.03411","j":"https://papers.starslab.ca/grrtstar","d":["nav"],"u":1},
+{"t":"Risk-Averse Traversal of Graphs with Stochastic and Correlated Edge Costs for Safe Global Planetary Mobility","a":"Olivier Lamarre, Jonathan Kelly","l":"https://doi.org/10.1007/s10514-025-10240-5","x":"2505.13674","d":["field","learning","nav"],"u":1},
+{"t":"Robots Influencing Humans to Reveal their Goals during Collaboration and Competition","a":"Debasmita Ghose, Oz Gitelson, Michal Lewkowicz, Jake Brawer, Marynel Vazquez, Brian Scassellati","l":"https://doi.org/10.1007/s10514-026-10267-2","x":"2609.05519","u":1},
+{"t":"Robust Robotic Exploration and Mapping Using Generative Occupancy Map Synthesis","a":"Lorin Achey, Alec Reed, Brendan Crowe, Bradley Hayes, Christoffer Heckman","l":"https://doi.org/10.1007/s10514-025-10229-0","x":"2506.20049","d":["slam","nav","percep"],"u":1}
+]

@@ -1,0 +1,6 @@
+[
+{"t":"ARGUS: A Framework for Risk-Aware Path Planning in Tactical UGV Operations","a":"Nuno Soares, António Grilo","l":"https://doi.org/10.1002/rob.70399","x":"2511.07565","d":["nav"],"u":1},
+{"t":"DCTM-RRT: Distributed and Communication-Aware Temporal Memory-Based RRT Exploration for Multi-AGV in Unknown Environments","a":"Billy Pik Lik Lau, Khattiya Pongsirijinda, Zhiqiang Cao, Ran Liu, Yuen Chau, U-Xuan Tan","l":"https://doi.org/10.1002/rob.70408","x":"2612.20025","g":"hikashi/DCTM-RRT","d":["nav","multi"],"u":1},
+{"t":"Enhancing Drone Light Shows Performances: Optimal Allocation and Trajectories for Swarm Drone Formations","a":"Yunes Alqudsi","l":"https://doi.org/10.1002/rob.70318","x":"2603.24401","d":["aerial","multi","nav"],"u":1},
+{"t":"Virtual Elastic Tether: a New Approach for Multi-agent Navigation in Confined Aquatic Environments","a":"Kanzhong Yao, Xueliang Cheng, Keir Groves, Barry Lennox, Ognjen Marjanovic, Simon Watson","l":"https://doi.org/10.1002/rob.70195","x":"2403.10629","d":["nav","multi","field"],"u":1}
+]

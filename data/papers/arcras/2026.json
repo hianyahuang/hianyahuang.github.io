@@ -1,0 +1,7 @@
+[
+{"t":"Aerial Manipulation: Contact, Medium Coupling, and the Geometry of Readiness","a":"Antonio Franchi","l":"https://doi.org/10.1146/annurev-control-041025-020524","x":"2607.04719","d":["manip","aerial"],"u":1},
+{"t":"From AI-Enabled Remote Patient Monitoring Toward Agentic Robotics: Embodiment, Governance, and Care Integration","a":"Ivana Ragusa, Lorenzo Guiducci, Filippo Cavallo","l":"https://doi.org/10.1146/annurev-control-022724-013959","x":"2611.18484","d":["medical"],"u":1},
+{"t":"Going Places: Place Recognition in Artificial and Natural Systems","a":"Michael Milford, Tobias Fischer","l":"https://doi.org/10.1146/annurev-control-032724-014418","x":"2511.14341","d":["slam","nav"],"u":1},
+{"t":"Intuitive Programming, Adaptive Task Planning, and Dynamic Role Allocation in Human-Robot Collaboration","a":"Marta Lagomarsino, Elena Merlo, Andrea Pupa, Timo Birr, Franziska Krebs, Cristian Secchi 等","l":"https://doi.org/10.1146/annurev-control-022624-013624","x":"2511.08732","j":"https://www.annualreviews.org","d":["hri","control"],"u":1},
+{"t":"Tactile-Based Robotic Manipulation: From Mechanics-Driven to Data-Driven Perspectives","a":"Jingyi Xiang, Yixuan Wang, Wenzhen Yuan","l":"https://doi.org/10.1146/annurev-control-032125-030330","x":"2610.30438","j":"https://www.annualreviews.org","d":["manip","tactile","learning"],"u":1}
+]

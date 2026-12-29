@@ -1,0 +1,407 @@
+[
+ {
+  "id": "icra",
+  "abbr": "ICRA",
+  "name": "IEEE International Conference on Robotics and Automation",
+  "tier": "core",
+  "field": "机器人综合",
+  "ccfddl": "AI/icra",
+  "overrides": {
+   "2027": {
+    "decision": "2027-01-31 23:59:59",
+    "note": "官方由 9 月 15 日延期至 9 月 16 日"
+   }
+  }
+ },
+ {
+  "id": "iros",
+  "abbr": "IROS",
+  "name": "IEEE/RSJ International Conference on Intelligent Robots and Systems",
+  "tier": "core",
+  "field": "机器人综合",
+  "ccfddl": "AI/iros",
+  "overrides": {
+   "2027": {
+    "note": "日期来自 IEEE RAS 官方日历，截止时刻与时区尚未公布，暂按 AoE 计"
+   }
+  }
+ },
+ {
+  "id": "rss",
+  "abbr": "RSS",
+  "name": "Robotics: Science and Systems",
+  "tier": "core",
+  "field": "机器人综合",
+  "ccfddl": "AI/rss",
+  "overrides": {
+   "2022": {
+    "deadline": "2022-01-28 23:59:59",
+    "note": "征稿页写 1 月 28 日 AoE，主页曾写 1 月 29 日 11:59 AoE"
+   },
+   "2027": {
+    "note": "首次采用两阶段投稿：12 月 4 日交 6 页扩展摘要，受邀者于 2027 年 4 月 16 日交全文",
+    "final": "2027-04-16 23:59:59"
+   }
+  }
+ },
+ {
+  "id": "corl",
+  "abbr": "CoRL",
+  "name": "Conference on Robot Learning",
+  "tier": "core",
+  "field": "机器人学习",
+  "ccfddl": "AI/corl",
+  "overrides": {
+   "2022": {
+    "deadline": "2022-06-15 23:59:59",
+    "note": "官方各页面的截止时刻不一致，仅日期可参考"
+   }
+  }
+ },
+ {
+  "id": "hri",
+  "abbr": "HRI",
+  "name": "ACM/IEEE International Conference on Human-Robot Interaction",
+  "tier": "robotics",
+  "field": "人机交互",
+  "editions": [
+   {
+    "year": 2022,
+    "deadline": "2021-10-01 23:59:59",
+    "dates": "March 7-10, 2022",
+    "place": "Sapporo, Japan (Virtual)",
+    "link": "https://humanrobotinteraction.org/2022/",
+    "tz": "AoE"
+   },
+   {
+    "year": 2023,
+    "deadline": "2022-10-03 23:59:59",
+    "dates": "March 13-16, 2023",
+    "place": "Stockholm, Sweden",
+    "link": "https://humanrobotinteraction.org/2023/",
+    "tz": "AoE"
+   },
+   {
+    "year": 2024,
+    "deadline": "2023-09-29",
+    "dates": "March 11-14, 2024",
+    "place": "Boulder, CO, USA",
+    "link": "https://humanrobotinteraction.org/2024/"
+   },
+   {
+    "year": 2025,
+    "deadline": "2024-10-18",
+    "dates": "March 4-6, 2025",
+    "place": "Melbourne, Australia",
+    "link": "https://humanrobotinteraction.org/2025/"
+   },
+   {
+    "year": 2026,
+    "deadline": "2025-09-30",
+    "dates": "March 16-19, 2026",
+    "place": "Edinburgh, UK",
+    "link": "https://humanrobotinteraction.org/2026/"
+   },
+   {
+    "year": 2027,
+    "deadline": "2026-09-18 23:59:59",
+    "dates": "March 8-12, 2027",
+    "place": "Santa Clara, CA, USA",
+    "link": "https://humanrobotinteraction.org/2027/",
+    "tz": "AoE",
+    "abstract": "2026-09-11 23:59:59",
+    "decision": "2026-11-30 23:59:59"
+   }
+  ]
+ },
+ {
+  "id": "humanoids",
+  "abbr": "Humanoids",
+  "name": "IEEE-RAS International Conference on Humanoid Robots",
+  "tier": "robotics",
+  "field": "人形机器人",
+  "editions": [
+   {
+    "year": 2023,
+    "deadline": "2023-07-22 23:59:59",
+    "dates": "December 12-14, 2023",
+    "place": "Austin, TX, USA",
+    "link": "https://2023.ieee-humanoids.org/",
+    "tz": "UTC-8",
+    "decision": "2023-09-29 23:59:59"
+   },
+   {
+    "year": 2024,
+    "deadline": "2024-07-15 23:59:59",
+    "dates": "November 22-24, 2024",
+    "place": "Nancy, France",
+    "link": "https://2024.ieee-humanoids.org/",
+    "tz": "UTC-8",
+    "decision": "2024-09-09 23:59:59"
+   },
+   {
+    "year": 2025,
+    "deadline": "2025-05-01",
+    "dates": "September 30 - October 2, 2025",
+    "place": "Seoul, Korea",
+    "link": "https://2025humanoids.org/"
+   },
+   {
+    "year": 2026,
+    "deadline": "2026-07-24 23:59:59",
+    "dates": "December 6-9, 2026",
+    "place": "Santa Clara, CA, USA",
+    "link": "https://2026.ieee-humanoids.org/",
+    "tz": "AoE",
+    "decision": "2026-10-06 23:59:59"
+   }
+  ]
+ },
+ {
+  "id": "robosoft",
+  "abbr": "RoboSoft",
+  "name": "IEEE International Conference on Soft Robotics",
+  "tier": "robotics",
+  "field": "软体机器人",
+  "editions": [
+   {
+    "year": 2023,
+    "deadline": "2022-11-01",
+    "dates": "April 3-7, 2023",
+    "place": "Singapore",
+    "link": "https://softroboticsconference.org/"
+   },
+   {
+    "year": 2024,
+    "deadline": "2023-11-15",
+    "dates": "April 14-17, 2024",
+    "place": "San Diego, CA, USA",
+    "link": "https://softroboticsconference.org/"
+   },
+   {
+    "year": 2025,
+    "deadline": "2024-10-31",
+    "dates": "April 23-26, 2025",
+    "place": "Lausanne, Switzerland",
+    "link": "https://robosoft2025.org/"
+   },
+   {
+    "year": 2026,
+    "deadline": "2025-10-15",
+    "dates": "April 7-11, 2026",
+    "place": "Kanazawa, Japan",
+    "link": "https://robosoft2026.org/"
+   },
+   {
+    "year": 2027,
+    "deadline": "2026-10-31 23:59:59",
+    "dates": "April 5-9, 2027",
+    "place": "Brisbane, Australia",
+    "link": "https://robosoft27.com/",
+    "tz": "UTC-8",
+    "note": "由 10 月 15 日延期至 10 月 31 日"
+   }
+  ]
+ },
+ {
+  "id": "aim",
+  "abbr": "AIM",
+  "name": "IEEE/ASME International Conference on Advanced Intelligent Mechatronics",
+  "tier": "robotics",
+  "field": "机电一体化",
+  "editions": [
+   {
+    "year": 2023,
+    "deadline": "2023-02-10",
+    "dates": "June 27 - July 1, 2023",
+    "place": "Seattle, WA, USA",
+    "link": "http://www.aim2023.org/"
+   },
+   {
+    "year": 2024,
+    "deadline": "2024-02-08",
+    "dates": "July 15-18, 2024",
+    "place": "Boston, MA, USA",
+    "link": "https://www.aim2024.org/"
+   },
+   {
+    "year": 2025,
+    "deadline": "2025-02-01",
+    "dates": "July 14-18, 2025",
+    "place": "Hangzhou, China",
+    "link": "http://aim2025.org/"
+   },
+   {
+    "year": 2026,
+    "deadline": "2026-03-10",
+    "dates": "July 7-10, 2026",
+    "place": "Genova, Italy",
+    "link": "https://aim2026.com/"
+   },
+   {
+    "year": 2027,
+    "deadline": "2027-01-26",
+    "dates": "June 29 - July 2, 2027",
+    "place": "Calgary, Canada",
+    "link": "https://aim2027.com/",
+    "note": "会议官方账号公布 1 月 26 日，IEEE RAS 日历写 3 月 2 日，请以投稿系统为准"
+   }
+  ]
+ },
+ {
+  "id": "case",
+  "abbr": "CASE",
+  "name": "IEEE International Conference on Automation Science and Engineering",
+  "tier": "robotics",
+  "field": "自动化",
+  "editions": [
+   {
+    "year": 2023,
+    "deadline": "2023-03-17",
+    "dates": "August 26-29, 2023",
+    "place": "Auckland, New Zealand",
+    "link": "https://case2023.org/"
+   },
+   {
+    "year": 2024,
+    "deadline": "2024-03-25",
+    "dates": "August 28 - September 1, 2024",
+    "place": "Bari, Italy",
+    "link": "https://www.case2024.org/"
+   },
+   {
+    "year": 2025,
+    "deadline": "2025-03-01",
+    "dates": "August 18-22, 2025",
+    "place": "Los Angeles, CA, USA",
+    "link": "http://www.case2025.org/"
+   },
+   {
+    "year": 2026,
+    "deadline": "2026-03-15",
+    "dates": "August 17-21, 2026",
+    "place": "Shenyang, China",
+    "link": "https://2026.ieeecase.org/"
+   },
+   {
+    "year": 2027,
+    "deadline": "2027-03-01",
+    "dates": "August 23-27, 2027",
+    "place": "Linz, Austria",
+    "link": "https://2027.ieeecase.org/"
+   }
+  ]
+ },
+ {
+  "id": "roman",
+  "abbr": "RO-MAN",
+  "name": "IEEE International Conference on Robot and Human Interactive Communication",
+  "tier": "robotics",
+  "field": "人机交互",
+  "editions": [
+   {
+    "year": 2023,
+    "deadline": "2023-03-17",
+    "dates": "August 28-31, 2023",
+    "place": "Busan, Korea",
+    "link": "http://ro-man2023.org/main"
+   },
+   {
+    "year": 2024,
+    "deadline": "2024-03-24",
+    "dates": "August 26-30, 2024",
+    "place": "Pasadena, CA, USA",
+    "link": "https://www.ro-man2024.org/"
+   },
+   {
+    "year": 2025,
+    "deadline": "2025-03-20",
+    "dates": "August 25-29, 2025",
+    "place": "Eindhoven, Netherlands",
+    "link": "http://www.ro-man2025.org/"
+   },
+   {
+    "year": 2026,
+    "deadline": "2026-03-29",
+    "dates": "August 24-28, 2026",
+    "place": "Kitakyushu, Japan",
+    "link": "https://ro-man2026.org/"
+   },
+   {
+    "year": 2027,
+    "deadline": "2027-03-05 23:59:59",
+    "dates": "August 23-27, 2027",
+    "place": "Waterloo, Canada",
+    "link": "https://ro-man2027.ca/",
+    "tz": "UTC-5",
+    "decision": "2027-05-07 23:59:59",
+    "note": "硬截止；已提交初稿者可在 3 月 19 日前更新终稿"
+   }
+  ]
+ },
+ {
+  "id": "cvpr",
+  "abbr": "CVPR",
+  "name": "IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+  "tier": "related",
+  "field": "计算机视觉",
+  "ccfddl": "AI/cvpr",
+  "overrides": {}
+ },
+ {
+  "id": "iccv",
+  "abbr": "ICCV",
+  "name": "IEEE/CVF International Conference on Computer Vision",
+  "tier": "related",
+  "field": "计算机视觉",
+  "ccfddl": "AI/iccv",
+  "overrides": {},
+  "every": 2
+ },
+ {
+  "id": "eccv",
+  "abbr": "ECCV",
+  "name": "European Conference on Computer Vision",
+  "tier": "related",
+  "field": "计算机视觉",
+  "ccfddl": "AI/eccv",
+  "overrides": {},
+  "every": 2
+ },
+ {
+  "id": "iclr",
+  "abbr": "ICLR",
+  "name": "International Conference on Learning Representations",
+  "tier": "related",
+  "field": "机器学习",
+  "ccfddl": "AI/iclr",
+  "overrides": {}
+ },
+ {
+  "id": "icml",
+  "abbr": "ICML",
+  "name": "International Conference on Machine Learning",
+  "tier": "related",
+  "field": "机器学习",
+  "ccfddl": "AI/icml",
+  "overrides": {}
+ },
+ {
+  "id": "neurips",
+  "abbr": "NeurIPS",
+  "name": "Conference on Neural Information Processing Systems",
+  "tier": "related",
+  "field": "机器学习",
+  "ccfddl": "AI/nips",
+  "overrides": {}
+ },
+ {
+  "id": "aaai",
+  "abbr": "AAAI",
+  "name": "AAAI Conference on Artificial Intelligence",
+  "tier": "related",
+  "field": "人工智能",
+  "ccfddl": "AI/aaai",
+  "overrides": {}
+ }
+]

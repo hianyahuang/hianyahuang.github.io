@@ -1,0 +1,4 @@
+[
+{"t":"ROS-LLM: A ROS framework for embodied AI with task feedback and structured reasoning","a":"Christopher E. Mower, Yuhui Wan, Hongzhan Yu, Antoine Grosnit, Jonas Gonzalez-Billandon, Matthieu Zimmer 等","l":"https://doi.org/10.1038/s42256-026-01186-z","x":"2406.19741","g":"huawei-noah/HEBO","d":["learning"],"u":1},
+{"t":"Tensegrity Continuum Robots Enable Task-Adaptive Morphologies for Cooperative Behaviors","a":"Mahmud Hasan Saikot, Sydney Spiegel, Sudheera Akalanka Kariyawasam, Andrew Stefka, Josh Chrisler, Jianguo Zhao","l":"https://doi.org/10.1038/s42256-026-01335-4","x":"2608.27221","d":["soft","humanoid","manip"],"u":1}
+]

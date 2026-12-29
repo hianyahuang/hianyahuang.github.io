@@ -1,0 +1,7 @@
+[
+{"t":"Bugs with Features: Vision-Based Fault-Tolerant Collective Motion Inspired by Nature","a":"Peleg Shefi, Amir Ayali, Gal A. Kaminka","l":"https://doi.org/10.1007/s10514-025-10230-7","x":"2512.22448","d":["percep","multi"],"u":1},
+{"t":"Efficient and Compliant Control Framework for Versatile Human-Humanoid Collaborative Transportation","a":"Shubham S. Kumbhar, Abhijeet M. Kulkarni, Panagiotis Artemiadis","l":"https://doi.org/10.1007/s10514-026-10271-6","x":"2512.07819","d":["humanoid","control"],"u":1},
+{"t":"Eigen-Factors a Bilevel Optimization for Plane SLAM of 3D Point Clouds","a":"Gonzalo Ferrer, Dmitrii Iarosh, Anastasiia Kornilova","l":"https://doi.org/10.1007/s10514-025-10189-5","x":"2304.01055","g":"prime-slam/EF-plane-SLAM","d":["slam","percep"],"u":1},
+{"t":"FIMD: Fast Isolated Marker Detection for UV-Based Visual Relative Localisation in Agile UAV Swarms","a":"Vojtěch Vrba, Viktor Walter, Petr Štěpán, Martin Saska","l":"https://doi.org/10.1007/s10514-025-10197-5","x":"2510.19663","d":["slam","aerial","multi"],"u":1},
+{"t":"System Identification and Adaptive Input Estimation on the Jaiabot Micro Autonomous Underwater Vehicle","a":"Ioannis Faros, Herbert G. Tanner","l":"https://doi.org/10.1007/s10514-025-10220-9","x":"2504.02005","d":["field","control"],"u":1}
+]

@@ -1,0 +1,5 @@
+[
+{"t":"A Hierarchical Approach to Imitation Learning for Manipulation Tasks Requiring Time Varying Forces","a":"Rishabh Shukla, Adithya Santhosh, Shaili Gandhi, Samrudh Moode, Satyandra K. Gupta","l":"https://doi.org/10.1016/j.rcim.2026.103309","x":"2608.03103","d":["manip","learning","control"],"u":1},
+{"t":"Dexterous Manipulation of Deformable Objects via Pneumatic Gripping: Lifting by One End","a":"Roman Mykhailyshyn, Jonathan Lee, Mykhailo Mykhailyshyn, Kensuke Harada, Ann Majewicz Fey","l":"https://doi.org/10.1016/j.rcim.2026.103467","x":"2501.05198","d":["manip","soft"],"u":1},
+{"t":"Knowledge-Guided Hierarchical Policy Learning for High-Precision Cylindrical Assembly under Tight Tolerances","a":"Binbin Lian, Xinyu Liu, Tao Sun","l":"https://doi.org/10.1016/j.rcim.2026.103378","x":"2609.06522","d":["manip","learning","control"],"u":1}
+]

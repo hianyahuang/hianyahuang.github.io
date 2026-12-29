@@ -1,0 +1,10 @@
+[
+{"t":"Consensus Formation Tracking for Multiple AUV Systems Using Distributed Bioinspired Sliding Mode Control","a":"Tao Yan, Zhe Xu, Simon X. Yang","l":"https://doi.org/10.1109/TIV.2022.3175647","x":"2206.08412","d":["percep","control","soft"],"u":1},
+{"t":"End-to-end Autonomous Driving with Semantic Depth Cloud Mapping and Multi-agent","a":"Oskar Natan, Jun Miura","l":"https://doi.org/10.1109/TIV.2022.3185303","x":"2204.05513","g":"oskarnatan/end-to-end-driving","d":["slam","drive","multi"],"u":1},
+{"t":"Experimental investigation of a maneuver selection algorithm for vehicles in low adhesion conditions","a":"Olivier Lecompte, William Therrien, Alexandre Girard","l":"https://doi.org/10.1109/TIV.2022.3188942","x":"2205.15178","u":1},
+{"t":"Goal-Aware RSS for Complex Scenarios via Program Logic","a":"Ichiro Hasuo, Clovis Eberhart, James Haydon, Jérémy Dubut, Rose Bohrer, Tsutomu Kobayashi 等","l":"https://doi.org/10.1109/TIV.2022.3169762","x":"2207.02387","d":["nav"],"u":1},
+{"t":"High Speed Emulation in a Vehicle-in-the-Loop Driving Simulator","a":"Elliot Weiss, J. Christian Gerdes","l":"https://doi.org/10.1109/TIV.2022.3162549","x":"2203.03043","d":["drive","control","tactile"],"u":1},
+{"t":"Interaction-aware Decision-making for Automated Vehicles using Social Value Orientation","a":"Luca Crosato, Hubert P. H. Shum, Edmond S. L. Ho, Chongfeng Wei","l":"https://doi.org/10.1109/TIV.2022.3189836","x":"2207.05853","d":["drive","learning","control"],"u":1},
+{"t":"Online and Predictive Warning System for Forced Lane Changes using Risk Maps","a":"Tim Puphal, Benedict Flade, Malte Probst, Volker Willert, Jürgen Adamy, Julian Eggert","l":"https://doi.org/10.1109/TIV.2021.3091188","x":"2303.08458","u":1},
+{"t":"Practical Distributed Control for VTOL UAVs to Pass a Virtual Tube","a":"Quan Quan, Rao Fu, Mengxin Li, Donghui Wei, Yan Gao, Kai-Yuan Cai","l":"https://doi.org/10.1109/TIV.2021.3123110","x":"2101.07578","d":["aerial","control"],"u":1}
+]

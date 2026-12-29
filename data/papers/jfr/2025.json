@@ -1,0 +1,9 @@
+[
+{"t":"ADAPT: An Autonomous Forklift for Construction Site Operation","a":"Johannes Huemer, Markus Murschitz, Matthias Schörghuber, Lukas Reisinger, Thomas Kadiofsky, Christoph Weidinger 等","l":"https://doi.org/10.1002/rob.70321","x":"2503.14331","d":["field"],"u":1},
+{"t":"Autonomous Driving in Unstructured Environments: How Far Have We Come?","a":"Chen Min, Shubin Si, Xu Wang, Hanzhang Xue, Weizhong Jiang, Zitong Chen 等","l":"https://arxiv.org/abs/2410.07701","x":"2410.07701","g":"chaytonmin/Survey-Autonomous-Driving-in-Unstructured-Environments","d":["drive","percep","field"],"u":1},
+{"t":"CONCERT: a Modular Reconfigurable Robot for Construction","a":"Luca Rossini, Edoardo Romiti, Arturo Laurenzi, Francesco Ruscelli, Marco Ruzzon, Luca Covizzi 等","l":"https://doi.org/10.1002/rob.70092","x":"2504.04998","d":["field","mech","control"],"u":1},
+{"t":"Development and Adaptation of Robotic Vision in the Real-World: the Challenge of Door Detection","a":"Michele Antonazzi, Matteo Luperto, N. Alberto Borghese, Nicola Basilico","l":"https://doi.org/10.1002/rob.70084","x":"2401.17996","u":1},
+{"t":"Performance Characterization of a Point-Cloud-Based Path Planner in Off-Road Terrain","a":"Casey D. Majhor, Jeremy P. Bos","l":"https://doi.org/10.1002/rob.70059","x":"2509.07321","d":["nav","field"],"u":1},
+{"t":"ROLO-SLAM: Rotation-Optimized LiDAR-Only SLAM in Uneven Terrain with Ground Vehicle","a":"Yinchuan Wang, Bin Ren, Xiang Zhang, Pengyu Wang, Chaoqun Wang, Rui Song 等","l":"https://doi.org/10.1002/rob.22505","x":"2501.02166","d":["slam","percep"],"u":1},
+{"t":"Singularity-Free Guiding Vector Field over Bézier's Curves Applied to Rovers Path Planning and Path Following","a":"Alfredo González-Calvin, Lía García-Pérez, Juan Jiménez","l":"https://doi.org/10.1002/rob.22541","x":"2412.13033","d":["nav"],"u":1}
+]

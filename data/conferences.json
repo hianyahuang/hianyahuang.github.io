@@ -1,0 +1,1784 @@
+{
+ "updated": "2026-12-26",
+ "conferences": [
+  {
+   "id": "icra",
+   "abbr": "ICRA",
+   "name": "IEEE International Conference on Robotics and Automation",
+   "tier": "core",
+   "field": "机器人综合",
+   "editions": [
+    {
+     "year": 2022,
+     "link": "https://ewh.ieee.org/soc/ras/conf/fullysponsored/icra/2022/icra2022.org/",
+     "place": "Philadelphia (PA), USA (Hybrid)",
+     "dates": "May 24-26, 2022",
+     "start": "2022-05-24",
+     "end": "2022-05-26",
+     "tz": "UTC-7",
+     "deadline": {
+      "date": "2021-09-15",
+      "time": "23:59",
+      "utc": "2021-09-16T06:59:59Z"
+     },
+     "rate": [
+      1428,
+      3313
+     ]
+    },
+    {
+     "year": 2023,
+     "link": "https://ewh.ieee.org/soc/ras/conf/fullysponsored/icra/ICRA%202023/www.icra2023.org/",
+     "place": "ExCeL London, UK (Hybrid)",
+     "dates": "May 30 - June 1, 2023",
+     "start": "2023-05-30",
+     "end": "2023-06-01",
+     "tz": "UTC-8",
+     "deadline": {
+      "date": "2022-09-15",
+      "time": "23:59",
+      "utc": "2022-09-16T07:59:59Z"
+     },
+     "rate": [
+      1341,
+      3125
+     ]
+    },
+    {
+     "year": 2024,
+     "link": "https://2024.ieee-icra.org",
+     "place": "Yokohama, Japan (Hybrid)",
+     "dates": "May 14-16, 2024",
+     "start": "2024-05-14",
+     "end": "2024-05-16",
+     "tz": "UTC-8",
+     "deadline": {
+      "date": "2023-09-15",
+      "time": "23:59",
+      "utc": "2023-09-16T07:59:59Z"
+     },
+     "rate": [
+      1760,
+      3937
+     ]
+    },
+    {
+     "year": 2025,
+     "link": "https://2025.ieee-icra.org",
+     "place": "Atlanta (GA), USA",
+     "dates": "May 20-22, 2025",
+     "start": "2025-05-20",
+     "end": "2025-05-22",
+     "tz": "UTC-8",
+     "deadline": {
+      "date": "2024-09-16",
+      "time": "23:59",
+      "utc": "2024-09-17T07:59:59Z"
+     },
+     "rate": [
+      1606,
+      4250
+     ]
+    },
+    {
+     "year": 2026,
+     "link": "https://2026.ieee-icra.org/",
+     "place": "Vienna, Austria",
+     "dates": "June 2-4, 2026",
+     "start": "2026-06-02",
+     "end": "2026-06-04",
+     "tz": "UTC-8",
+     "deadline": {
+      "date": "2025-09-15",
+      "time": "23:59",
+      "utc": "2025-09-16T07:59:59Z"
+     }
+    },
+    {
+     "year": 2027,
+     "link": "https://2027.ieee-icra.org/",
+     "place": "Seoul, Republic of Korea",
+     "dates": "May 24-28, 2027",
+     "start": "2027-05-24",
+     "end": "2027-05-28",
+     "tz": "UTC-8",
+     "deadline": {
+      "date": "2026-09-16",
+      "time": "23:59",
+      "utc": "2026-09-17T07:59:59Z"
+     },
+     "decision": {
+      "date": "2027-01-31",
+      "time": "23:59",
+      "utc": "2027-02-01T07:59:59Z"
+     },
+     "note": "官方由 9 月 15 日延期至 9 月 16 日"
+    }
+   ]
+  },
+  {
+   "id": "iros",
+   "abbr": "IROS",
+   "name": "IEEE/RSJ International Conference on Intelligent Robots and Systems",
+   "tier": "core",
+   "field": "机器人综合",
+   "editions": [
+    {
+     "year": 2022,
+     "link": "https://iros2022.org/",
+     "place": "Kyoto, Japan (Hybrid)",
+     "dates": "October 23-26, 2022",
+     "start": "2022-10-23",
+     "end": "2022-10-26",
+     "tz": "UTC-8",
+     "deadline": {
+      "date": "2022-03-01",
+      "time": "23:59",
+      "utc": "2022-03-02T07:59:59Z"
+     },
+     "rate": [
+      1716,
+      3579
+     ]
+    },
+    {
+     "year": 2023,
+     "link": "https://2023.ieee-iros.org/",
+     "place": "Detroit, Michigan, USA",
+     "dates": "October 2-4, 2023",
+     "start": "2023-10-02",
+     "end": "2023-10-04",
+     "tz": "UTC-8",
+     "deadline": {
+      "date": "2023-03-02",
+      "time": "23:59",
+      "utc": "2023-03-03T07:59:59Z"
+     },
+     "rate": [
+      1196,
+      2760
+     ]
+    },
+    {
+     "year": 2024,
+     "link": "http://iros2024-abudhabi.org/",
+     "place": "Abu Dhabi, UAE",
+     "dates": "October 15-18, 2024",
+     "start": "2024-10-15",
+     "end": "2024-10-18",
+     "tz": "UTC-8",
+     "deadline": {
+      "date": "2024-03-15",
+      "time": "23:59",
+      "utc": "2024-03-16T07:59:59Z"
+     }
+    },
+    {
+     "year": 2025,
+     "link": "http://www.iros25.org/",
+     "place": "Hangzhou, China",
+     "dates": "October 21-23, 2025",
+     "start": "2025-10-21",
+     "end": "2025-10-23",
+     "tz": "UTC-8",
+     "deadline": {
+      "date": "2025-03-01",
+      "time": "23:59",
+      "utc": "2025-03-02T07:59:59Z"
+     },
+     "rate": [
+      1991,
+      4306
+     ]
+    },
+    {
+     "year": 2026,
+     "link": "https://2026.ieee-iros.org/",
+     "place": "Pittsburgh, PA, USA",
+     "dates": "September 27 - October 1, 2026",
+     "start": "2026-09-27",
+     "end": "2026-10-01",
+     "tz": "UTC-8",
+     "deadline": {
+      "date": "2026-03-02",
+      "time": "23:59",
+      "utc": "2026-03-03T07:59:59Z"
+     },
+     "rate": [
+      1585,
+      4348
+     ]
+    },
+    {
+     "year": 2027,
+     "link": "https://2027.ieee-iros.org/",
+     "place": "Florence, Italy",
+     "dates": "September 27 - October 1, 2027",
+     "start": "2027-09-27",
+     "end": "2027-10-01",
+     "tz": "AoE",
+     "deadline": {
+      "date": "2027-03-01",
+      "time": "23:59",
+      "utc": "2027-03-02T11:59:59Z"
+     },
+     "note": "日期来自 IEEE RAS 官方日历，截止时刻与时区尚未公布，暂按 AoE 计"
+    }
+   ]
+  },
+  {
+   "id": "rss",
+   "abbr": "RSS",
+   "name": "Robotics: Science and Systems",
+   "tier": "core",
+   "field": "机器人综合",
+   "editions": [
+    {
+     "year": 2022,
+     "link": "https://roboticsconference.org/2022/",
+     "place": "New York City, USA (Hybrid)",
+     "dates": "June 27 - July 1, 2022",
+     "start": "2022-06-27",
+     "end": "2022-07-01",
+     "tz": "AoE",
+     "deadline": {
+      "date": "2022-01-28",
+      "time": "23:59",
+      "utc": "2022-01-29T11:59:59Z"
+     },
+     "note": "征稿页写 1 月 28 日 AoE，主页曾写 1 月 29 日 11:59 AoE",
+     "rate": [
+      74,
+      232
+     ]
+    },
+    {
+     "year": 2023,
+     "link": "https://roboticsconference.org/2023/",
+     "place": "Daegu, Republic of Korea",
+     "dates": "July 10-14, 2023",
+     "start": "2023-07-10",
+     "end": "2023-07-14",
+     "tz": "AoE",
+     "deadline": {
+      "date": "2023-02-03",
+      "time": "23:59",
+      "utc": "2023-02-04T11:59:59Z"
+     },
+     "rate": [
+      112,
+      333
+     ]
+    },
+    {
+     "year": 2024,
+     "link": "https://roboticsconference.org/2024/",
+     "place": "Delft, Netherlands",
+     "dates": "July 15-19, 2024",
+     "start": "2024-07-15",
+     "end": "2024-07-19",
+     "tz": "AoE",
+     "deadline": {
+      "date": "2024-02-02",
+      "time": "23:59",
+      "utc": "2024-02-03T11:59:59Z"
+     },
+     "rate": [
+      135,
+      423
+     ]
+    },
+    {
+     "year": 2025,
+     "link": "https://roboticsconference.org/2025/",
+     "place": "Los Angeles, California, USA",
+     "dates": "June 21-25, 2025",
+     "start": "2025-06-21",
+     "end": "2025-06-25",
+     "tz": "AoE",
+     "abstract": {
+      "date": "2025-01-17",
+      "time": "23:59",
+      "utc": "2025-01-18T11:59:59Z"
+     },
+     "deadline": {
+      "date": "2025-01-24",
+      "time": "23:59",
+      "utc": "2025-01-25T11:59:59Z"
+     },
+     "rate": [
+      163,
+      594
+     ]
+    },
+    {
+     "year": 2026,
+     "link": "https://roboticsconference.org/2026/",
+     "place": "Sydney, Australia",
+     "dates": "July 13-17, 2026",
+     "start": "2026-07-13",
+     "end": "2026-07-17",
+     "tz": "AoE",
+     "abstract": {
+      "date": "2026-01-23",
+      "time": "23:59",
+      "utc": "2026-01-24T11:59:59Z"
+     },
+     "deadline": {
+      "date": "2026-01-30",
+      "time": "23:59",
+      "utc": "2026-01-31T11:59:59Z"
+     }
+    },
+    {
+     "year": 2027,
+     "link": "https://roboticsconference.org/",
+     "place": "Athens, Greece",
+     "dates": "July 6-11, 2027",
+     "start": "2027-07-06",
+     "end": "2027-07-11",
+     "tz": "AoE",
+     "deadline": {
+      "date": "2026-12-04",
+      "time": "23:59",
+      "utc": "2026-12-05T11:59:59Z"
+     },
+     "rebuttal": {
+      "date": "2027-02-12",
+      "time": "23:59",
+      "utc": "2027-02-13T11:59:59Z"
+     },
+     "decision": {
+      "date": "2027-04-30",
+      "time": "23:59",
+      "utc": "2027-05-01T11:59:59Z"
+     },
+     "final": {
+      "date": "2027-04-16",
+      "time": "23:59",
+      "utc": "2027-04-17T11:59:59Z"
+     },
+     "note": "首次采用两阶段投稿：12 月 4 日交 6 页扩展摘要，受邀者于 2027 年 4 月 16 日交全文"
+    }
+   ]
+  },
+  {
+   "id": "corl",
+   "abbr": "CoRL",
+   "name": "Conference on Robot Learning",
+   "tier": "core",
+   "field": "机器人学习",
+   "editions": [
+    {
+     "year": 2022,
+     "link": "https://web.archive.org/web/20221215143549/https://corl2022.org/",
+     "place": "Auckland, New Zealand (Hybrid)",
+     "dates": "December 15-18, 2022",
+     "start": "2022-12-15",
+     "end": "2022-12-18",
+     "tz": "UTC-7",
+     "deadline": {
+      "date": "2022-06-15",
+      "time": "23:59",
+      "utc": "2022-06-16T06:59:59Z"
+     },
+     "note": "官方各页面的截止时刻不一致，仅日期可参考"
+    },
+    {
+     "year": 2023,
+     "link": "https://www.corl2023.org/",
+     "place": "Atlanta, Georgia, USA (Hybrid)",
+     "dates": "November 7-9, 2023",
+     "start": "2023-11-07",
+     "end": "2023-11-09",
+     "tz": "UTC-7",
+     "deadline": {
+      "date": "2023-06-08",
+      "time": "23:59",
+      "utc": "2023-06-09T06:59:59Z"
+     }
+    },
+    {
+     "year": 2024,
+     "link": "https://2024.corl.org/",
+     "place": "Munich, Germany (Hybrid)",
+     "dates": "November 6-8, 2024",
+     "start": "2024-11-06",
+     "end": "2024-11-08",
+     "tz": "AoE",
+     "deadline": {
+      "date": "2024-06-06",
+      "time": "23:59",
+      "utc": "2024-06-07T11:59:59Z"
+     },
+     "rate": [
+      264,
+      693
+     ]
+    },
+    {
+     "year": 2025,
+     "link": "https://2025.corl.org/",
+     "place": "Seoul, Korea",
+     "dates": "September 28-30, 2025",
+     "start": "2025-09-28",
+     "end": "2025-09-30",
+     "tz": "AoE",
+     "abstract": {
+      "date": "2025-04-23",
+      "time": "23:59",
+      "utc": "2025-04-24T11:59:59Z"
+     },
+     "deadline": {
+      "date": "2025-04-30",
+      "time": "23:59",
+      "utc": "2025-05-01T11:59:59Z"
+     },
+     "rate": [
+      263,
+      737
+     ]
+    },
+    {
+     "year": 2026,
+     "link": "https://www.corl.org/",
+     "place": "Austin, Texas, USA",
+     "dates": "November 9-11, 2026",
+     "start": "2026-11-09",
+     "end": "2026-11-11",
+     "tz": "AoE",
+     "abstract": {
+      "date": "2026-05-25",
+      "time": "23:59",
+      "utc": "2026-05-26T11:59:59Z"
+     },
+     "deadline": {
+      "date": "2026-05-28",
+      "time": "23:59",
+      "utc": "2026-05-29T11:59:59Z"
+     },
+     "rebuttal": {
+      "date": "2026-08-11",
+      "time": "23:59",
+      "utc": "2026-08-12T11:59:59Z"
+     },
+     "decision": {
+      "date": "2026-09-04",
+      "time": "23:59",
+      "utc": "2026-09-05T11:59:59Z"
+     },
+     "rate": [
+      687,
+      2094
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hri",
+   "abbr": "HRI",
+   "name": "ACM/IEEE International Conference on Human-Robot Interaction",
+   "tier": "robotics",
+   "field": "人机交互",
+   "editions": [
+    {
+     "year": 2022,
+     "link": "https://humanrobotinteraction.org/2022/",
+     "place": "Sapporo, Japan (Virtual)",
+     "dates": "March 7-10, 2022",
+     "start": "2022-03-07",
+     "end": "2022-03-10",
+     "tz": "AoE",
+     "deadline": {
+      "date": "2021-10-01",
+      "time": "23:59",
+      "utc": "2021-10-02T11:59:59Z"
+     }
+    },
+    {
+     "year": 2023,
+     "link": "https://humanrobotinteraction.org/2023/",
+     "place": "Stockholm, Sweden",
+     "dates": "March 13-16, 2023",
+     "start": "2023-03-13",
+     "end": "2023-03-16",
+     "tz": "AoE",
+     "deadline": {
+      "date": "2022-10-03",
+      "time": "23:59",
+      "utc": "2022-10-04T11:59:59Z"
+     }
+    },
+    {
+     "year": 2024,
+     "link": "https://humanrobotinteraction.org/2024/",
+     "place": "Boulder, CO, USA",
+     "dates": "March 11-14, 2024",
+     "start": "2024-03-11",
+     "end": "2024-03-14",
+     "deadline": {
+      "date": "2023-09-29"
+     }
+    },
+    {
+     "year": 2025,
+     "link": "https://humanrobotinteraction.org/2025/",
+     "place": "Melbourne, Australia",
+     "dates": "March 4-6, 2025",
+     "start": "2025-03-04",
+     "end": "2025-03-06",
+     "deadline": {
+      "date": "2024-10-18"
+     }
+    },
+    {
+     "year": 2026,
+     "link": "https://humanrobotinteraction.org/2026/",
+     "place": "Edinburgh, UK",
+     "dates": "March 16-19, 2026",
+     "start": "2026-03-16",
+     "end": "2026-03-19",
+     "deadline": {
+      "date": "2025-09-30"
+     }
+    },
+    {
+     "year": 2027,
+     "link": "https://humanrobotinteraction.org/2027/",
+     "place": "Santa Clara, CA, USA",
+     "dates": "March 8-12, 2027",
+     "start": "2027-03-08",
+     "end": "2027-03-12",
+     "tz": "AoE",
+     "abstract": {
+      "date": "2026-09-11",
+      "time": "23:59",
+      "utc": "2026-09-12T11:59:59Z"
+     },
+     "deadline": {
+      "date": "2026-09-18",
+      "time": "23:59",
+      "utc": "2026-09-19T11:59:59Z"
+     },
+     "decision": {
+      "date": "2026-11-30",
+      "time": "23:59",
+      "utc": "2026-12-01T11:59:59Z"
+     }
+    }
+   ]
+  },
+  {
+   "id": "humanoids",
+   "abbr": "Humanoids",
+   "name": "IEEE-RAS International Conference on Humanoid Robots",
+   "tier": "robotics",
+   "field": "人形机器人",
+   "editions": [
+    {
+     "year": 2023,
+     "link": "https://2023.ieee-humanoids.org/",
+     "place": "Austin, TX, USA",
+     "dates": "December 12-14, 2023",
+     "start": "2023-12-12",
+     "end": "2023-12-14",
+     "tz": "UTC-8",
+     "deadline": {
+      "date": "2023-07-22",
+      "time": "23:59",
+      "utc": "2023-07-23T07:59:59Z"
+     },
+     "decision": {
+      "date": "2023-09-29",
+      "time": "23:59",
+      "utc": "2023-09-30T07:59:59Z"
+     }
+    },
+    {
+     "year": 2024,
+     "link": "https://2024.ieee-humanoids.org/",
+     "place": "Nancy, France",
+     "dates": "November 22-24, 2024",
+     "start": "2024-11-22",
+     "end": "2024-11-24",
+     "tz": "UTC-8",
+     "deadline": {
+      "date": "2024-07-15",
+      "time": "23:59",
+      "utc": "2024-07-16T07:59:59Z"
+     },
+     "decision": {
+      "date": "2024-09-09",
+      "time": "23:59",
+      "utc": "2024-09-10T07:59:59Z"
+     }
+    },
+    {
+     "year": 2025,
+     "link": "https://2025humanoids.org/",
+     "place": "Seoul, Korea",
+     "dates": "September 30 - October 2, 2025",
+     "start": "2025-09-30",
+     "end": "2025-10-02",
+     "deadline": {
+      "date": "2025-05-01"
+     }
+    },
+    {
+     "year": 2026,
+     "link": "https://2026.ieee-humanoids.org/",
+     "place": "Santa Clara, CA, USA",
+     "dates": "December 6-9, 2026",
+     "start": "2026-12-06",
+     "end": "2026-12-09",
+     "tz": "AoE",
+     "deadline": {
+      "date": "2026-07-24",
+      "time": "23:59",
+      "utc": "2026-07-25T11:59:59Z"
+     },
+     "decision": {
+      "date": "2026-10-06",
+      "time": "23:59",
+      "utc": "2026-10-07T11:59:59Z"
+     }
+    }
+   ]
+  },
+  {
+   "id": "robosoft",
+   "abbr": "RoboSoft",
+   "name": "IEEE International Conference on Soft Robotics",
+   "tier": "robotics",
+   "field": "软体机器人",
+   "editions": [
+    {
+     "year": 2023,
+     "link": "https://softroboticsconference.org/",
+     "place": "Singapore",
+     "dates": "April 3-7, 2023",
+     "start": "2023-04-03",
+     "end": "2023-04-07",
+     "deadline": {
+      "date": "2022-11-01"
+     }
+    },
+    {
+     "year": 2024,
+     "link": "https://softroboticsconference.org/",
+     "place": "San Diego, CA, USA",
+     "dates": "April 14-17, 2024",
+     "start": "2024-04-14",
+     "end": "2024-04-17",
+     "deadline": {
+      "date": "2023-11-15"
+     }
+    },
+    {
+     "year": 2025,
+     "link": "https://robosoft2025.org/",
+     "place": "Lausanne, Switzerland",
+     "dates": "April 23-26, 2025",
+     "start": "2025-04-23",
+     "end": "2025-04-26",
+     "deadline": {
+      "date": "2024-10-31"
+     }
+    },
+    {
+     "year": 2026,
+     "link": "https://robosoft2026.org/",
+     "place": "Kanazawa, Japan",
+     "dates": "April 7-11, 2026",
+     "start": "2026-04-07",
+     "end": "2026-04-11",
+     "deadline": {
+      "date": "2025-10-15"
+     }
+    },
+    {
+     "year": 2027,
+     "link": "https://robosoft27.com/",
+     "place": "Brisbane, Australia",
+     "dates": "April 5-9, 2027",
+     "start": "2027-04-05",
+     "end": "2027-04-09",
+     "tz": "UTC-8",
+     "deadline": {
+      "date": "2026-10-31",
+      "time": "23:59",
+      "utc": "2026-11-01T07:59:59Z"
+     },
+     "note": "由 10 月 15 日延期至 10 月 31 日"
+    }
+   ]
+  },
+  {
+   "id": "aim",
+   "abbr": "AIM",
+   "name": "IEEE/ASME International Conference on Advanced Intelligent Mechatronics",
+   "tier": "robotics",
+   "field": "机电一体化",
+   "editions": [
+    {
+     "year": 2023,
+     "link": "http://www.aim2023.org/",
+     "place": "Seattle, WA, USA",
+     "dates": "June 27 - July 1, 2023",
+     "start": "2023-06-27",
+     "end": "2023-07-01",
+     "deadline": {
+      "date": "2023-02-10"
+     }
+    },
+    {
+     "year": 2024,
+     "link": "https://www.aim2024.org/",
+     "place": "Boston, MA, USA",
+     "dates": "July 15-18, 2024",
+     "start": "2024-07-15",
+     "end": "2024-07-18",
+     "deadline": {
+      "date": "2024-02-08"
+     }
+    },
+    {
+     "year": 2025,
+     "link": "http://aim2025.org/",
+     "place": "Hangzhou, China",
+     "dates": "July 14-18, 2025",
+     "start": "2025-07-14",
+     "end": "2025-07-18",
+     "deadline": {
+      "date": "2025-02-01"
+     }
+    },
+    {
+     "year": 2026,
+     "link": "https://aim2026.com/",
+     "place": "Genova, Italy",
+     "dates": "July 7-10, 2026",
+     "start": "2026-07-07",
+     "end": "2026-07-10",
+     "deadline": {
+      "date": "2026-03-10"
+     }
+    },
+    {
+     "year": 2027,
+     "link": "https://aim2027.com/",
+     "place": "Calgary, Canada",
+     "dates": "June 29 - July 2, 2027",
+     "start": "2027-06-29",
+     "end": "2027-07-02",
+     "deadline": {
+      "date": "2027-01-26"
+     },
+     "note": "会议官方账号公布 1 月 26 日，IEEE RAS 日历写 3 月 2 日，请以投稿系统为准"
+    }
+   ]
+  },
+  {
+   "id": "case",
+   "abbr": "CASE",
+   "name": "IEEE International Conference on Automation Science and Engineering",
+   "tier": "robotics",
+   "field": "自动化",
+   "editions": [
+    {
+     "year": 2023,
+     "link": "https://case2023.org/",
+     "place": "Auckland, New Zealand",
+     "dates": "August 26-29, 2023",
+     "start": "2023-08-26",
+     "end": "2023-08-29",
+     "deadline": {
+      "date": "2023-03-17"
+     }
+    },
+    {
+     "year": 2024,
+     "link": "https://www.case2024.org/",
+     "place": "Bari, Italy",
+     "dates": "August 28 - September 1, 2024",
+     "start": "2024-08-28",
+     "end": "2024-09-01",
+     "deadline": {
+      "date": "2024-03-25"
+     }
+    },
+    {
+     "year": 2025,
+     "link": "http://www.case2025.org/",
+     "place": "Los Angeles, CA, USA",
+     "dates": "August 18-22, 2025",
+     "start": "2025-08-18",
+     "end": "2025-08-22",
+     "deadline": {
+      "date": "2025-03-01"
+     }
+    },
+    {
+     "year": 2026,
+     "link": "https://2026.ieeecase.org/",
+     "place": "Shenyang, China",
+     "dates": "August 17-21, 2026",
+     "start": "2026-08-17",
+     "end": "2026-08-21",
+     "deadline": {
+      "date": "2026-03-15"
+     }
+    },
+    {
+     "year": 2027,
+     "link": "https://2027.ieeecase.org/",
+     "place": "Linz, Austria",
+     "dates": "August 23-27, 2027",
+     "start": "2027-08-23",
+     "end": "2027-08-27",
+     "deadline": {
+      "date": "2027-03-01"
+     }
+    }
+   ]
+  },
+  {
+   "id": "roman",
+   "abbr": "RO-MAN",
+   "name": "IEEE International Conference on Robot and Human Interactive Communication",
+   "tier": "robotics",
+   "field": "人机交互",
+   "editions": [
+    {
+     "year": 2023,
+     "link": "http://ro-man2023.org/main",
+     "place": "Busan, Korea",
+     "dates": "August 28-31, 2023",
+     "start": "2023-08-28",
+     "end": "2023-08-31",
+     "deadline": {
+      "date": "2023-03-17"
+     }
+    },
+    {
+     "year": 2024,
+     "link": "https://www.ro-man2024.org/",
+     "place": "Pasadena, CA, USA",
+     "dates": "August 26-30, 2024",
+     "start": "2024-08-26",
+     "end": "2024-08-30",
+     "deadline": {
+      "date": "2024-03-24"
+     }
+    },
+    {
+     "year": 2025,
+     "link": "http://www.ro-man2025.org/",
+     "place": "Eindhoven, Netherlands",
+     "dates": "August 25-29, 2025",
+     "start": "2025-08-25",
+     "end": "2025-08-29",
+     "deadline": {
+      "date": "2025-03-20"
+     }
+    },
+    {
+     "year": 2026,
+     "link": "https://ro-man2026.org/",
+     "place": "Kitakyushu, Japan",
+     "dates": "August 24-28, 2026",
+     "start": "2026-08-24",
+     "end": "2026-08-28",
+     "deadline": {
+      "date": "2026-03-29"
+     }
+    },
+    {
+     "year": 2027,
+     "link": "https://ro-man2027.ca/",
+     "place": "Waterloo, Canada",
+     "dates": "August 23-27, 2027",
+     "start": "2027-08-23",
+     "end": "2027-08-27",
+     "tz": "UTC-5",
+     "deadline": {
+      "date": "2027-03-05",
+      "time": "23:59",
+      "utc": "2027-03-06T04:59:59Z"
+     },
+     "decision": {
+      "date": "2027-05-07",
+      "time": "23:59",
+      "utc": "2027-05-08T04:59:59Z"
+     },
+     "note": "硬截止；已提交初稿者可在 3 月 19 日前更新终稿"
+    }
+   ]
+  },
+  {
+   "id": "cvpr",
+   "abbr": "CVPR",
+   "name": "IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+   "tier": "related",
+   "field": "计算机视觉",
+   "editions": [
+    {
+     "year": 2022,
+     "link": "http://cvpr2022.thecvf.com/",
+     "place": "New Orleans, Louisiana (Hybrid)",
+     "dates": "June 21-24 and 28 (virtual posters), 2022",
+     "start": "2022-06-21",
+     "end": "2022-06-24",
+     "tz": "UTC-8",
+     "abstract": {
+      "date": "2021-11-09",
+      "time": "23:59",
+      "utc": "2021-11-10T07:59:59Z"
+     },
+     "deadline": {
+      "date": "2021-11-18",
+      "time": "11:59",
+      "utc": "2021-11-18T19:59:00Z"
+     }
+    },
+    {
+     "year": 2023,
+     "link": "https://cvpr.thecvf.com/Conferences/2023",
+     "place": "Vancouver, Canada (Hybrid)",
+     "dates": "June 20-22, 2023",
+     "start": "2023-06-20",
+     "end": "2023-06-22",
+     "tz": "UTC-8",
+     "abstract": {
+      "date": "2022-11-04",
+      "time": "22:59",
+      "utc": "2022-11-05T06:59:00Z"
+     },
+     "deadline": {
+      "date": "2022-11-11",
+      "time": "23:59",
+      "utc": "2022-11-12T07:59:59Z"
+     },
+     "rate": [
+      2359,
+      9155
+     ]
+    },
+    {
+     "year": 2024,
+     "link": "https://cvpr.thecvf.com/Conferences/2024",
+     "place": "Seattle, USA (Hybrid)",
+     "dates": "June 19-21, 2024",
+     "start": "2024-06-19",
+     "end": "2024-06-21",
+     "tz": "UTC-8",
+     "abstract": {
+      "date": "2023-11-03",
+      "time": "22:59",
+      "utc": "2023-11-04T06:59:00Z"
+     },
+     "deadline": {
+      "date": "2023-11-17",
+      "time": "23:59",
+      "utc": "2023-11-18T07:59:59Z"
+     },
+     "rate": [
+      2719,
+      11532
+     ]
+    },
+    {
+     "year": 2025,
+     "link": "https://cvpr.thecvf.com/Conferences/2025/CallForPapers",
+     "place": "Nashville, Tennessee, USA (Hybrid)",
+     "dates": "June 13-15, 2025",
+     "start": "2025-06-13",
+     "end": "2025-06-15",
+     "tz": "UTC-8",
+     "abstract": {
+      "date": "2024-11-07",
+      "time": "23:59",
+      "utc": "2024-11-08T07:59:59Z"
+     },
+     "deadline": {
+      "date": "2024-11-14",
+      "time": "23:59",
+      "utc": "2024-11-15T07:59:59Z"
+     },
+     "rate": [
+      2878,
+      13008
+     ]
+    },
+    {
+     "year": 2026,
+     "link": "https://cvpr.thecvf.com/Conferences/2026",
+     "place": "Denver, Colorado, United States (Hybrid)",
+     "dates": "June 5-7, 2026",
+     "start": "2026-06-05",
+     "end": "2026-06-07",
+     "tz": "UTC-12",
+     "abstract": {
+      "date": "2025-11-07",
+      "time": "23:59",
+      "utc": "2025-11-08T11:59:59Z"
+     },
+     "deadline": {
+      "date": "2025-11-13",
+      "time": "23:59",
+      "utc": "2025-11-14T11:59:59Z"
+     },
+     "rate": [
+      4089,
+      16092
+     ]
+    },
+    {
+     "year": 2027,
+     "link": "https://cvpr.thecvf.com/Conferences/2027",
+     "place": "Seattle, WA, United States",
+     "dates": "June 22-24, 2027",
+     "start": "2027-06-22",
+     "end": "2027-06-24",
+     "tz": "UTC-12",
+     "abstract": {
+      "date": "2026-11-10",
+      "time": "23:59",
+      "utc": "2026-11-11T11:59:59Z"
+     },
+     "deadline": {
+      "date": "2026-11-16",
+      "time": "23:59",
+      "utc": "2026-11-17T11:59:59Z"
+     },
+     "rebuttal": {
+      "date": "2027-02-01",
+      "time": "23:59",
+      "utc": "2027-02-02T11:59:59Z"
+     },
+     "decision": {
+      "date": "2027-02-25",
+      "time": "23:59",
+      "utc": "2027-02-26T11:59:59Z"
+     }
+    }
+   ]
+  },
+  {
+   "id": "iccv",
+   "abbr": "ICCV",
+   "name": "IEEE/CVF International Conference on Computer Vision",
+   "tier": "related",
+   "field": "计算机视觉",
+   "every": 2,
+   "editions": [
+    {
+     "year": 2023,
+     "link": "https://iccv2023.thecvf.com/",
+     "place": "Paris",
+     "dates": "October 4-6, 2023",
+     "start": "2023-10-04",
+     "end": "2023-10-06",
+     "tz": "UTC+0",
+     "deadline": {
+      "date": "2023-03-08",
+      "time": "23:59",
+      "utc": "2023-03-08T23:59:59Z"
+     },
+     "rate": [
+      2161,
+      8260
+     ]
+    },
+    {
+     "year": 2025,
+     "link": "https://iccv.thecvf.com/Conferences/2025",
+     "place": "Honolulu, Hawaii (Hybrid)",
+     "dates": "October 21-23, 2025",
+     "start": "2025-10-21",
+     "end": "2025-10-23",
+     "tz": "UTC+0",
+     "abstract": {
+      "date": "2025-03-04",
+      "time": "09:59",
+      "utc": "2025-03-04T09:59:59Z"
+     },
+     "deadline": {
+      "date": "2025-03-08",
+      "time": "09:59",
+      "utc": "2025-03-08T09:59:59Z"
+     },
+     "rate": [
+      2701,
+      11239
+     ]
+    },
+    {
+     "year": 2027,
+     "link": "https://iccv.thecvf.com/Conferences/2027",
+     "place": "Hong Kong, China",
+     "dates": "October 5-7, 2027",
+     "start": "2027-10-05",
+     "end": "2027-10-07",
+     "tz": "AoE",
+     "abstract": {
+      "date": "2027-03-04",
+      "time": "23:59",
+      "utc": "2027-03-05T11:59:59Z"
+     },
+     "deadline": {
+      "date": "2027-03-11",
+      "time": "23:59",
+      "utc": "2027-03-12T11:59:59Z"
+     },
+     "rebuttal": {
+      "date": "2027-05-12",
+      "time": "23:59",
+      "utc": "2027-05-13T11:59:59Z"
+     },
+     "decision": {
+      "date": "2027-06-09",
+      "time": "23:59",
+      "utc": "2027-06-10T11:59:59Z"
+     }
+    }
+   ]
+  },
+  {
+   "id": "eccv",
+   "abbr": "ECCV",
+   "name": "European Conference on Computer Vision",
+   "tier": "related",
+   "field": "计算机视觉",
+   "every": 2,
+   "editions": [
+    {
+     "year": 2022,
+     "link": "https://eccv2022.ecva.net/",
+     "place": "Tel-Aviv, Israel (Hybrid)",
+     "dates": "October 25-27, 2022",
+     "start": "2022-10-25",
+     "end": "2022-10-27",
+     "tz": "UTC-8",
+     "deadline": {
+      "date": "2022-03-07",
+      "time": "11:59",
+      "utc": "2022-03-07T19:59:00Z"
+     },
+     "rate": [
+      1645,
+      5804
+     ]
+    },
+    {
+     "year": 2024,
+     "link": "https://eccv.ecva.net/Conferences/2024",
+     "place": "MiCo Milano, Italy",
+     "dates": "October 1-4, 2024",
+     "start": "2024-10-01",
+     "end": "2024-10-04",
+     "tz": "UTC-8",
+     "abstract": {
+      "date": "2024-02-29",
+      "time": "13:00",
+      "utc": "2024-02-29T21:00:00Z"
+     },
+     "deadline": {
+      "date": "2024-03-07",
+      "time": "13:00",
+      "utc": "2024-03-07T21:00:00Z"
+     },
+     "rate": [
+      2387,
+      8585
+     ]
+    },
+    {
+     "year": 2026,
+     "link": "https://eccv.ecva.net/",
+     "place": "Malmö, Sweden",
+     "dates": "September 10-12, 2026",
+     "start": "2026-09-10",
+     "end": "2026-09-12",
+     "tz": "UTC-8",
+     "abstract": {
+      "date": "2026-02-26",
+      "time": "14:00",
+      "utc": "2026-02-26T22:00:00Z"
+     },
+     "deadline": {
+      "date": "2026-03-05",
+      "time": "14:00",
+      "utc": "2026-03-05T22:00:00Z"
+     },
+     "rate": [
+      2834,
+      10473
+     ]
+    }
+   ]
+  },
+  {
+   "id": "iclr",
+   "abbr": "ICLR",
+   "name": "International Conference on Learning Representations",
+   "tier": "related",
+   "field": "机器学习",
+   "editions": [
+    {
+     "year": 2022,
+     "link": "https://iclr.cc/Conferences/2022",
+     "place": "Virtual conference",
+     "dates": "April 25-29, 2022",
+     "start": "2022-04-25",
+     "end": "2022-04-29",
+     "tz": "UTC-7",
+     "abstract": {
+      "date": "2021-09-28",
+      "time": "17:00",
+      "utc": "2021-09-29T00:00:00Z"
+     },
+     "deadline": {
+      "date": "2021-10-05",
+      "time": "17:00",
+      "utc": "2021-10-06T00:00:00Z"
+     },
+     "rate": [
+      1095,
+      3391
+     ]
+    },
+    {
+     "year": 2023,
+     "link": "https://iclr.cc/Conferences/2023",
+     "place": "Kigali, Rwanda (Hybrid)",
+     "dates": "May 01-04, 2023",
+     "start": "2023-05-01",
+     "end": "2023-05-04",
+     "tz": "UTC-12",
+     "abstract": {
+      "date": "2022-09-21",
+      "time": "23:59",
+      "utc": "2022-09-22T11:59:59Z"
+     },
+     "deadline": {
+      "date": "2022-09-28",
+      "time": "23:59",
+      "utc": "2022-09-29T11:59:59Z"
+     },
+     "rate": [
+      1574,
+      4938
+     ]
+    },
+    {
+     "year": 2024,
+     "link": "https://iclr.cc/Conferences/2024",
+     "place": "Vienna, Austria",
+     "dates": "May 07-10, 2024",
+     "start": "2024-05-07",
+     "end": "2024-05-10",
+     "tz": "UTC-12",
+     "abstract": {
+      "date": "2023-09-23",
+      "time": "23:59",
+      "utc": "2023-09-24T11:59:59Z"
+     },
+     "deadline": {
+      "date": "2023-09-28",
+      "time": "23:59",
+      "utc": "2023-09-29T11:59:59Z"
+     },
+     "rate": [
+      2260,
+      7262
+     ]
+    },
+    {
+     "year": 2025,
+     "link": "https://iclr.cc/Conferences/2025",
+     "place": "Singapore",
+     "dates": "April 24-26, 2025",
+     "start": "2025-04-24",
+     "end": "2025-04-26",
+     "tz": "UTC-12",
+     "abstract": {
+      "date": "2024-09-27",
+      "time": "23:59",
+      "utc": "2024-09-28T11:59:59Z"
+     },
+     "deadline": {
+      "date": "2024-10-01",
+      "time": "23:59",
+      "utc": "2024-10-02T11:59:59Z"
+     },
+     "rate": [
+      3704,
+      11603
+     ]
+    },
+    {
+     "year": 2026,
+     "link": "https://iclr.cc/Conferences/2026",
+     "place": "Rio de Janeiro, Brazil",
+     "dates": "April 23-25, 2026",
+     "start": "2026-04-23",
+     "end": "2026-04-25",
+     "tz": "AoE",
+     "abstract": {
+      "date": "2025-09-19",
+      "time": "23:59",
+      "utc": "2025-09-20T11:59:59Z"
+     },
+     "deadline": {
+      "date": "2025-09-24",
+      "time": "23:59",
+      "utc": "2025-09-25T11:59:59Z"
+     },
+     "rate": [
+      5355,
+      19525
+     ]
+    },
+    {
+     "year": 2027,
+     "link": "https://iclr.cc/Conferences/2027",
+     "place": "San Francisco, CA, USA",
+     "dates": "April 26-28, 2027",
+     "start": "2027-04-26",
+     "end": "2027-04-28",
+     "tz": "AoE",
+     "abstract": {
+      "date": "2026-09-18",
+      "time": "23:59",
+      "utc": "2026-09-19T11:59:59Z"
+     },
+     "deadline": {
+      "date": "2026-09-25",
+      "time": "23:59",
+      "utc": "2026-09-26T11:59:59Z"
+     },
+     "rebuttal": {
+      "date": "2026-11-18",
+      "time": "23:59",
+      "utc": "2026-11-19T11:59:59Z"
+     },
+     "decision": {
+      "date": "2026-12-16",
+      "time": "23:59",
+      "utc": "2026-12-17T11:59:59Z"
+     }
+    }
+   ]
+  },
+  {
+   "id": "icml",
+   "abbr": "ICML",
+   "name": "International Conference on Machine Learning",
+   "tier": "related",
+   "field": "机器学习",
+   "editions": [
+    {
+     "year": 2022,
+     "link": "https://icml.cc/Conferences/2022",
+     "place": "Baltimore, Maryland USA",
+     "dates": "July 17-23, 2022",
+     "start": "2022-07-17",
+     "end": "2022-07-23",
+     "tz": "UTC-12",
+     "abstract": {
+      "date": "2022-01-20",
+      "time": "23:59",
+      "utc": "2022-01-21T11:59:59Z"
+     },
+     "deadline": {
+      "date": "2022-01-27",
+      "time": "23:59",
+      "utc": "2022-01-28T11:59:59Z"
+     }
+    },
+    {
+     "year": 2023,
+     "link": "https://icml.cc/Conferences/2023",
+     "place": "Hawaii Convention Center,Hawaii, USA",
+     "dates": "July 23-29, 2023",
+     "start": "2023-07-23",
+     "end": "2023-07-29",
+     "tz": "UTC-12",
+     "deadline": {
+      "date": "2023-01-26",
+      "time": "07:59",
+      "utc": "2023-01-26T19:59:59Z"
+     },
+     "rate": [
+      1827,
+      6538
+     ]
+    },
+    {
+     "year": 2024,
+     "link": "https://icml.cc/Conferences/2024",
+     "place": "Messe Wien Exhibition Congress Center, Vienna, Austria",
+     "dates": "July 21-27, 2024",
+     "start": "2024-07-21",
+     "end": "2024-07-27",
+     "tz": "UTC-12",
+     "deadline": {
+      "date": "2024-02-01",
+      "time": "23:59",
+      "utc": "2024-02-02T11:59:59Z"
+     },
+     "rate": [
+      2609,
+      9473
+     ]
+    },
+    {
+     "year": 2025,
+     "link": "https://icml.cc/Conferences/2025",
+     "place": "Vancouver Convention Center, Vancouver, Canada",
+     "dates": "July 13-19, 2025",
+     "start": "2025-07-13",
+     "end": "2025-07-19",
+     "tz": "UTC-12",
+     "abstract": {
+      "date": "2025-01-23",
+      "time": "23:59",
+      "utc": "2025-01-24T11:59:59Z"
+     },
+     "deadline": {
+      "date": "2025-01-30",
+      "time": "23:59",
+      "utc": "2025-01-31T11:59:59Z"
+     },
+     "rate": [
+      3260,
+      12107
+     ]
+    },
+    {
+     "year": 2026,
+     "link": "https://icml.cc/Conferences/2026",
+     "place": "Seoul, Korea",
+     "dates": "July 6-11, 2026",
+     "start": "2026-07-06",
+     "end": "2026-07-11",
+     "tz": "UTC+0",
+     "abstract": {
+      "date": "2026-01-24",
+      "time": "11:59",
+      "utc": "2026-01-24T11:59:59Z"
+     },
+     "deadline": {
+      "date": "2026-01-29",
+      "time": "11:59",
+      "utc": "2026-01-29T11:59:59Z"
+     },
+     "rate": [
+      6552,
+      24661
+     ]
+    },
+    {
+     "year": 2027,
+     "link": "https://icml.cc/Conferences/2027",
+     "place": "Riocentro, Rio de Janeiro, Brazil",
+     "dates": "August 2-4, 2027",
+     "start": "2027-08-02",
+     "end": "2027-08-04",
+     "tz": "AoE",
+     "abstract": {
+      "date": "2027-01-14",
+      "time": "23:59",
+      "utc": "2027-01-15T11:59:59Z"
+     },
+     "deadline": {
+      "date": "2027-01-22",
+      "time": "23:59",
+      "utc": "2027-01-23T11:59:59Z"
+     },
+     "decision": {
+      "date": "2027-05-03",
+      "time": "23:59",
+      "utc": "2027-05-04T11:59:59Z"
+     }
+    }
+   ]
+  },
+  {
+   "id": "neurips",
+   "abbr": "NeurIPS",
+   "name": "Conference on Neural Information Processing Systems",
+   "tier": "related",
+   "field": "机器学习",
+   "editions": [
+    {
+     "year": 2022,
+     "link": "https://neurips.cc/Conferences/2022",
+     "place": "New Orleans, Louisiana, USA (Hybrid)",
+     "dates": "November 28-December 1 (In-person) and December 6-8 (Virtual), 2022",
+     "start": "2022-11-28",
+     "end": "2022-12-08",
+     "tz": "UTC+0",
+     "abstract": {
+      "date": "2022-05-16",
+      "time": "20:00",
+      "utc": "2022-05-16T20:00:00Z"
+     },
+     "deadline": {
+      "date": "2022-05-19",
+      "time": "20:00",
+      "utc": "2022-05-19T20:00:00Z"
+     },
+     "rate": [
+      2672,
+      10411
+     ]
+    },
+    {
+     "year": 2023,
+     "link": "https://neurips.cc/Conferences/2023",
+     "place": "New Orleans, Louisiana, USA",
+     "dates": "December 12-14, 2023",
+     "start": "2023-12-12",
+     "end": "2023-12-14",
+     "tz": "UTC+0",
+     "abstract": {
+      "date": "2023-05-11",
+      "time": "20:00",
+      "utc": "2023-05-11T20:00:00Z"
+     },
+     "deadline": {
+      "date": "2023-05-17",
+      "time": "20:00",
+      "utc": "2023-05-17T20:00:00Z"
+     },
+     "rate": [
+      3218,
+      12343
+     ]
+    },
+    {
+     "year": 2024,
+     "link": "https://neurips.cc/Conferences/2024",
+     "place": "Vancouver, Canada",
+     "dates": "December 11-13, 2024",
+     "start": "2024-12-11",
+     "end": "2024-12-13",
+     "tz": "UTC+0",
+     "abstract": {
+      "date": "2024-05-15",
+      "time": "20:00",
+      "utc": "2024-05-15T20:00:00Z"
+     },
+     "deadline": {
+      "date": "2024-05-22",
+      "time": "20:00",
+      "utc": "2024-05-22T20:00:00Z"
+     },
+     "rate": [
+      4037,
+      15671
+     ]
+    },
+    {
+     "year": 2025,
+     "link": "https://neurips.cc/Conferences/2025",
+     "place": "San Diego Convention Center, USA; Mexico City, Mexico",
+     "dates": "December 3-5 (San Diego and Mexico City), 2025",
+     "start": "2025-12-03",
+     "end": "2025-12-05",
+     "tz": "AoE",
+     "abstract": {
+      "date": "2025-05-11",
+      "time": "23:59",
+      "utc": "2025-05-12T11:59:59Z"
+     },
+     "deadline": {
+      "date": "2025-05-15",
+      "time": "23:59",
+      "utc": "2025-05-16T11:59:59Z"
+     },
+     "rate": [
+      5290,
+      21575
+     ]
+    },
+    {
+     "year": 2026,
+     "link": "https://neurips.cc/Conferences/2026",
+     "place": "Sydney, Australia; Atlanta, USA; Paris, France",
+     "dates": "December 8-10 (Sydney), December 9-11 (Atlanta and Paris), 2026",
+     "start": "2026-12-08",
+     "end": "2026-12-11",
+     "tz": "UTC+0",
+     "abstract": {
+      "date": "2026-05-05",
+      "time": "11:59",
+      "utc": "2026-05-05T11:59:59Z"
+     },
+     "deadline": {
+      "date": "2026-05-07",
+      "time": "11:59",
+      "utc": "2026-05-07T11:59:59Z"
+     },
+     "rebuttal": {
+      "date": "2026-08-04",
+      "time": "11:59",
+      "utc": "2026-08-04T11:59:59Z"
+     },
+     "decision": {
+      "date": "2026-09-25",
+      "time": "11:59",
+      "utc": "2026-09-25T11:59:59Z"
+     }
+    }
+   ]
+  },
+  {
+   "id": "aaai",
+   "abbr": "AAAI",
+   "name": "AAAI Conference on Artificial Intelligence",
+   "tier": "related",
+   "field": "人工智能",
+   "editions": [
+    {
+     "year": 2022,
+     "link": "https://aaai.org/Conferences/AAAI-22/",
+     "place": "Virtual",
+     "dates": "February 24-27, 2022",
+     "start": "2022-02-24",
+     "end": "2022-02-27",
+     "tz": "UTC-12",
+     "abstract": {
+      "date": "2021-08-30",
+      "time": "23:59",
+      "utc": "2021-08-31T11:59:59Z"
+     },
+     "deadline": {
+      "date": "2021-09-08",
+      "time": "23:59",
+      "utc": "2021-09-09T11:59:59Z"
+     }
+    },
+    {
+     "year": 2023,
+     "link": "https://www.aaai.org/Conferences/AAAI-23/",
+     "place": "Washington, DC, USA",
+     "dates": "February 9-12, 2023",
+     "start": "2023-02-09",
+     "end": "2023-02-12",
+     "tz": "UTC-12",
+     "abstract": {
+      "date": "2022-08-08",
+      "time": "23:59",
+      "utc": "2022-08-09T11:59:59Z"
+     },
+     "deadline": {
+      "date": "2022-08-15",
+      "time": "23:59",
+      "utc": "2022-08-16T11:59:59Z"
+     }
+    },
+    {
+     "year": 2024,
+     "link": "https://aaai.org/conference/aaai/aaai-24/",
+     "place": "Vancouver, British Columbia, Canada",
+     "dates": "February 22-25, 2024",
+     "start": "2024-02-22",
+     "end": "2024-02-25",
+     "tz": "UTC-12",
+     "abstract": {
+      "date": "2023-08-08",
+      "time": "23:59",
+      "utc": "2023-08-09T11:59:59Z"
+     },
+     "deadline": {
+      "date": "2023-08-15",
+      "time": "23:59",
+      "utc": "2023-08-16T11:59:59Z"
+     },
+     "rate": [
+      2342,
+      9862
+     ]
+    },
+    {
+     "year": 2025,
+     "link": "https://aaai.org/conference/aaai/aaai-25/",
+     "place": "Philadelphia, Pennsylvania, USA",
+     "dates": "February 27-March 2, 2025",
+     "start": "2025-02-27",
+     "end": "2025-03-02",
+     "tz": "UTC-12",
+     "abstract": {
+      "date": "2024-08-07",
+      "time": "23:59",
+      "utc": "2024-08-08T11:59:59Z"
+     },
+     "deadline": {
+      "date": "2024-08-15",
+      "time": "23:59",
+      "utc": "2024-08-16T11:59:59Z"
+     },
+     "rate": [
+      3032,
+      12957
+     ]
+    },
+    {
+     "year": 2026,
+     "link": "https://aaai.org/conference/aaai/aaai-26/",
+     "place": "Singapore EXPO",
+     "dates": "January 22-25, 2026",
+     "start": "2026-01-22",
+     "end": "2026-01-25",
+     "tz": "UTC-12",
+     "abstract": {
+      "date": "2025-07-25",
+      "time": "23:59",
+      "utc": "2025-07-26T11:59:59Z"
+     },
+     "deadline": {
+      "date": "2025-08-01",
+      "time": "23:59",
+      "utc": "2025-08-02T11:59:59Z"
+     },
+     "rate": [
+      4167,
+      23680
+     ]
+    },
+    {
+     "year": 2027,
+     "link": "https://aaai.org/conference/aaai/aaai-27/",
+     "place": "Montréal, Québec, Canada",
+     "dates": "February 16-23, 2027",
+     "start": "2027-02-16",
+     "end": "2027-02-23",
+     "tz": "UTC-12",
+     "abstract": {
+      "date": "2026-07-21",
+      "time": "23:59",
+      "utc": "2026-07-22T11:59:59Z"
+     },
+     "deadline": {
+      "date": "2026-07-28",
+      "time": "23:59",
+      "utc": "2026-07-29T11:59:59Z"
+     },
+     "rebuttal": {
+      "date": "2026-10-31",
+      "time": "23:59",
+      "utc": "2026-11-01T11:59:59Z"
+     },
+     "decision": {
+      "date": "2026-11-30",
+      "time": "23:59",
+      "utc": "2026-12-01T11:59:59Z"
+     }
+    }
+   ]
+  }
+ ]
+}

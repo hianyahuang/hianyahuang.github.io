@@ -1,0 +1,11 @@
+[
+{"t":"AIT* and EIT*: Asymmetric bidirectional sampling-based path planning","a":"Marlin P. Strub, Jonathan D. Gammell","l":"https://doi.org/10.1177/02783649211069572","x":"2111.01877","d":["nav"],"u":1},
+{"t":"Boreas: A Multi-Season Autonomous Driving Dataset","a":"Keenan Burnett, David J. Yoon, Yuchen Wu, Andrew Zou Li, Haowei Zhang, Shichen Lu 等","l":"https://arxiv.org/abs/2203.10168","x":"2203.10168","j":"https://www.boreas.utias.utoronto.ca","d":["drive","slam","percep"],"u":1},
+{"t":"Continuum Robot State Estimation Using Gaussian Process Regression on $SE(3)$","a":"Sven Lilge, Timothy D. Barfoot, Jessica Burgner-Kahrs","l":"https://doi.org/10.1177/02783649221128843","x":"2210.14842","d":["slam","soft"],"u":1},
+{"t":"Inducing Structure in Reward Learning by Learning Features","a":"Andreea Bobu, Marius Wiggert, Claire Tomlin, Anca D. Dragan","l":"https://arxiv.org/abs/2201.07082","x":"2201.07082","d":["learning"],"u":1},
+{"t":"NTU VIRAL: A Visual-Inertial-Ranging-Lidar Dataset, From an Aerial Vehicle Viewpoint","a":"Thien-Minh Nguyen, Shenghai Yuan, Muqing Cao, Yang Lyu, Thien Hoang Nguyen, Lihua Xie","l":"https://doi.org/10.1177/02783649211052312","x":"2202.00379","j":"https://ntu-aris.github.io/ntu_viral_dataset","d":["slam","percep","aerial"],"u":1},
+{"t":"Robust Planning for Multi-stage Forceful Manipulation","a":"Rachel Holladay, Tomás Lozano-Pérez, Alberto Rodriguez","l":"https://arxiv.org/abs/2208.00319","x":"2208.00319","d":["manip","nav"],"u":1},
+{"t":"Six-DOF Spacecraft Dynamics Simulator For Testing Translation and Attitude Control","a":"Farhad Aghili","l":"https://doi.org/10.1177/0278364908099464","x":"2209.08375","d":["control","manip"],"u":1},
+{"t":"Tac2Pose: Tactile Object Pose Estimation from the First Touch","a":"Maria Bauza, Antonia Bronars, Alberto Rodriguez","l":"https://doi.org/10.1177/02783649231196925","x":"2204.11701","j":"http://mcube.mit.edu/research/tac2pose.html","d":["percep","tactile","slam"],"u":1},
+{"t":"The Before, During, and After of Multi-Robot Deadlock","a":"Jaskaran Grover, Changliu Liu, Katia Sycara","l":"https://arxiv.org/abs/2206.01781","x":"2206.01781","d":["multi","nav","control"],"u":1}
+]

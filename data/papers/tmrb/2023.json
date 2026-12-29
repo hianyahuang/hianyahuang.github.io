@@ -1,0 +1,5 @@
+[
+{"t":"Deep Reinforcement Learning for Concentric Tube Robot Path Following","a":"Keshav Iyengar, Sarah Spurgeon, Danail Stoyanov","l":"https://doi.org/10.1109/TMRB.2023.3310037","x":"2301.09162","d":["learning","control","medical"],"u":1},
+{"t":"Steady-Hand Eye Robot 3.0: Optimization and Benchtop Evaluation for Subretinal Injection","a":"Alireza Alamdar, David E. Usevitch, Jiahao Wu, Russell H. Taylor, Peter Gehlbach, Iulian Iordachita","l":"https://doi.org/10.1109/TMRB.2023.3336975","x":"2309.03356","d":["control"],"u":1},
+{"t":"Uncertainty-aware Self-supervised Learning for Cross-domain Technical Skill Assessment in Robot-assisted Surgery","a":"Ziheng Wang, Andrea Mariani, Arianna Menciassi, Elena De Momi, Ann Majewicz Fey","l":"https://arxiv.org/abs/2304.14589","x":"2304.14589","d":["medical"],"u":1}
+]

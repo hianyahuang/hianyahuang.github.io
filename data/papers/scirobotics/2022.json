@@ -1,0 +1,7 @@
+[
+{"t":"Agilicious: Open-Source and Open-Hardware Agile Quadrotor for Vision-Based Flight","a":"Philipp Foehn, Elia Kaufmann, Angel Romero, Robert Penicka, Sihao Sun, Leonard Bauersfeld 等","l":"https://doi.org/10.1126/scirobotics.abl6259","x":"2307.06100","d":["aerial","percep","control"],"u":1},
+{"t":"Learning robust perceptive locomotion for quadrupedal robots in the wild","a":"Takahiro Miki, Joonho Lee, Jemin Hwangbo, Lorenz Wellhausen, Vladlen Koltun, Marco Hutter","l":"https://doi.org/10.1126/scirobotics.abk2822","x":"2201.08117","d":["humanoid","percep","control"],"u":1},
+{"t":"Meta-Learning-Based Robust Adaptive Flight Control Under Uncertain Wind Conditions","a":"Michael O'Connell, Guanya Shi, Xichen Shi, Soon-Jo Chung","l":"https://arxiv.org/abs/2103.01932","x":"2103.01932","d":["control","aerial"],"u":1},
+{"t":"Neural-Fly Enables Rapid Learning for Agile Flight in Strong Winds","a":"Michael O'Connell, Guanya Shi, Xichen Shi, Kamyar Azizzadenesheli, Anima Anandkumar, Yisong Yue 等","l":"https://doi.org/10.1126/scirobotics.abm6597","x":"2205.06908","d":["aerial","control"],"u":1},
+{"t":"Robot Operating System 2: Design, Architecture, and Uses In The Wild","a":"Steve Macenski, Tully Foote, Brian Gerkey, Chris Lalancette, William Woodall","l":"https://doi.org/10.1126/scirobotics.abm6074","x":"2211.07752","j":"https://www.science.org/doi/10.1126/scirobotics.abm6074","u":1}
+]

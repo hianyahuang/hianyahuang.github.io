@@ -1,0 +1,9 @@
+[
+{"t":"Artists' Views on Robotics Involvement in Painting Productions","a":"Francesca Cocchella, Nilay Roy Choudhury, Eric Chen, Patrícia Alves-Oliveira","l":"https://doi.org/10.1109/MRA.2026.3693128","x":"2510.07063","d":["hri"],"u":1},
+{"t":"Event-based Optical Marker Systems: A survey","a":"Nafiseh Jabbari Tofighi, Maxime Robic, Fabio Morbidi, Pascal Vasseur","l":"https://doi.org/10.1109/MRA.2026.3703696","x":"2504.20736","d":["percep"],"u":1},
+{"t":"Large-Scale Autonomous Gas Monitoring for Volcanic Environments: A Legged Robot on Mount Etna","a":"Julia Richter, Turcan Tuna, Manthan Patel, Takahiro Miki, Devon Higgins, James Fox 等","l":"https://doi.org/10.1109/MRA.2026.3734349","x":"2601.07362","d":["humanoid","nav"],"u":1},
+{"t":"Literary Emotions in Motion: A Soft Robotics Installation for Tactile Storytelling","a":"Carolina Silva-Plata, Abraham Villavicencio-Carmona, Miguel Silva Plata, Stefan Escaida, Ruben Fernandez","l":"https://doi.org/10.1109/MRA.2026.3693101","x":"2606.00418","d":["soft","tactile","mech"],"u":1},
+{"t":"Sequentially Teaching Sequential Tasks $(ST)^2$: Teaching Robots Long-horizon Manipulation Skills","a":"Zlatan Ajanović, Ravi Prakash, Leandro de Souza Rosa, Jens Kober","l":"https://doi.org/10.1109/MRA.2026.3650853","x":"2510.21046","d":["manip","learning"],"u":1},
+{"t":"Unveiling the Potential of iMarkers: Invisible Fiducial Markers for Advanced Robotics","a":"Ali Tourani, Deniz Isinsu Avsar, Hriday Bavle, Jose Luis Sanchez-Lopez, Jan Lagerwall, Holger Voos","l":"https://doi.org/10.1109/MRA.2026.3693135","x":"2501.15505","u":1},
+{"t":"Vibration Damping in Underactuated Cable-suspended Artwork -- Flying Belt Motion Control","a":"Martin Goubej, Lauria Clarke, Martin Hrabačka, David Tolar","l":"https://doi.org/10.1109/MRA.2026.3687282","x":"2509.03238","d":["control"],"u":1}
+]

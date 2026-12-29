@@ -1,0 +1,11 @@
+[
+{"t":"Addressing the challenges of loop detection in agricultural environments","a":"Nicolás Soncini, Javier Civera, Taihú Pire","l":"https://doi.org/10.1002/rob.22414","x":"2408.15761","d":["field","slam"],"u":1},
+{"t":"A Ground Mobile Robot for Autonomous Terrestrial Laser Scanning-Based Field Phenotyping","a":"Javier Rodriguez-Sanchez, Kyle Johnsen, Changying Li","l":"https://doi.org/10.1002/rob.70289","x":"2404.04404","d":["percep","field"],"u":1},
+{"t":"CyberCortex.AI: An AI-based Operating System for Autonomous Robotics and Complex Automation","a":"Sorin Grigorescu, Mihai Zaha","l":"https://doi.org/10.1002/rob.22426","x":"2409.01241","d":["percep","control"],"u":1},
+{"t":"Design, Integration, and Field Evaluation of a Robotic Blossom Thinning System for Tree Fruit Crops","a":"Uddhav Bhattarai, Qin Zhang, Manoj Karkee","l":"https://doi.org/10.1002/rob.22330","x":"2304.04919","d":["field"],"u":1},
+{"t":"Fast and Modular Autonomy Software for Autonomous Racing Vehicles","a":"Andrew Saba, Aderotimi Adetunji, Adam Johnson, Aadi Kothari, Matthew Sivaprakasam, Joshua Spisak 等","l":"https://doi.org/10.55417/fr.2024001","x":"2408.15425","d":["drive","multi"],"u":1},
+{"t":"ForzaETH Race Stack -- Scaled Autonomous Head-to-Head Racing on Fully Commercial off-the-Shelf Hardware","a":"Nicolas Baumann, Edoardo Ghignone, Jonas Kühne, Niklas Bastuck, Jonathan Becker, Nadine Imholz 等","l":"https://doi.org/10.1002/rob.22429","x":"2403.11784","d":["drive"],"u":1},
+{"t":"Motion planning for off-road autonomous driving based on human-like cognition and weight adaptation","a":"Yuchun Wang, Cheng Gong, Jianwei Gong, Peng Jia","l":"https://doi.org/10.1002/rob.22345","x":"2404.17820","d":["nav","drive","field"],"u":1},
+{"t":"Optimising robotic operation speed with edge computing over 5G networks: Insights from selective harvesting robots","a":"Usman A. Zahidi, Arshad Khan, Tsvetan Zhivkov, Johann Dichtl, Dom Li, Soran Parsa 等","l":"https://arxiv.org/abs/2407.01792","x":"2407.01792","d":["field","slam","percep"],"u":1},
+{"t":"RTAB-Map as an Open-Source Lidar and Visual SLAM Library for Large-Scale and Long-Term Online Operation","a":"Mathieu Labbé, François Michaud","l":"https://doi.org/10.1002/rob.21831","x":"2403.06341","d":["slam","percep"],"u":1}
+]

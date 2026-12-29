@@ -1,0 +1,6 @@
+[
+{"t":"A roadmap for AI in robotics","a":"Aude Billard, Alin Albu-Schaeffer, Michael Beetz, Wolfram Burgard, Peter Corke, Matei Ciocarlie 等","l":"https://doi.org/10.1038/s42256-025-01050-6","x":"2507.19975","u":1},
+{"t":"Back to Newton's Laws: Learning Vision-based Agile Flight via Differentiable Physics","a":"Yuang Zhang, Yu Hu, Yunlong Song, Danping Zou, Weiyao Lin","l":"https://doi.org/10.1038/s42256-025-01048-0","x":"2407.10648","d":["learning","nav","multi"],"u":1},
+{"t":"Learning collision risk proactively from naturalistic driving data at scale","a":"Yiru Jiao, Simeon C. Calvert, Sander van Cranenburgh, Hans van Lint","l":"https://doi.org/10.1038/s42256-026-01189-w","x":"2505.13556","g":"Yiru-Jiao/GSSM","d":["drive"],"u":1},
+{"t":"Teaching Robots to Build Simulations of Themselves","a":"Yuhang Hu, Jiong Lin, Hod Lipson","l":"https://doi.org/10.1038/s42256-025-01006-w","x":"2311.12151","d":["control"],"u":1}
+]

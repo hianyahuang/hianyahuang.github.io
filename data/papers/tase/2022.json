@@ -1,0 +1,9 @@
+[
+{"t":"A Conflict-Based Search Framework for Multi-Objective Multi-Agent Path Finding","a":"Zhongqiang Ren, Sivakumar Rathinam, Howie Choset","l":"https://doi.org/10.1109/TASE.2022.3183183","x":"2101.03805","d":["multi","nav"],"u":1},
+{"t":"A GOA-Based Fault-Tolerant Trajectory Tracking Control for an Underwater Vehicle of Multi-Thruster System without Actuator Saturation","a":"Danjie Zhu, Lei Wang, Hua Zhang, Simon X. Yang","l":"https://doi.org/10.1109/TASE.2022.3230951","x":"2301.01827","d":["percep","control","field"],"u":1},
+{"t":"Enhance Connectivity of Promising Regions for Sampling-based Path Planning","a":"Han Ma, Chenming Li, Jianbang Liu, Jiankun Wang, Max Q. -H. Meng","l":"https://doi.org/10.1109/TASE.2022.3191519","x":"2112.08106","d":["nav"],"u":1},
+{"t":"G$ \\mathbf{^2} $VD Planner: Efficient Motion Planning With Grid-based Generalized Voronoi Diagrams","a":"Jian Wen, Xuebo Zhang, Qingchen Bi, Hui Liu, Jing Yuan, Yongchun Fang","l":"https://arxiv.org/abs/2201.12981","x":"2201.12981","d":["nav"],"u":1},
+{"t":"LF-VISLAM: A SLAM Framework for Large Field-of-View Cameras with Negative Imaging Plane on Mobile Agents","a":"Ze Wang, Kailun Yang, Hao Shi, Peng Li, Fei Gao, Jian Bai 等","l":"https://arxiv.org/abs/2209.05167","x":"2209.05167","g":"flysoaryun/LF-SLAM","d":["slam"],"u":1},
+{"t":"NR-RRT: Neural Risk-Aware Near-Optimal Path Planning in Uncertain Nonconvex Environments","a":"Fei Meng, Liangliang Chen, Han Ma, Jiankun Wang, Max Q. -H. Meng","l":"https://doi.org/10.1109/TASE.2022.3215562","x":"2205.06951","d":["nav"],"u":1},
+{"t":"Unified Automatic Control of Vehicular Systems with Reinforcement Learning","a":"Zhongxia Yan, Abdul Rahman Kreidieh, Eugene Vinitsky, Alexandre M. Bayen, Cathy Wu","l":"https://doi.org/10.1109/TASE.2022.3168621","x":"2208.00268","d":["learning","control"],"u":1}
+]

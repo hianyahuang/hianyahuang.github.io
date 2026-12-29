@@ -1,0 +1,8 @@
+[
+{"t":"A High-Fidelity Simulation Framework for Grasping Stability Analysis in Human Casualty Manipulation","a":"Qianwen Zhao, Rajarshi Roy, Chad Spurlock, Kevin Lister, Long Wang","l":"https://doi.org/10.1109/TMRB.2025.3527687","x":"2404.03741","d":["manip","control","learning"],"u":1},
+{"t":"Control Modes of Teleoperated Surgical Robotic System's Tools in Ophthalmic Surgery","a":"Haoran Wang, Yasamin Foroutani, Matthew Nepo, Mercedes Rodriguez, Ji Ma, Jean-Pierre Hubschman 等","l":"https://doi.org/10.1109/TMRB.2025.3604102","x":"2507.13654","d":["control","hri","medical"],"u":1},
+{"t":"Critical Anatomy-Preserving & Terrain-Augmenting Navigation (CAPTAiN): Application to Laminectomy Surgical Education","a":"Jonathan Wang, Hisashi Ishida, David Usevitch, Kesavan Venkatesh, Yi Wang, Mehran Armand 等","l":"https://doi.org/10.1109/TMRB.2025.3589795","x":"2506.20496","d":["nav","medical"],"u":1},
+{"t":"Model-based optimisation for the personalisation of robot-assisted gait training","a":"Andreas Christou, Daniel F. N. Gordon, Theodoros Stouraitis, Juan C. Moreno, Sethu Vijayakumar","l":"https://arxiv.org/abs/2503.00480","x":"2503.00480","d":["humanoid","control"],"u":1},
+{"t":"Palpation Alters Auditory Pain Expressions with Gender-Specific Variations in Robopatients","a":"Chapa Sirithunge, Yue Xie, Saitarun Nadipineni, Fumiya Iida, Thilina Dulantha Lalitharatne","l":"https://doi.org/10.1109/TMRB.2025.3613785","x":"2506.11906","d":["medical","learning"],"u":1},
+{"t":"Robotic Eye-in-hand Visual Servo Axially Aligning Nasopharyngeal Swabs with the Nasal Cavity","a":"Peter Q. Lee, John S. Zelek, Katja Mombaur","l":"https://doi.org/10.1109/TMRB.2025.3550667","x":"2408.12437","d":["manip","medical"],"u":1}
+]

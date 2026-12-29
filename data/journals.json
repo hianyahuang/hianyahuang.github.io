@@ -1,0 +1,235 @@
+[
+ {
+  "field": "综合",
+  "journals": [
+   {
+    "id": "scirobotics",
+    "abbr": "Science Robotics",
+    "name": "Science Robotics",
+    "publisher": "AAAS",
+    "issn": "2470-9476",
+    "link": "https://www.science.org/journal/scirobotics",
+    "scope": "注重原创概念与完整系统验证"
+   },
+   {
+    "id": "tro",
+    "abbr": "T-RO",
+    "name": "IEEE Transactions on Robotics",
+    "publisher": "IEEE",
+    "issn": "1552-3098",
+    "link": "https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=8860",
+    "scope": "机器人理论与方法的旗舰长文期刊"
+   },
+   {
+    "id": "ijrr",
+    "abbr": "IJRR",
+    "name": "The International Journal of Robotics Research",
+    "publisher": "SAGE",
+    "issn": "0278-3649",
+    "link": "https://journals.sagepub.com/home/ijr",
+    "scope": "创刊最早的机器人期刊，接收长文、数据集与综述"
+   },
+   {
+    "id": "ral",
+    "abbr": "RA-L",
+    "name": "IEEE Robotics and Automation Letters",
+    "publisher": "IEEE",
+    "issn": "2377-3766",
+    "link": "https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=7083369",
+    "scope": "短文、周期快，录用后可转到 ICRA、IROS 等会议报告"
+   },
+   {
+    "id": "arcras",
+    "abbr": "Annual Review",
+    "name": "Annual Review of Control, Robotics, and Autonomous Systems",
+    "publisher": "Annual Reviews",
+    "issn": "2573-5144",
+    "link": "https://www.annualreviews.org/journal/control",
+    "scope": "邀约综述，适合入门一个方向"
+   },
+   {
+    "id": "ram",
+    "abbr": "RAM",
+    "name": "IEEE Robotics & Automation Magazine",
+    "publisher": "IEEE",
+    "issn": "1070-9932",
+    "link": "https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=100",
+    "scope": "面向应用与教程的杂志型期刊"
+   },
+   {
+    "id": "ras",
+    "abbr": "RAS",
+    "name": "Robotics and Autonomous Systems",
+    "publisher": "Elsevier",
+    "issn": "0921-8890",
+    "link": "https://www.sciencedirect.com/journal/robotics-and-autonomous-systems",
+    "scope": "自主系统方向，覆盖面广"
+   },
+   {
+    "id": "auro",
+    "abbr": "Autonomous Robots",
+    "name": "Autonomous Robots",
+    "publisher": "Springer",
+    "issn": "0929-5593",
+    "link": "https://link.springer.com/journal/10514",
+    "scope": "自主机器人方法与系统"
+   },
+   {
+    "id": "npjrobot",
+    "abbr": "npj Robotics",
+    "name": "npj Robotics",
+    "publisher": "Nature Portfolio",
+    "issn": "2731-4278",
+    "link": "https://www.nature.com/npjrobot/",
+    "scope": "Nature 旗下的开放获取新刊"
+   }
+  ]
+ },
+ {
+  "field": "野外与特种环境",
+  "journals": [
+   {
+    "id": "jfr",
+    "abbr": "JFR",
+    "name": "Journal of Field Robotics",
+    "publisher": "Wiley",
+    "issn": "1556-4959",
+    "link": "https://onlinelibrary.wiley.com/journal/15564967",
+    "scope": "野外、水下、空中、农业等真实环境系统"
+   },
+   {
+    "id": "tfr",
+    "abbr": "T-FR",
+    "name": "IEEE Transactions on Field Robotics",
+    "publisher": "IEEE",
+    "issn": "2997-1101",
+    "link": "https://www.ieee-ras.org/publications/t-fr/information-for-authors/",
+    "scope": "2024 年创刊，要求充分的实地试验"
+   }
+  ]
+ },
+ {
+  "field": "机电、自动化与制造",
+  "journals": [
+   {
+    "id": "tmech",
+    "abbr": "T-MECH",
+    "name": "IEEE/ASME Transactions on Mechatronics",
+    "publisher": "IEEE / ASME",
+    "issn": "1083-4435",
+    "link": "https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=3516",
+    "scope": "机电系统、驱动、传感与控制"
+   },
+   {
+    "id": "tase",
+    "abbr": "T-ASE",
+    "name": "IEEE Transactions on Automation Science and Engineering",
+    "publisher": "IEEE",
+    "issn": "1545-5955",
+    "link": "https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=8856",
+    "scope": "自动化科学、调度与工业应用"
+   },
+   {
+    "id": "rcim",
+    "abbr": "RCIM",
+    "name": "Robotics and Computer-Integrated Manufacturing",
+    "publisher": "Elsevier",
+    "issn": "0736-5845",
+    "link": "https://www.sciencedirect.com/journal/robotics-and-computer-integrated-manufacturing",
+    "scope": "机器人制造、人机协作与数字孪生"
+   }
+  ]
+ },
+ {
+  "field": "软体与仿生",
+  "journals": [
+   {
+    "id": "soro",
+    "abbr": "SoRo",
+    "name": "Soft Robotics",
+    "publisher": "Mary Ann Liebert",
+    "issn": "2169-5172",
+    "link": "https://www.liebertpub.com/journal/soro",
+    "scope": "软体机器人材料、驱动与建模"
+   },
+   {
+    "id": "bb",
+    "abbr": "B&B",
+    "name": "Bioinspiration & Biomimetics",
+    "publisher": "IOP",
+    "issn": "1748-3182",
+    "link": "https://iopscience.iop.org/journal/1748-3190",
+    "scope": "生物启发的机构、运动与感知"
+   }
+  ]
+ },
+ {
+  "field": "医疗与康复",
+  "journals": [
+   {
+    "id": "tmrb",
+    "abbr": "T-MRB",
+    "name": "IEEE Transactions on Medical Robotics and Bionics",
+    "publisher": "IEEE",
+    "issn": "2576-3202",
+    "link": "https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=8253409",
+    "scope": "手术、康复机器人与仿生假肢"
+   }
+  ]
+ },
+ {
+  "field": "人机交互与触觉",
+  "journals": [
+   {
+    "id": "thri",
+    "abbr": "THRI",
+    "name": "ACM Transactions on Human-Robot Interaction",
+    "publisher": "ACM",
+    "issn": "2573-9522",
+    "link": "https://dl.acm.org/journal/thri",
+    "scope": "人机交互的理论、系统与用户研究"
+   },
+   {
+    "id": "ijsr",
+    "abbr": "IJSR",
+    "name": "International Journal of Social Robotics",
+    "publisher": "Springer",
+    "issn": "1875-4791",
+    "link": "https://link.springer.com/journal/12369",
+    "scope": "社交机器人与接受度研究"
+   },
+   {
+    "id": "toh",
+    "abbr": "ToH",
+    "name": "IEEE Transactions on Haptics",
+    "publisher": "IEEE",
+    "issn": "1939-1412",
+    "link": "https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=4543165",
+    "scope": "触觉感知、力反馈与遥操作"
+   }
+  ]
+ },
+ {
+  "field": "自动驾驶与机器智能",
+  "journals": [
+   {
+    "id": "tiv",
+    "abbr": "T-IV",
+    "name": "IEEE Transactions on Intelligent Vehicles",
+    "publisher": "IEEE",
+    "issn": "2379-8858",
+    "link": "https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=7274857",
+    "scope": "智能车感知、决策与控制"
+   },
+   {
+    "id": "natmi",
+    "abbr": "NMI",
+    "name": "Nature Machine Intelligence",
+    "publisher": "Nature Portfolio",
+    "issn": "2522-5839",
+    "link": "https://www.nature.com/natmachintell/",
+    "scope": "机器智能，含具身智能与机器人学习"
+   }
+  ]
+ }
+]

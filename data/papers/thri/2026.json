@@ -1,0 +1,6 @@
+[
+{"t":"Ethical Asymmetry in Human-Robot Interaction - An Empirical Test of Sparrow's Hypothesis","a":"Minyi Wang, Christoph Bartneck, Michael-John Turp, David Kaber","l":"https://doi.org/10.1145/3846192","x":"2602.02745","d":["hri"],"u":1},
+{"t":"Grounding and Communication Effort in Human-Robot Collaboration: The Influence of Robot Response Strategies","a":"Yan Zhang, Jarrod Knibbe, Jorge Goncalves, Wafa Johal","l":"https://arxiv.org/abs/2611.40513","x":"2611.40513","d":["hri"],"u":1},
+{"t":"Intent Representation and Human Distraction Modulate the Effects of Legible Robot Motion in Hallway Navigation","a":"Pranav Goyal, Andrew Stratton, Christoforos Mavrogiannis","l":"https://arxiv.org/abs/2609.40158","x":"2609.40158","g":"fluentrobotics/Legible_MPPI","d":["nav","control","hri"],"u":1},
+{"t":"\"The Robot Was Listening to Me\": Exploring Neurodivergent Users as Teachers in LLM-Powered Human-Robot Collaboration","a":"Seungwan Jin, Rachel Lowy, Yeonsoo Chang, Dongyeop Kang, Jeyoun Dong, Sehoon Ha 等","l":"https://arxiv.org/abs/2612.09151","x":"2612.09151","d":["learning","hri"],"u":1}
+]

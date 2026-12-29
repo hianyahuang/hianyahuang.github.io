@@ -1,0 +1,6 @@
+[
+{"t":"A review of path following control strategies for autonomous robotic vehicles: theory, simulations, and experiments","a":"Nguyen Hung, Francisco Rego, Joao Quintas, Joao Cruz, Marcelo Jacinto, David Souto 等","l":"https://doi.org/10.1002/rob.22142","x":"2204.07319","d":["control"],"u":1},
+{"t":"Deep learning-based Crop Row Detection for Infield Navigation of Agri-Robots","a":"Rajitha de Silva, Grzegorz Cielniak, Gang Wang, Junfeng Gao","l":"https://arxiv.org/abs/2209.04278","x":"2209.04278","j":"https://onlinelibrary.wiley.com/doi/epdf/10.1002/rob.22238","d":["nav","field"],"u":1},
+{"t":"Experimental Evaluation of Visual-Inertial Odometry Systems for Arable Farming","a":"Javier Cremona, Román Comelli, Taihú Pire","l":"https://doi.org/10.1002/rob.22099","x":"2206.05066","d":["slam","field"],"u":1},
+{"t":"Scale-Invariant Specifications for Human-Swarm Systems","a":"Joel Meyer, Ahalya Prabhakar, Allison Pinosky, Ian Abraham, Annalisa Taylor, Millicent Schlafly 等","l":"https://arxiv.org/abs/2212.03106","x":"2212.03106","d":["multi"],"u":1}
+]

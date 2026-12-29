@@ -1,0 +1,9 @@
+[
+{"t":"Integrating Action Knowledge and LLMs for Task Planning and Situation Handling in Open Worlds","a":"Yan Ding, Xiaohan Zhang, Saeid Amiri, Nieqing Cao, Hao Yang, Andy Kaminski 等","l":"https://doi.org/10.1007/s10514-023-10133-5","x":"2305.17590","j":"https://cowplanning.github.io/","d":["learning"],"u":1},
+{"t":"Regulated Pure Pursuit for Robot Path Tracking","a":"Steve Macenski, Shrijit Singh, Francisco Martin, Jonatan Gines","l":"https://arxiv.org/abs/2305.20026","x":"2305.20026","g":"ros-planning/navigation2","d":["percep","nav","control"],"u":1},
+{"t":"SMORES-EP, a Modular Robot with Parallel Self-assembly","a":"Chao Liu, Qian Lin, Hyun Kim, Mark Yim","l":"https://doi.org/10.1007/s10514-022-10078-1","x":"2104.00800","d":["manip","mech","control"],"u":1},
+{"t":"Text2Motion: From Natural Language Instructions to Feasible Plans","a":"Kevin Lin, Christopher Agia, Toki Migimatsu, Marco Pavone, Jeannette Bohg","l":"https://doi.org/10.1007/s10514-023-10131-7","x":"2303.12153","j":"https://sites.google.com/stanford.edu/text2motion","d":["manip"],"u":1},
+{"t":"That was not what I was aiming at! Differentiating human intent and outcome in a physically dynamic throwing task","a":"Vidullan Surendran, Alan R. Wagner","l":"https://doi.org/10.1007/s10514-022-10074-5","x":"2410.20256","d":["hri"],"u":1},
+{"t":"TidyBot: Personalized Robot Assistance with Large Language Models","a":"Jimmy Wu, Rika Antonova, Adam Kan, Marion Lepert, Andy Zeng, Shuran Song 等","l":"https://doi.org/10.1007/s10514-023-10139-z","x":"2305.05658","j":"https://tidybot.cs.princeton.edu","d":["learning"],"u":1},
+{"t":"Visuo-Haptic Object Perception for Robots: An Overview","a":"Nicolás Navarro-Guerrero, Sibel Toprak, Josip Josifovski, Lorenzo Jamone","l":"https://doi.org/10.1007/s10514-023-10091-y","x":"2203.11544","d":["percep","tactile"],"u":1}
+]

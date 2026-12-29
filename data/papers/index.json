@@ -1,0 +1,949 @@
+{
+ "updated": "2026-12-26",
+ "topics": [
+  [
+   "humanoid",
+   "人形与足式"
+  ],
+  [
+   "manip",
+   "操作与抓取"
+  ],
+  [
+   "learning",
+   "机器人学习"
+  ],
+  [
+   "slam",
+   "定位与建图"
+  ],
+  [
+   "nav",
+   "导航与规划"
+  ],
+  [
+   "percep",
+   "感知与视觉"
+  ],
+  [
+   "drive",
+   "自动驾驶"
+  ],
+  [
+   "aerial",
+   "空中机器人"
+  ],
+  [
+   "control",
+   "控制与动力学"
+  ],
+  [
+   "hri",
+   "人机交互"
+  ],
+  [
+   "soft",
+   "软体与仿生"
+  ],
+  [
+   "medical",
+   "医疗与康复"
+  ],
+  [
+   "tactile",
+   "触觉与传感"
+  ],
+  [
+   "multi",
+   "多机器人"
+  ],
+  [
+   "field",
+   "水下与野外"
+  ],
+  [
+   "mech",
+   "机构与驱动"
+  ]
+ ],
+ "venues": {
+  "arcras": [
+   {
+    "y": 2022,
+    "n": 2,
+    "pdf": 2,
+    "code": 0,
+    "src": "arxiv"
+   },
+   {
+    "y": 2026,
+    "n": 5,
+    "pdf": 5,
+    "code": 0,
+    "src": "arxiv"
+   }
+  ],
+  "auro": [
+   {
+    "y": 2022,
+    "n": 5,
+    "pdf": 5,
+    "code": 1,
+    "src": "arxiv"
+   },
+   {
+    "y": 2023,
+    "n": 7,
+    "pdf": 7,
+    "code": 1,
+    "src": "arxiv"
+   },
+   {
+    "y": 2024,
+    "n": 1,
+    "pdf": 1,
+    "code": 0,
+    "src": "arxiv"
+   },
+   {
+    "y": 2025,
+    "n": 5,
+    "pdf": 5,
+    "code": 1,
+    "src": "arxiv"
+   },
+   {
+    "y": 2026,
+    "n": 4,
+    "pdf": 4,
+    "code": 0,
+    "src": "arxiv"
+   }
+  ],
+  "bb": [
+   {
+    "y": 2022,
+    "n": 6,
+    "pdf": 6,
+    "code": 0,
+    "src": "arxiv"
+   },
+   {
+    "y": 2023,
+    "n": 1,
+    "pdf": 1,
+    "code": 0,
+    "src": "arxiv"
+   },
+   {
+    "y": 2024,
+    "n": 2,
+    "pdf": 2,
+    "code": 0,
+    "src": "arxiv"
+   },
+   {
+    "y": 2026,
+    "n": 4,
+    "pdf": 4,
+    "code": 0,
+    "src": "arxiv"
+   }
+  ],
+  "corl": [
+   {
+    "y": 2022,
+    "n": 197,
+    "pdf": 197,
+    "code": 86,
+    "src": "paperlists"
+   },
+   {
+    "y": 2023,
+    "n": 199,
+    "pdf": 199,
+    "code": 93,
+    "src": "paperlists"
+   },
+   {
+    "y": 2024,
+    "n": 264,
+    "pdf": 264,
+    "code": 123,
+    "src": "paperlists"
+   },
+   {
+    "y": 2025,
+    "n": 263,
+    "pdf": 263,
+    "code": 10,
+    "src": "paperlists"
+   },
+   {
+    "y": 2026,
+    "n": 233,
+    "pdf": 233,
+    "code": 14,
+    "src": "arxiv"
+   }
+  ],
+  "icra": [
+   {
+    "y": 2022,
+    "n": 931,
+    "pdf": 446,
+    "code": 58,
+    "src": "paperlists"
+   },
+   {
+    "y": 2023,
+    "n": 1341,
+    "pdf": 679,
+    "code": 140,
+    "src": "paperlists"
+   },
+   {
+    "y": 2024,
+    "n": 1760,
+    "pdf": 869,
+    "code": 171,
+    "src": "paperlists"
+   },
+   {
+    "y": 2025,
+    "n": 391,
+    "pdf": 391,
+    "code": 38,
+    "src": "arxiv"
+   },
+   {
+    "y": 2026,
+    "n": 461,
+    "pdf": 461,
+    "code": 45,
+    "src": "arxiv"
+   }
+  ],
+  "ijrr": [
+   {
+    "y": 2022,
+    "n": 9,
+    "pdf": 9,
+    "code": 0,
+    "src": "arxiv"
+   },
+   {
+    "y": 2023,
+    "n": 20,
+    "pdf": 20,
+    "code": 1,
+    "src": "arxiv"
+   },
+   {
+    "y": 2024,
+    "n": 24,
+    "pdf": 24,
+    "code": 4,
+    "src": "arxiv"
+   },
+   {
+    "y": 2025,
+    "n": 41,
+    "pdf": 41,
+    "code": 4,
+    "src": "arxiv"
+   },
+   {
+    "y": 2026,
+    "n": 27,
+    "pdf": 27,
+    "code": 3,
+    "src": "arxiv"
+   }
+  ],
+  "ijsr": [
+   {
+    "y": 2022,
+    "n": 5,
+    "pdf": 5,
+    "code": 0,
+    "src": "arxiv"
+   },
+   {
+    "y": 2023,
+    "n": 3,
+    "pdf": 3,
+    "code": 0,
+    "src": "arxiv"
+   },
+   {
+    "y": 2024,
+    "n": 5,
+    "pdf": 5,
+    "code": 1,
+    "src": "arxiv"
+   },
+   {
+    "y": 2025,
+    "n": 1,
+    "pdf": 1,
+    "code": 0,
+    "src": "arxiv"
+   },
+   {
+    "y": 2026,
+    "n": 4,
+    "pdf": 4,
+    "code": 0,
+    "src": "arxiv"
+   }
+  ],
+  "iros": [
+   {
+    "y": 2022,
+    "n": 1214,
+    "pdf": 473,
+    "code": 87,
+    "src": "paperlists"
+   },
+   {
+    "y": 2023,
+    "n": 1195,
+    "pdf": 514,
+    "code": 109,
+    "src": "paperlists"
+   },
+   {
+    "y": 2024,
+    "n": 1419,
+    "pdf": 619,
+    "code": 152,
+    "src": "paperlists"
+   },
+   {
+    "y": 2025,
+    "n": 310,
+    "pdf": 310,
+    "code": 38,
+    "src": "arxiv"
+   },
+   {
+    "y": 2026,
+    "n": 392,
+    "pdf": 392,
+    "code": 44,
+    "src": "arxiv"
+   }
+  ],
+  "jfr": [
+   {
+    "y": 2022,
+    "n": 4,
+    "pdf": 4,
+    "code": 0,
+    "src": "arxiv"
+   },
+   {
+    "y": 2023,
+    "n": 10,
+    "pdf": 10,
+    "code": 0,
+    "src": "arxiv"
+   },
+   {
+    "y": 2024,
+    "n": 9,
+    "pdf": 9,
+    "code": 0,
+    "src": "arxiv"
+   },
+   {
+    "y": 2025,
+    "n": 7,
+    "pdf": 7,
+    "code": 1,
+    "src": "arxiv"
+   },
+   {
+    "y": 2026,
+    "n": 4,
+    "pdf": 4,
+    "code": 1,
+    "src": "arxiv"
+   }
+  ],
+  "natmi": [
+   {
+    "y": 2022,
+    "n": 2,
+    "pdf": 2,
+    "code": 0,
+    "src": "arxiv"
+   },
+   {
+    "y": 2023,
+    "n": 1,
+    "pdf": 1,
+    "code": 0,
+    "src": "arxiv"
+   },
+   {
+    "y": 2024,
+    "n": 4,
+    "pdf": 4,
+    "code": 0,
+    "src": "arxiv"
+   },
+   {
+    "y": 2025,
+    "n": 4,
+    "pdf": 4,
+    "code": 1,
+    "src": "arxiv"
+   },
+   {
+    "y": 2026,
+    "n": 2,
+    "pdf": 2,
+    "code": 1,
+    "src": "arxiv"
+   }
+  ],
+  "npjrobot": [
+   {
+    "y": 2024,
+    "n": 2,
+    "pdf": 2,
+    "code": 0,
+    "src": "arxiv"
+   },
+   {
+    "y": 2025,
+    "n": 1,
+    "pdf": 1,
+    "code": 0,
+    "src": "arxiv"
+   },
+   {
+    "y": 2026,
+    "n": 2,
+    "pdf": 2,
+    "code": 0,
+    "src": "arxiv"
+   }
+  ],
+  "ral": [
+   {
+    "y": 2022,
+    "n": 266,
+    "pdf": 266,
+    "code": 31,
+    "src": "arxiv"
+   },
+   {
+    "y": 2023,
+    "n": 224,
+    "pdf": 224,
+    "code": 30,
+    "src": "arxiv"
+   },
+   {
+    "y": 2024,
+    "n": 290,
+    "pdf": 290,
+    "code": 45,
+    "src": "arxiv"
+   },
+   {
+    "y": 2025,
+    "n": 347,
+    "pdf": 347,
+    "code": 39,
+    "src": "arxiv"
+   },
+   {
+    "y": 2026,
+    "n": 355,
+    "pdf": 355,
+    "code": 59,
+    "src": "arxiv"
+   }
+  ],
+  "ram": [
+   {
+    "y": 2022,
+    "n": 4,
+    "pdf": 4,
+    "code": 0,
+    "src": "arxiv"
+   },
+   {
+    "y": 2023,
+    "n": 9,
+    "pdf": 9,
+    "code": 2,
+    "src": "arxiv"
+   },
+   {
+    "y": 2024,
+    "n": 11,
+    "pdf": 11,
+    "code": 0,
+    "src": "arxiv"
+   },
+   {
+    "y": 2025,
+    "n": 10,
+    "pdf": 10,
+    "code": 0,
+    "src": "arxiv"
+   },
+   {
+    "y": 2026,
+    "n": 7,
+    "pdf": 7,
+    "code": 0,
+    "src": "arxiv"
+   }
+  ],
+  "ras": [
+   {
+    "y": 2022,
+    "n": 22,
+    "pdf": 22,
+    "code": 1,
+    "src": "arxiv"
+   },
+   {
+    "y": 2023,
+    "n": 15,
+    "pdf": 15,
+    "code": 2,
+    "src": "arxiv"
+   },
+   {
+    "y": 2024,
+    "n": 10,
+    "pdf": 10,
+    "code": 1,
+    "src": "arxiv"
+   },
+   {
+    "y": 2025,
+    "n": 25,
+    "pdf": 25,
+    "code": 4,
+    "src": "arxiv"
+   },
+   {
+    "y": 2026,
+    "n": 20,
+    "pdf": 20,
+    "code": 2,
+    "src": "arxiv"
+   }
+  ],
+  "rcim": [
+   {
+    "y": 2022,
+    "n": 3,
+    "pdf": 3,
+    "code": 0,
+    "src": "arxiv"
+   },
+   {
+    "y": 2024,
+    "n": 2,
+    "pdf": 2,
+    "code": 0,
+    "src": "arxiv"
+   },
+   {
+    "y": 2026,
+    "n": 3,
+    "pdf": 3,
+    "code": 0,
+    "src": "arxiv"
+   }
+  ],
+  "rss": [
+   {
+    "y": 2022,
+    "n": 74,
+    "pdf": 74,
+    "code": 8,
+    "src": "paperlists"
+   },
+   {
+    "y": 2023,
+    "n": 112,
+    "pdf": 112,
+    "code": 12,
+    "src": "paperlists"
+   },
+   {
+    "y": 2024,
+    "n": 134,
+    "pdf": 134,
+    "code": 15,
+    "src": "paperlists"
+   },
+   {
+    "y": 2025,
+    "n": 163,
+    "pdf": 162,
+    "code": 21,
+    "src": "paperlists"
+   },
+   {
+    "y": 2026,
+    "n": 94,
+    "pdf": 94,
+    "code": 9,
+    "src": "arxiv"
+   }
+  ],
+  "scirobotics": [
+   {
+    "y": 2022,
+    "n": 5,
+    "pdf": 5,
+    "code": 0,
+    "src": "arxiv"
+   },
+   {
+    "y": 2023,
+    "n": 11,
+    "pdf": 11,
+    "code": 0,
+    "src": "arxiv"
+   },
+   {
+    "y": 2024,
+    "n": 8,
+    "pdf": 8,
+    "code": 0,
+    "src": "arxiv"
+   },
+   {
+    "y": 2025,
+    "n": 9,
+    "pdf": 9,
+    "code": 0,
+    "src": "arxiv"
+   },
+   {
+    "y": 2026,
+    "n": 11,
+    "pdf": 11,
+    "code": 0,
+    "src": "arxiv"
+   }
+  ],
+  "soro": [
+   {
+    "y": 2022,
+    "n": 1,
+    "pdf": 1,
+    "code": 0,
+    "src": "arxiv"
+   },
+   {
+    "y": 2023,
+    "n": 1,
+    "pdf": 1,
+    "code": 0,
+    "src": "arxiv"
+   },
+   {
+    "y": 2024,
+    "n": 1,
+    "pdf": 1,
+    "code": 0,
+    "src": "arxiv"
+   }
+  ],
+  "tase": [
+   {
+    "y": 2022,
+    "n": 7,
+    "pdf": 7,
+    "code": 1,
+    "src": "arxiv"
+   },
+   {
+    "y": 2023,
+    "n": 8,
+    "pdf": 8,
+    "code": 0,
+    "src": "arxiv"
+   },
+   {
+    "y": 2024,
+    "n": 11,
+    "pdf": 11,
+    "code": 2,
+    "src": "arxiv"
+   },
+   {
+    "y": 2025,
+    "n": 33,
+    "pdf": 33,
+    "code": 2,
+    "src": "arxiv"
+   },
+   {
+    "y": 2026,
+    "n": 23,
+    "pdf": 23,
+    "code": 2,
+    "src": "arxiv"
+   }
+  ],
+  "tfr": [
+   {
+    "y": 2023,
+    "n": 1,
+    "pdf": 1,
+    "code": 0,
+    "src": "arxiv"
+   },
+   {
+    "y": 2024,
+    "n": 8,
+    "pdf": 8,
+    "code": 0,
+    "src": "arxiv"
+   },
+   {
+    "y": 2025,
+    "n": 13,
+    "pdf": 13,
+    "code": 3,
+    "src": "arxiv"
+   },
+   {
+    "y": 2026,
+    "n": 16,
+    "pdf": 16,
+    "code": 4,
+    "src": "arxiv"
+   }
+  ],
+  "thri": [
+   {
+    "y": 2023,
+    "n": 2,
+    "pdf": 2,
+    "code": 0,
+    "src": "arxiv"
+   },
+   {
+    "y": 2024,
+    "n": 4,
+    "pdf": 4,
+    "code": 0,
+    "src": "arxiv"
+   },
+   {
+    "y": 2025,
+    "n": 4,
+    "pdf": 4,
+    "code": 0,
+    "src": "arxiv"
+   },
+   {
+    "y": 2026,
+    "n": 4,
+    "pdf": 4,
+    "code": 1,
+    "src": "arxiv"
+   }
+  ],
+  "tiv": [
+   {
+    "y": 2022,
+    "n": 8,
+    "pdf": 8,
+    "code": 1,
+    "src": "arxiv"
+   },
+   {
+    "y": 2023,
+    "n": 13,
+    "pdf": 13,
+    "code": 1,
+    "src": "arxiv"
+   },
+   {
+    "y": 2024,
+    "n": 20,
+    "pdf": 20,
+    "code": 2,
+    "src": "arxiv"
+   },
+   {
+    "y": 2025,
+    "n": 2,
+    "pdf": 2,
+    "code": 0,
+    "src": "arxiv"
+   },
+   {
+    "y": 2026,
+    "n": 6,
+    "pdf": 6,
+    "code": 0,
+    "src": "arxiv"
+   }
+  ],
+  "tmech": [
+   {
+    "y": 2022,
+    "n": 10,
+    "pdf": 10,
+    "code": 0,
+    "src": "arxiv"
+   },
+   {
+    "y": 2023,
+    "n": 15,
+    "pdf": 15,
+    "code": 0,
+    "src": "arxiv"
+   },
+   {
+    "y": 2024,
+    "n": 12,
+    "pdf": 12,
+    "code": 1,
+    "src": "arxiv"
+   },
+   {
+    "y": 2025,
+    "n": 18,
+    "pdf": 18,
+    "code": 0,
+    "src": "arxiv"
+   },
+   {
+    "y": 2026,
+    "n": 15,
+    "pdf": 15,
+    "code": 1,
+    "src": "arxiv"
+   }
+  ],
+  "tmrb": [
+   {
+    "y": 2022,
+    "n": 3,
+    "pdf": 3,
+    "code": 0,
+    "src": "arxiv"
+   },
+   {
+    "y": 2023,
+    "n": 3,
+    "pdf": 3,
+    "code": 0,
+    "src": "arxiv"
+   },
+   {
+    "y": 2024,
+    "n": 10,
+    "pdf": 10,
+    "code": 0,
+    "src": "arxiv"
+   },
+   {
+    "y": 2025,
+    "n": 6,
+    "pdf": 6,
+    "code": 0,
+    "src": "arxiv"
+   },
+   {
+    "y": 2026,
+    "n": 8,
+    "pdf": 8,
+    "code": 1,
+    "src": "arxiv"
+   }
+  ],
+  "toh": [
+   {
+    "y": 2022,
+    "n": 2,
+    "pdf": 2,
+    "code": 0,
+    "src": "arxiv"
+   },
+   {
+    "y": 2023,
+    "n": 1,
+    "pdf": 1,
+    "code": 0,
+    "src": "arxiv"
+   },
+   {
+    "y": 2024,
+    "n": 4,
+    "pdf": 4,
+    "code": 0,
+    "src": "arxiv"
+   },
+   {
+    "y": 2025,
+    "n": 1,
+    "pdf": 1,
+    "code": 0,
+    "src": "arxiv"
+   },
+   {
+    "y": 2026,
+    "n": 3,
+    "pdf": 3,
+    "code": 0,
+    "src": "arxiv"
+   }
+  ],
+  "tro": [
+   {
+    "y": 2022,
+    "n": 46,
+    "pdf": 46,
+    "code": 3,
+    "src": "arxiv"
+   },
+   {
+    "y": 2023,
+    "n": 59,
+    "pdf": 59,
+    "code": 3,
+    "src": "arxiv"
+   },
+   {
+    "y": 2024,
+    "n": 74,
+    "pdf": 74,
+    "code": 11,
+    "src": "arxiv"
+   },
+   {
+    "y": 2025,
+    "n": 80,
+    "pdf": 80,
+    "code": 4,
+    "src": "arxiv"
+   },
+   {
+    "y": 2026,
+    "n": 58,
+    "pdf": 58,
+    "code": 3,
+    "src": "arxiv"
+   }
+  ]
+ }
+}

@@ -1,0 +1,11 @@
+[
+{"t":"AR3n: A Reinforcement Learning-based Assist-As-Needed Controller for Robotic Rehabilitation","a":"Shrey Pareek, Harris Nisar, Thenkurussi Kesavadas","l":"https://arxiv.org/abs/2303.00085","x":"2303.00085","d":["learning","control","medical"],"u":1},
+{"t":"Caveats on the first-generation da Vinci Research Kit: latent technical constraints and essential calibrations","a":"Zejian Cui, Joao Cartucho, Stamatia Giannarou, Ferdinando Rodriguez y Baena","l":"https://doi.org/10.1109/MRA.2023.3310863","x":"2210.13598","d":["slam","medical"],"u":1},
+{"t":"Collaborative Bimanual Manipulation Using Optimal Motion Adaptation and Interaction Control","a":"Ruoshi Wen, Quentin Rouxel, Michael Mistry, Zhibin Li, Carlo Tiseo","l":"https://doi.org/10.1109/MRA.2023.3270222","x":"2206.00528","d":["manip","control","hri"],"u":1},
+{"t":"Field Robot for High-throughput and High-resolution 3D Plant Phenotyping","a":"Felix Esser, Radu Alexandru Rosu, André Cornelißen, Lasse Klingbeil, Heiner Kuhlmann, Sven Behnke","l":"https://doi.org/10.1109/MRA.2023.3321402","x":"2310.11516","d":["field","percep"],"u":1},
+{"t":"Geranos: a Novel Tilted-Rotors Aerial Robot for the Transportation of Poles","a":"Nicolas Gorlo, Samuel Bamert, Rafael Cathomen, Gabriel Käppeli, Mario Müller, Tim Reinhart 等","l":"https://doi.org/10.1109/MRA.2023.3348306","x":"2312.01988","d":["aerial","manip"],"u":1},
+{"t":"Manipulator Differential Kinematics: Part 1: Kinematics, Velocity, and Applications","a":"Jesse Haviland, Peter Corke","l":"https://doi.org/10.1109/MRA.2023.3270228","x":"2207.01796","g":"jhavl/dkt","d":["manip","control"],"u":1},
+{"t":"Manipulator Differential Kinematics: Part 2: Acceleration and Advanced Applications","a":"Jesse Haviland, Peter Corke","l":"https://doi.org/10.1109/MRA.2023.3270221","x":"2207.01794","g":"jhavl/dkt","d":["manip","control"],"u":1},
+{"t":"New Era in Cultural Heritage Preservation: Cooperative Aerial Autonomy","a":"Pavel Petracek, Vit Kratky, Tomas Baca, Matej Petrlik, Martin Saska","l":"https://doi.org/10.1109/MRA.2023.3244423","x":"2303.02962","j":"http://mrs.felk.cvut.cz/ram2022dronument","d":["aerial"],"u":1},
+{"t":"The $10 Million ANA Avatar XPRIZE Competition Advanced Immersive Telepresence Systems","a":"Sven Behnke, Julie A. Adams, David Locke","l":"https://arxiv.org/abs/2308.07878","x":"2308.07878","u":1}
+]
